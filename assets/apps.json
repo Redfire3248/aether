@@ -1,13 +1,13 @@
 {
   "AetherApp": {
     "name": "Aether",
-    "version": "2.0.1",
-    "tag": "v2.0.1",
+    "version": "2.0.3",
+    "tag": "v2.0.3",
     "file": "Aether-Setup.exe",
     "date": "2026-12-01",
-    "size": 14783557,
-    "installed": 55106560,
-    "sha256": "31b6ef82369b824f1ab271750e30e1a6daf9e37ca8ac2ef83943aa56082a342c",
+    "size": 14756928,
+    "installed": 55378944,
+    "sha256": "6eabc02fb5a19dbc1669bd4f3a3dd713d378637753bd84bbfe0fb09ae4ae586d",
     "boot": {
       "first": 1195,
       "again": 107
@@ -41,13 +41,13 @@
   },
   "AetherGameMaker": {
     "name": "Aether Game Maker",
-    "version": "2.0.1",
-    "tag": "v2.0.1",
+    "version": "2.0.3",
+    "tag": "v2.0.3",
     "file": "Aether-Game-Maker-Setup.exe",
     "date": "2026-12-01",
-    "size": 14797516,
-    "installed": 55110656,
-    "sha256": "bc55f1d553a86154338624c419801f51ee77336e636dd4f91977987cc4133ab1",
+    "size": 14779861,
+    "installed": 55386112,
+    "sha256": "4333432280b39334284722e9d3b9e987735815632ccc304dc710c6a87381892f",
     "boot": {
       "first": 2138,
       "again": 109
