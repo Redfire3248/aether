@@ -1,14 +1,33 @@
 {
-  "total": 88,
-  "updated": "2026-11-26",
+  "total": 94,
+  "updated": "2026-12-01",
   "versions": [
+    {
+      "version": "2.0.3",
+      "published": "2026-12-01",
+      "downloads": 2,
+      "files": {
+        "Aether-Game-Maker-Setup.exe": 1,
+        "Aether-Setup.exe": 1
+      }
+    },
+    {
+      "version": "2.0.1",
+      "published": "2026-12-01",
+      "downloads": 3,
+      "files": {
+        "Aether-Game-Maker-Setup.exe": 1,
+        "Aether-Lab-Setup.exe": 1,
+        "Aether-Setup.exe": 1
+      }
+    },
     {
       "version": "2.0.0",
       "published": "2026-11-26",
-      "downloads": 4,
+      "downloads": 5,
       "files": {
         "Aether-Game-Maker-Setup.exe": 2,
-        "Aether-Lab-Setup.exe": 0,
+        "Aether-Lab-Setup.exe": 1,
         "Aether-Setup.exe": 2
       }
     },
