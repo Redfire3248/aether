@@ -994,3 +994,8 @@ body { -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color
 img, svg, canvas, video { -webkit-user-drag: none; user-drag: none; }
 code, pre, kbd, input, textarea, .get-sum > code, [data-copy] { -webkit-user-select: text; user-select: text; }
 .get-sum > code { -webkit-user-select: all; user-select: all; }
+
+/* Aether Studio (coming) */
+:root { --st1: #19c37d; --st2: #b6f23a; }
+.fam.c-st, .get.c-st { --c1: var(--st1); --c2: var(--st2); }
+.c-st .get-btn { --on-a: #062312; }

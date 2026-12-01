@@ -1,13 +1,13 @@
 {
   "AetherApp": {
     "name": "Aether",
-    "version": "2.0.0",
-    "tag": "v2.0.0",
+    "version": "2.0.1",
+    "tag": "v2.0.1",
     "file": "Aether-Setup.exe",
-    "date": "2026-11-26",
-    "size": 14865429,
-    "installed": 54986752,
-    "sha256": "ced599ade77ae9d81b38d503a5256aeb228558aaf33b957e3ed3e636fce0c150",
+    "date": "2026-12-01",
+    "size": 14783557,
+    "installed": 55106560,
+    "sha256": "31b6ef82369b824f1ab271750e30e1a6daf9e37ca8ac2ef83943aa56082a342c",
     "boot": {
       "first": 1195,
       "again": 107
@@ -16,36 +16,38 @@
   "AetherLab": {
     "name": "Aether Lab",
     "version": "0.1.0",
-    "tag": "v2.0.0",
+    "tag": "v2.0.1",
     "file": "Aether-Lab-Setup.exe",
-    "date": "2026-11-26",
-    "size": 9368456,
-    "installed": 27520000,
-    "sha256": "827d3526105cf08a0d05f3684e61545db99f214b3a747115ecbbe5140b819cef",
+    "date": "2026-12-01",
+    "size": 8743298,
+    "installed": 27724800,
+    "sha256": "42c970569973e94b9144e7335aae9efb26e22d09802875ea10ef93426f34b36b",
+    "boot": {
+      "first": 1452,
+      "again": 309
+    },
     "features": [
       "Visual canvas",
       "Tasks, milestones and a board",
       "Any AI: local, cloud or CLI",
+      "Every Claude model, effort up to Max",
       "Review every change",
+      "Agent draws diagrams",
       "Agent uses a browser",
-      "Plans into docs and prompts",
-      "Terminal and Web tab",
-      "Its own themes"
-    ],
-    "boot": {
-      "first": 1452,
-      "again": 309
-    }
+      "Pets",
+      "Marketplace themes and skins",
+      "Shortcuts you can change"
+    ]
   },
   "AetherGameMaker": {
     "name": "Aether Game Maker",
-    "version": "2.0.0",
-    "tag": "v2.0.0",
+    "version": "2.0.1",
+    "tag": "v2.0.1",
     "file": "Aether-Game-Maker-Setup.exe",
-    "date": "2026-11-26",
-    "size": 14568433,
-    "installed": 54712320,
-    "sha256": "95de45c324b062192b3e85c638a0931632321c01d200863d2c25cbf8c3c8464b",
+    "date": "2026-12-01",
+    "size": 14797516,
+    "installed": 55110656,
+    "sha256": "bc55f1d553a86154338624c419801f51ee77336e636dd4f91977987cc4133ab1",
     "boot": {
       "first": 2138,
       "again": 109

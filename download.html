@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Download the Aether apps</title>
-  <meta name="description" content="Download Aether, Aether Game Maker, Aether Lab and Aether Script for Windows. Free, with no account and no admin rights.">
+  <meta name="description" content="Download Aether, Aether Game Maker, Aether Lab and Aether Script for Windows. Aether Studio is coming. Free, with no account and no admin rights.">
   <meta name="theme-color" content="#05070f">
   <meta property="og:title" content="Download the Aether apps">
-  <meta property="og:description" content="Download Aether, Aether Game Maker, Aether Lab and Aether Script for Windows. Free, with no account and no admin rights.">
+  <meta property="og:description" content="Download Aether, Aether Game Maker, Aether Lab and Aether Script for Windows. Aether Studio is coming. Free, with no account and no admin rights.">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/logo-64.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/logo-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=6">
+  <link rel="stylesheet" href="assets/css/site.css?v=7">
   <script>try{var t=localStorage.getItem('aether-site-theme');if(t&&/Paper/.test(t))document.documentElement.dataset.mode='light'}catch(e){}</script>
 
 </head>
@@ -44,7 +44,7 @@
       <canvas class="hero-gl" aria-hidden="true"></canvas>
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="wrap p-hero">
-        <div class="logo-row rise" aria-hidden="true"><img src="assets/logo-192.png" alt="" width="84" height="84"><img src="assets/game-maker-logo-192.png" alt="" width="84" height="84"><img src="assets/lab-logo-192.png" alt="" width="84" height="84"><img src="img/aether-script.png" alt="" width="84" height="84"></div>
+        <div class="logo-row rise" aria-hidden="true"><img src="assets/logo-192.png" alt="" width="84" height="84"><img src="assets/game-maker-logo-192.png" alt="" width="84" height="84"><img src="assets/lab-logo-192.png" alt="" width="84" height="84"><img src="img/aether-script.png" alt="" width="84" height="84"><img src="assets/studio-logo-192.png" alt="" width="84" height="84"></div>
         <h1 class="display rise" style="--d:1" id="hero-h">Get the <span class="grad">Aether apps.</span></h1>
         <p class="lead rise" style="--d:2">Each app has its own installer. They are free, need no account and no admin rights, and install for you only.</p>
         <div class="cta center rise" style="--d:3">
@@ -145,6 +145,18 @@
             <p class="small">Aether and Game Maker run Aether Script by themselves. These are for using it anywhere else.</p>
             <a class="more-link" href="script.html">Everything in Aether Script<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
           </article>
+          <article class="get card glow c-st" data-r style="--i:4">
+            <div class="get-top">
+              <img class="get-logo" src="assets/studio-logo-192.png" alt="" width="72" height="72">
+              <div><p class="tag">Video, pictures and sound</p><h3>Aether Studio</h3></div>
+              <span class="get-new soon">Coming</span>
+            </div>
+            <p>Edit videos on a timeline, retouch pictures in layers, clean up sound and animate titles, with an AI assistant that edits from a prompt.</p>
+            <ul class="get-has"><li>Multi-track video</li><li>Colour and keyframes</li><li>Layers and masks</li><li>Background removal</li><li>Audio cleanup</li><li>Motion titles</li><li>AI assistant</li><li>PDF editor</li></ul>
+            <span class="btn get-btn off" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg>Being made now</span>
+            <p class="small">The PDF editor moves here from Aether. Until Studio is out, PDF files still open and edit in Aether.</p>
+          </article>
+
         </div>
         <p class="center muted-note" style="margin-top:26px">On a Mac or Linux? The new apps are for Windows first. Mac and Linux versions come later.</p>
       </div>
@@ -194,11 +206,22 @@
     <section class="sec" id="new" aria-labelledby="new-h">
       <div class="wrap-s">
         <header class="sec-head center">
-          <p class="eyebrow" data-r>Version 2.0</p>
+          <p class="eyebrow" data-r>Version 2.0.1</p>
           <h2 class="h2 split" id="new-h">What is <span class="g">new.</span></h2>
         </header>
         <article class="rel card newest glow" data-r>
-          <header><h3>Version 2.0.0</h3><span class="rel-new">Newest</span><time data-f="reldate"></time></header>
+          <header><h3>Version 2.0.1</h3><span class="rel-new">Newest</span><time data-f="reldate"></time></header>
+          <ul class="rel-notes">
+            <li><b>Game Maker starts with Home:</b> pick a game, or start one from a template; a new game opens straight in its main scene.</li>
+            <li><b>Code first:</b> a node's code is its own class, and the Explorer has Server and Local scripts and a + on everything.</li>
+            <li><b>Play plays what you see:</b> it saves first, and Game Maker saves by itself. It has its own look, Arcade Night.</li>
+            <li><b>Marketplace themes and pet skins</b> work in every app, and each extension says which apps it works in.</li>
+            <li><b>Aether Lab:</b> pets, the Marketplace, every Claude model with effort up to Max, diagrams drawn by the agent, and shortcuts you can change.</li>
+            <li><b>New logos</b> for every app, and a clearer AI panel.</li>
+          </ul>
+        </article>
+        <article class="rel card" data-r>
+          <header><h3>Version 2.0.0</h3></header>
           <ul class="rel-notes">
             <li><b>Aether is now a native app.</b> It starts in a moment, uses far less memory and is a much smaller download. Everything you had is still there.</li>
             <li><b>Two apps instead of one.</b> Aether is the code editor; Aether Game Maker has the game engine, Art Studio, Pixel Studio, GUI Studio and Sound Studio. Each has its own logo, settings and Start menu entry.</li>
