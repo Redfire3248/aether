@@ -104,8 +104,26 @@ code { background: var(--glass-2); border: 1px solid var(--line); padding: .08em
 }
 .nav-links a:hover { color: var(--text); background: var(--glass-2); }
 .nav-links a[aria-current='page'] { color: var(--text); }
-.nav-links a[aria-current='page']::after { content: ''; position: absolute; left: 14px; right: 14px; bottom: 2px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--a1), var(--a2)); box-shadow: 0 0 10px var(--a2); }
+.nav-links a[aria-current='page']::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 0; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--a1), var(--a2)); box-shadow: 0 0 10px var(--a2); }
 .nav-links .ic { width: 14px; height: 14px; opacity: .6; }
+/* each link is its logo; on hover (or keyboard focus) the logo turns into the name */
+.nav-links { gap: 4px; }
+.nav-links a { gap: 0; height: 42px; padding: 0 9px; }
+.nav-links a > img, .nav-links a > .nl-ic {
+  flex: none; width: 26px; height: 26px; max-width: 26px; opacity: .78; filter: saturate(.85);
+  transition: max-width .38s var(--ease), opacity .22s, transform .38s var(--spring), filter .25s, margin .38s var(--ease);
+}
+.nav-links a > .nl-ic { color: var(--text); width: 22px; height: 22px; max-width: 22px; margin: 2px; }
+.nav-links a[aria-current='page'] > img, .nav-links a[aria-current='page'] > .nl-ic { opacity: 1; filter: none; }
+.nav-links .nl-name {
+  display: inline-flex; align-items: center; gap: 6px; max-width: 0; overflow: hidden; white-space: nowrap; opacity: 0;
+  transform: translateX(-6px); transition: max-width .38s var(--ease), opacity .25s .06s, transform .38s var(--ease), padding .38s var(--ease);
+}
+.nav-links a:hover > img, .nav-links a:focus-visible > img, .nav-links a:hover > .nl-ic, .nav-links a:focus-visible > .nl-ic {
+  max-width: 0; margin: 0; opacity: 0; transform: scale(.4) rotate(-12deg);
+}
+.nav-links a:hover .nl-name, .nav-links a:focus-visible .nl-name { max-width: 160px; opacity: 1; transform: none; padding-inline: 4px; }
+@media (prefers-reduced-motion: reduce) { .nav-links a > img, .nav-links a > .nl-ic, .nav-links .nl-name { transition: none; } }
 .nav-tools { display: flex; align-items: center; gap: 6px; margin-left: 8px; }
 .icon-btn {
   display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: var(--pill); border: 1px solid var(--line);
