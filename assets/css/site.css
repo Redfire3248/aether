@@ -819,6 +819,24 @@ code { background: var(--glass-2); border: 1px solid var(--line); padding: .08em
   .stage .d-c { left: 0; transform: none; width: 100%; }
   .stage .d-l, .stage .d-r { display: none; }
 }
+/* the window under the mouse comes to the front, the others step back.
+   (the windows live in 3D, so depth decides which one is in front: moving it in Z
+   lets it pass the others smoothly, with no jump; z-index is set too for browsers without 3D) */
+@media (hover: hover) and (pointer: fine) and (min-width: 761px) {
+  .stage-in:hover .device { transition-duration: .6s; }
+  .stage .d-c:hover { transform: translateX(-50%) translateY(-8px) translateZ(80px) scale(1.01); }
+  .stage .d-l:hover { z-index: 4; transform: translateX(calc(var(--p, 0) * -50px)) translateY(-14px) rotateY(7deg) translateZ(150px) scale(1.03); }
+  .stage .d-r:hover { z-index: 4; transform: translateX(calc(var(--p, 0) * 50px)) translateY(-14px) rotateY(-7deg) translateZ(150px) scale(1.03); }
+  .stage-in:has(.d-l:hover, .d-r:hover) .d-c { transform: translateX(-50%) translateZ(-30px) scale(.98); }
+  .stage-in:has(.d-r:hover) .d-l { transform: translateX(calc(var(--p, 0) * -50px)) rotateY(16deg) translateZ(-150px); }
+  .stage-in:has(.d-l:hover) .d-r { transform: translateX(calc(var(--p, 0) * 50px)) rotateY(-16deg) translateZ(-150px); }
+}
+/* with less motion: it still comes to the front, but without the lift */
+@media (hover: hover) and (pointer: fine) and (min-width: 761px) and (prefers-reduced-motion: reduce) {
+  .stage .d-c:hover { transform: translateX(-50%) translateZ(60px); }
+  .stage .d-l:hover { transform: translateX(calc(var(--p, 0) * -50px)) rotateY(16deg) translateZ(150px); }
+  .stage .d-r:hover { transform: translateX(calc(var(--p, 0) * 50px)) rotateY(-16deg) translateZ(150px); }
+}
 
 /* Remove background: the background wipes away and comes back */
 .cut .before { animation: wipe 5s ease-in-out infinite alternate; }
