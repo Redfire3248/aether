@@ -2,7 +2,7 @@
 // files, and downloads.csv gets a line (date,total) each day the total changes. Run by .github/workflows/downloads.yml.
 import fs from 'node:fs';
 
-const REPO = process.env.GITHUB_REPOSITORY || 'Redfire3248/aether-download';
+const REPO = process.env.GITHUB_REPOSITORY || 'Redfire3248/aether';
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'aether-download' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 

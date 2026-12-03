@@ -6,7 +6,7 @@
   root.classList.add('js');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const REPO = 'Redfire3248/aether-download';
+  const REPO = 'Redfire3248/aether';
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const rand = (a, b) => a + Math.random() * (b - a);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -475,13 +475,35 @@ win.<span class="f">on_frame</span>(frame)</pre>
     try { const j = await (await fetch('https://raw.githubusercontent.com/Redfire3248/aether-marketplace/main/index.json')).json(); if (j.extensions && j.extensions.length) { list = j.extensions; fill(); } } catch { /* the short list */ }
   })();
 
+  // ---------------------------------------------------------------- the downloads: off until the apps are out
+  // Every download button is a "Coming soon" span that keeps its file in data-href. Set this to true to turn them
+  // all back into downloads.
+  const DOWNLOADS_OPEN = false;
+  if (DOWNLOADS_OPEN) $$('[data-href]').forEach((sp) => {
+    const a = document.createElement('a'); a.className = sp.className.replace(/\boff\b/, 'magnet').trim(); a.href = sp.dataset.href;
+    a.innerHTML = `${ic('download')}Download`; sp.replaceWith(a);
+  });
+
   // ---------------------------------------------------------------- the apps' installers: assets/apps.json
   // (written by make-installers when a version is out: version, date, size, installed size, file and SHA-256 of each)
   const MB = (b) => `${(b / 1048576).toFixed(b < 104857600 ? 1 : 0)} MB`;
-  const DL = 'https://github.com/Redfire3248/aether-download/releases/download/';
+  const DL = 'https://github.com/Redfire3248/aether/releases/download/';
+  function fillFacts(all) {
+    const day = (d) => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    $$('[data-app]').forEach((card) => {
+      const a = all[card.dataset.app]; if (!a) return;
+      const set = (f, v) => card.querySelectorAll(`[data-f="${f}"]`).forEach((e) => (e.textContent = v));
+      set('version', a.version); set('date', 'Soon'); set('size', MB(a.size)); set('installed', MB(a.installed)); set('file', a.file); set('sha256', 'When it is out');
+      const secs = (ms) => (ms < 1000 ? (ms / 1000).toFixed(2) : (ms / 1000).toFixed(1)) + ' s';
+      if (a.boot) { set('boot', secs(a.boot.again)); set('bootfirst', secs(a.boot.first)); }
+      if (a.features) { const has = card.querySelector('[data-f="has"]'); if (has) has.innerHTML = a.features.map((x) => `<li>${esc(x)}</li>`).join(''); }
+    });
+    void day;
+  }
   (async function apps() {
     let all; try { all = await (await fetch('assets/apps.json', { cache: 'no-store' })).json(); } catch { return; }
     const day = (d) => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    if (!DOWNLOADS_OPEN) { fillFacts(all); return; }
     const ae = all.AetherApp;
     if (ae) { $$('.dl-version').forEach((e) => (e.textContent = 'Version ' + ae.version)); $$('.dl-size').forEach((e) => (e.textContent = ' · ' + MB(ae.size))); $$('[data-f="reldate"]').forEach((e) => (e.textContent = day(ae.date))); }
     $$('[data-app]').forEach((card) => {
@@ -502,7 +524,7 @@ win.<span class="f">on_frame</span>(frame)</pre>
     // the start-up times, as bars
     const boot = $('#boot');
     if (boot) {
-      const rows = [['AetherApp', 'Aether', 'c-ae', 'assets/logo-64.png'], ['AetherGameMaker', 'Aether Game Maker', 'c-gm', 'assets/game-maker-logo-64.png'], ['AetherLab', 'Aether Lab', 'c-lab', 'assets/lab-logo-64.png']].filter(([k]) => all[k] && all[k].boot);
+      const rows = [['AetherApp', 'Aether Code', 'c-ae', 'assets/logo-64.png'], ['AetherGameMaker', 'Aether Game Maker', 'c-gm', 'assets/game-maker-logo-64.png'], ['AetherLab', 'Aether Lab', 'c-lab', 'assets/lab-logo-64.png']].filter(([k]) => all[k] && all[k].boot);
       const top = Math.max(...rows.map(([k]) => all[k].boot.first));
       const secs = (ms) => (ms < 1000 ? (ms / 1000).toFixed(2) : (ms / 1000).toFixed(1)) + ' s';
       boot.querySelector('.boot-rows').innerHTML = rows.map(([k, name, c, logo]) => { const b = all[k].boot; return `<div class="boot-row ${c}"><div class="boot-name"><img src="${logo}" alt="" width="28" height="28">${esc(name)}</div><div class="boot-bars"><div class="boot-bar again" style="--w:${Math.max(2, b.again / top * 80).toFixed(1)}%"><i></i><b>${secs(b.again)}</b></div><div class="boot-bar first" style="--w:${(b.first / top * 80).toFixed(1)}%"><i></i><b>${secs(b.first)}</b></div></div></div>`; }).join('');
@@ -530,6 +552,7 @@ win.<span class="f">on_frame</span>(frame)</pre>
     let rel; try { rel = (await releases).find((x) => /^aether-script/.test(x.tag_name)); } catch { return; }
     if (!rel) return;
     const TEST = { vsix: /\.vsix$/i, exe: /Setup\.exe$/i, js: /^aes\.js$/i, cmd: /^aes\.cmd$/i };
+    if (!DOWNLOADS_OPEN) return;
     links.forEach((a) => { const asset = rel.assets.find((x) => TEST[a.dataset.aes].test(x.name)); if (asset) { a.href = asset.browser_download_url; const s = a.querySelector('small'); if (s) s.textContent = asset.size > 1048576 ? (asset.size / 1048576).toFixed(1) + ' MB' : Math.round(asset.size / 1024) + ' KB'; } });
   })();
 })();

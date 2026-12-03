@@ -2,7 +2,7 @@
   'use strict';
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const REPO = 'Redfire3248/aether-download';
+  const REPO = 'Redfire3248/aether';
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const rand = (a, b) => a + Math.random() * (b - a);
   const visible = (el, fn) => { let on = false; new IntersectionObserver((e) => { const v = e[0].isIntersecting; if (v !== on) { on = v; fn(v); } }, { threshold: .12 }).observe(el); return () => on; };
@@ -239,7 +239,7 @@
     const box = $('#rel-list');
     let list = [];
     try { const r = await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=30`); if (!r.ok) throw new Error(r.status); list = (await r.json()).filter((x) => !x.draft && !/^aether-script/.test(x.tag_name)); } catch { /* shown below */ }
-    if (!list.length) { box.innerHTML = '<p class="center muted-note">The versions could not be loaded just now. <a class="link" href="https://github.com/Redfire3248/aether-download/releases">See them on GitHub</a>.</p>'; return; }
+    if (!list.length) { box.innerHTML = '<p class="center muted-note">The versions could not be loaded just now. <a class="link" href="https://github.com/Redfire3248/aether/releases">See them on GitHub</a>.</p>'; return; }
     // the newest one: its number and size on the download buttons, for this computer
     const top = list[0], pick = FILES.find(([os, , test]) => os === OS && (top.assets || []).some((a) => test(a.name))) || FILES[0];
     const main = (top.assets || []).find((a) => pick[2](a.name));

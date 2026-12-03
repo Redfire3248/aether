@@ -26,7 +26,7 @@
   <header class="nav">
     <div class="nav-in">
       <a class="brand" href="index.html" aria-label="Aether, home"><img src="assets/logo-64.png" alt="" width="32" height="32"><span>Aether</span></a>
-      <nav class="nav-links" aria-label="Main"><a href="aether.html">Aether</a><a href="game-maker.html">Game Maker</a><a href="lab.html" aria-current="page">Aether Lab</a><a href="script.html">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a></nav>
+      <nav class="nav-links" aria-label="Main"><a href="aether.html">Aether Code</a><a href="game-maker.html">Game Maker</a><a href="lab.html" aria-current="page">Aether Lab</a><a href="studio.html">Aether Studio</a><a href="script.html">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a></nav>
       <div class="nav-tools">
         <div class="theme-pick">
           <button class="icon-btn" id="theme-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu" aria-label="Change the theme"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#palette"/></svg></button>
@@ -37,7 +37,7 @@
       </div>
     </div>
   </header>
-  <div class="nav-panel" id="nav-panel" hidden><a href="aether.html"><img src="assets/logo-64.png" alt="" width="26" height="26">Aether</a><a href="game-maker.html"><img src="assets/game-maker-logo-64.png" alt="" width="26" height="26">Game Maker</a><a href="lab.html" aria-current="page"><img src="assets/lab-logo-64.png" alt="" width="26" height="26">Aether Lab</a><a href="script.html"><img src="img/aether-script.png" alt="" width="26" height="26">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Marketplace</a><a href="https://redfire3248.github.io/aether-marketplace/docs.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Docs</a><a class="btn" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a></div>
+  <div class="nav-panel" id="nav-panel" hidden><a href="aether.html"><img src="assets/logo-64.png" alt="" width="26" height="26">Aether Code</a><a href="game-maker.html"><img src="assets/game-maker-logo-64.png" alt="" width="26" height="26">Game Maker</a><a href="lab.html" aria-current="page"><img src="assets/lab-logo-64.png" alt="" width="26" height="26">Aether Lab</a><a href="studio.html"><img src="assets/studio-logo-64.png" alt="" width="26" height="26">Aether Studio</a><a href="script.html"><img src="img/aether-script.png" alt="" width="26" height="26">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Marketplace</a><a href="https://redfire3248.github.io/aether-marketplace/docs.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Docs</a><a class="btn" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a></div>
   <main id="main">
     <section class="hero" aria-labelledby="hero-h">
       <div class="hero-fallback" aria-hidden="true"></div>
@@ -50,7 +50,7 @@
         <h1 class="display rise" style="--d:2" id="hero-h">Think visually. <span class="grad">Build with any AI.</span></h1>
         <p class="lead rise" style="--d:3">A native workspace to plan a project and build it with AI agents: a planner, an architecture canvas, and an agent panel that works with any model. You review every change before it reaches your files.</p>
         <div class="cta center rise" style="--d:4">
-          <a class="btn big magnet dl-lab" href="https://github.com/Redfire3248/aether-download/releases/latest/download/Aether-Lab-Setup.exe"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#windows"/></svg>Download for Windows</a>
+          <span class="btn big dl-lab off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Lab-Setup.exe" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg><span class="dl-label">Coming soon</span></span>
           <a class="btn big ghost" href="#how">See how it works<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
                   </div>
         <p class="note rise" style="--d:5"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#spark"/></svg><span><b>Aether Lab 0.1 is an early version.</b> It works and grows fast; expect changes. Windows 10 and 11, no admin rights.</span></p>
@@ -165,7 +165,7 @@
         <div data-r>
           <div class="conn-group"><h3>On your PC</h3><div class="conn"><span><i style="--k:#8be07a"></i>Ollama</span><span><i style="--k:#8be07a"></i>LM Studio</span><span><i style="--k:#8be07a"></i>Any OpenAI-style server</span></div></div>
           <div class="conn-group"><h3>Cloud, with your keys</h3><div class="conn"><span><i></i>Claude</span><span><i></i>OpenAI</span><span><i></i>Gemini</span><span><i></i>OpenRouter</span><span><i></i>Groq</span><span><i></i>Mistral</span><span><i></i>DeepSeek</span><span><i></i>xAI</span></div></div>
-          <div class="conn-group"><h3>Agent tools and editors</h3><div class="conn"><span><i style="--k:#ffb020"></i>Claude Code</span><span><i style="--k:#ffb020"></i>Codex</span><span><i style="--k:#ffb020"></i>Gemini CLI</span><span><i style="--k:#3fe3ff"></i>Aether</span><span><i style="--k:#3fe3ff"></i>VS Code</span><span><i style="--k:#3fe3ff"></i>Cursor</span><span><i style="--k:#3fe3ff"></i>Antigravity</span></div></div>
+          <div class="conn-group"><h3>Agent tools and editors</h3><div class="conn"><span><i style="--k:#ffb020"></i>Claude Code</span><span><i style="--k:#ffb020"></i>Codex</span><span><i style="--k:#ffb020"></i>Gemini CLI</span><span><i style="--k:#3fe3ff"></i>Aether Code</span><span><i style="--k:#3fe3ff"></i>VS Code</span><span><i style="--k:#3fe3ff"></i>Cursor</span><span><i style="--k:#3fe3ff"></i>Antigravity</span></div></div>
         </div>
       </div>
     </section>
@@ -235,10 +235,10 @@
       <div class="foot-grid">
         <div>
           <a class="brand" href="index.html"><img src="assets/logo-64.png" alt="" width="32" height="32"><span>Aether</span></a>
-          <p class="small">Tools for making things: code, games, plans and programs. Free to download and use.</p>
+          <p class="small">Tools for making things: code, games, plans, videos and programs. Free to download and use.</p>
         </div>
-        <div><h4>The family</h4><ul><li><a href="aether.html">Aether</a></li><li><a href="game-maker.html">Aether Game Maker</a></li><li><a href="lab.html">Aether Lab</a></li><li><a href="script.html">Aether Script</a></li></ul></div>
-        <div><h4>Get it</h4><ul><li><a href="download.html">Download</a></li><li><a href="download.html#new">What is new</a></li><li><a href="script.html#aether-script">Aether Script tools</a></li><li><a href="https://github.com/Redfire3248/aether-download/releases">Releases on GitHub</a></li></ul></div>
+        <div><h4>The family</h4><ul><li><a href="aether.html">Aether Code</a></li><li><a href="game-maker.html">Aether Game Maker</a></li><li><a href="lab.html">Aether Lab</a></li><li><a href="studio.html">Aether Studio</a></li><li><a href="script.html">Aether Script</a></li></ul></div>
+        <div><h4>Get it</h4><ul><li><a href="download.html">Download</a></li><li><a href="download.html#new">What is new</a></li><li><a href="script.html#aether-script">Aether Script tools</a></li></ul></div>
         <div><h4>Learn</h4><ul><li><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs</a></li><li><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace</a></li><li><a href="https://github.com/Redfire3248/aether-marketplace">Make an extension</a></li></ul></div>
       </div>
       <p class="foot-word" aria-hidden="true">AETHER</p>

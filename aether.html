@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aether: the code editor for everything</title>
-  <meta name="description" content="Aether is a fast code editor with AI (local and cloud), a debugger, a terminal, Git, a PDF editor, Arduino with a simulator, and apps you can make into .exe and .apk files.">
+  <title>Aether Code: the code editor for everything</title>
+  <meta name="description" content="Aether Code is a fast code editor with AI (local and cloud), a debugger, a terminal, Git, a PDF editor, Arduino with a simulator, and apps you can make into .exe and .apk files.">
   <meta name="theme-color" content="#05070f">
   <meta property="og:title" content="Aether: the code editor for everything">
-  <meta property="og:description" content="Aether is a fast code editor with AI (local and cloud), a debugger, a terminal, Git, a PDF editor, Arduino with a simulator, and apps you can make into .exe and .apk files.">
+  <meta property="og:description" content="Aether Code is a fast code editor with AI (local and cloud), a debugger, a terminal, Git, a PDF editor, Arduino with a simulator, and apps you can make into .exe and .apk files.">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/logo-64.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/logo-192.png">
@@ -26,7 +26,7 @@
   <header class="nav">
     <div class="nav-in">
       <a class="brand" href="index.html" aria-label="Aether, home"><img src="assets/logo-64.png" alt="" width="32" height="32"><span>Aether</span></a>
-      <nav class="nav-links" aria-label="Main"><a href="aether.html" aria-current="page">Aether</a><a href="game-maker.html">Game Maker</a><a href="lab.html">Aether Lab</a><a href="script.html">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a></nav>
+      <nav class="nav-links" aria-label="Main"><a href="aether.html" aria-current="page">Aether Code</a><a href="game-maker.html">Game Maker</a><a href="lab.html">Aether Lab</a><a href="studio.html">Aether Studio</a><a href="script.html">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a></nav>
       <div class="nav-tools">
         <div class="theme-pick">
           <button class="icon-btn" id="theme-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu" aria-label="Change the theme"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#palette"/></svg></button>
@@ -37,7 +37,7 @@
       </div>
     </div>
   </header>
-  <div class="nav-panel" id="nav-panel" hidden><a href="aether.html" aria-current="page"><img src="assets/logo-64.png" alt="" width="26" height="26">Aether</a><a href="game-maker.html"><img src="assets/game-maker-logo-64.png" alt="" width="26" height="26">Game Maker</a><a href="lab.html"><img src="assets/lab-logo-64.png" alt="" width="26" height="26">Aether Lab</a><a href="script.html"><img src="img/aether-script.png" alt="" width="26" height="26">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Marketplace</a><a href="https://redfire3248.github.io/aether-marketplace/docs.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Docs</a><a class="btn" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a></div>
+  <div class="nav-panel" id="nav-panel" hidden><a href="aether.html" aria-current="page"><img src="assets/logo-64.png" alt="" width="26" height="26">Aether Code</a><a href="game-maker.html"><img src="assets/game-maker-logo-64.png" alt="" width="26" height="26">Game Maker</a><a href="lab.html"><img src="assets/lab-logo-64.png" alt="" width="26" height="26">Aether Lab</a><a href="studio.html"><img src="assets/studio-logo-64.png" alt="" width="26" height="26">Aether Studio</a><a href="script.html"><img src="img/aether-script.png" alt="" width="26" height="26">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Marketplace</a><a href="https://redfire3248.github.io/aether-marketplace/docs.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Docs</a><a class="btn" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a></div>
   <main id="main">
     <section class="hero" aria-labelledby="hero-h">
       <div class="hero-fallback" aria-hidden="true"></div>
@@ -45,19 +45,19 @@
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="wrap p-hero">
         <img class="hero-logo rise" src="assets/logo-192.png" alt="" width="170" height="170">
-        <p class="chip-tag rise" style="--d:1"><b>Aether</b><span>The code editor</span></p>
+        <p class="chip-tag rise" style="--d:1"><b>Aether Code</b><span>The code editor</span></p>
         <h1 class="display rise" style="--d:2" id="hero-h">The code editor <span class="grad">for everything.</span></h1>
         <p class="lead rise" style="--d:3">Write code in any language with AI at your side. Debug it, run it, put it on Git, and turn it into a real app. Native and fast.</p>
         <div class="cta center rise" style="--d:4">
-          <a class="btn big magnet dl-main" href="https://github.com/Redfire3248/aether-download/releases/latest/download/Aether-Setup.exe"><svg class="ic dl-ic" aria-hidden="true"><use href="assets/icons.svg#windows"/></svg><span class="dl-label">Download for Windows</span></a>
+          <span class="btn big dl-main off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Setup.exe" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg><span class="dl-label">Coming soon</span></span>
           <a class="btn big ghost" href="#tools">See every tool<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
         </div>
-        <p class="meta rise" style="--d:5"><span class="dl-version">Version 2.0</span><span class="dl-size"></span>&nbsp;·&nbsp;<span class="dl-os">Windows 10 and 11</span></p>
+        <p class="meta rise" style="--d:5"><span>Coming soon</span>&nbsp;·&nbsp;<span class="dl-os">Windows 10 and 11</span></p>
       </div>
       <div class="wrap showcase rise" style="--d:6">
         <figure class="device" data-fallback="editor">
-          <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/logo-64.png" alt="">Aether</b></div>
-          <div class="device-view"><img src="assets/shots/aether.webp" alt="Aether's code editor with a project open" decoding="async"><div class="device-empty"><img src="assets/logo-192.png" alt=""><b>Aether</b><span>A picture of the app is on its way.</span></div></div>
+          <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/logo-64.png" alt="">Aether Code</b></div>
+          <div class="device-view"><img src="assets/shots/aether.webp" alt="Aether's code editor with a project open" decoding="async"><div class="device-empty"><img src="assets/logo-192.png" alt=""><b>Aether Code</b><span>A picture of the app is on its way.</span></div></div>
         </figure>
       </div>
     </section>
@@ -232,10 +232,10 @@
         </header>
         <div class="tour">
           <div class="tour-steps">
-            <article class="tstep on" data-name="Code"><span class="no">01</span><h3>Write in any language</h3><p>Colours, suggestions and a terminal that understand your language. One key runs it.</p><img src="img/code.webp" alt="A program open in Aether's code editor" width="1600" height="850" loading="lazy"></article>
+            <article class="tstep on" data-name="Code"><span class="no">01</span><h3>Write in any language</h3><p>Colours, suggestions and a terminal that understand your language. One key runs it.</p><img src="img/code.webp" alt="A program open in Aether Code" width="1600" height="850" loading="lazy"></article>
             <article class="tstep" data-name="App Maker"><span class="no">02</span><h3>Build a phone app</h3><p>Put a screen together from parts and write what they do. One click makes the .apk.</p><img src="img/apps.webp" alt="A quiz app running in the App Maker" width="1600" height="850" loading="lazy"></article>
             <article class="tstep" data-name="Arduino"><span class="no">03</span><h3>Circuits with no board</h3><p>Wire up parts on a breadboard, write the sketch and watch it run.</p><img src="img/arduino.webp" alt="An LED circuit being simulated beside its code" width="1600" height="850" loading="lazy"></article>
-            <article class="tstep" data-name="PDF"><span class="no">04</span><h3>Change any PDF</h3><p>Edit the text already in a PDF, read scanned pages, and move its pictures.</p><img src="img/pdf.webp" alt="A PDF open in Aether's PDF editor" width="1600" height="850" loading="lazy"></article>
+            <article class="tstep" data-name="PDF"><span class="no">04</span><h3>Change any PDF</h3><p>Edit the text already in a PDF, read scanned pages, and move its pictures.</p><img src="img/pdf.webp" alt="A PDF open in Aether Code's PDF editor" width="1600" height="850" loading="lazy"></article>
             <article class="tstep" data-name="Marketplace"><span class="no">05</span><h3>Make it yours</h3><p>Themes, pets and tools from the Marketplace, installed in one click.</p><img src="img/market.webp" alt="The Aether Marketplace inside Aether" width="1600" height="850" loading="lazy"></article>
           </div>
           <div class="tour-pin" aria-hidden="true">
@@ -256,10 +256,10 @@
           <h2 class="h2 split" id="go-h">Start <span class="g">writing.</span></h2>
           <p class="lead">Free, with no account.</p>
           <div class="cta center">
-            <a class="btn big magnet dl-main" href="https://github.com/Redfire3248/aether-download/releases/latest/download/Aether-Setup.exe"><svg class="ic dl-ic" aria-hidden="true"><use href="assets/icons.svg#windows"/></svg><span class="dl-label">Download for Windows</span></a>
+            <span class="btn big dl-main off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Setup.exe" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg><span class="dl-label">Coming soon</span></span>
             <a class="btn big ghost" href="download.html#apps">All the apps</a>
           </div>
-          <p class="meta" style="justify-content:center"><span class="dl-version">Version 2.0</span><span class="dl-size"></span></p>
+          <p class="meta" style="justify-content:center"><span>Coming soon</span></p>
         </div>
       </div>
     </section>
@@ -270,10 +270,10 @@
       <div class="foot-grid">
         <div>
           <a class="brand" href="index.html"><img src="assets/logo-64.png" alt="" width="32" height="32"><span>Aether</span></a>
-          <p class="small">Tools for making things: code, games, plans and programs. Free to download and use.</p>
+          <p class="small">Tools for making things: code, games, plans, videos and programs. Free to download and use.</p>
         </div>
-        <div><h4>The family</h4><ul><li><a href="aether.html">Aether</a></li><li><a href="game-maker.html">Aether Game Maker</a></li><li><a href="lab.html">Aether Lab</a></li><li><a href="script.html">Aether Script</a></li></ul></div>
-        <div><h4>Get it</h4><ul><li><a href="download.html">Download</a></li><li><a href="download.html#new">What is new</a></li><li><a href="script.html#aether-script">Aether Script tools</a></li><li><a href="https://github.com/Redfire3248/aether-download/releases">Releases on GitHub</a></li></ul></div>
+        <div><h4>The family</h4><ul><li><a href="aether.html">Aether Code</a></li><li><a href="game-maker.html">Aether Game Maker</a></li><li><a href="lab.html">Aether Lab</a></li><li><a href="studio.html">Aether Studio</a></li><li><a href="script.html">Aether Script</a></li></ul></div>
+        <div><h4>Get it</h4><ul><li><a href="download.html">Download</a></li><li><a href="download.html#new">What is new</a></li><li><a href="script.html#aether-script">Aether Script tools</a></li></ul></div>
         <div><h4>Learn</h4><ul><li><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs</a></li><li><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace</a></li><li><a href="https://github.com/Redfire3248/aether-marketplace">Make an extension</a></li></ul></div>
       </div>
       <p class="foot-word" aria-hidden="true">AETHER</p>

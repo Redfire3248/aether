@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aether Studio: video, pictures, sound and motion</title>
+  <meta name="description" content="Aether Studio: edit videos on a timeline, retouch pictures in layers, clean up sound and animate titles, with an AI assistant. Coming soon.">
+  <meta name="theme-color" content="#05070f">
+  <meta property="og:title" content="Aether Studio: video, pictures, sound and motion">
+  <meta property="og:description" content="Aether Studio: edit videos on a timeline, retouch pictures in layers, clean up sound and animate titles, with an AI assistant. Coming soon.">
+  <meta property="og:image" content="assets/studio-logo.png">
+  <link rel="icon" href="assets/studio-logo-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=7">
+  <script>try{var t=localStorage.getItem('aether-site-theme');if(t&&/Paper/.test(t))document.documentElement.dataset.mode='light'}catch(e){}</script>
+
+</head>
+<body data-page="studio">
+  <a class="skip" href="#main">Skip to the page</a>
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <div class="bg-lights" aria-hidden="true"><i></i><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="index.html" aria-label="Aether, home"><img src="assets/logo-64.png" alt="" width="32" height="32"><span>Aether</span></a>
+      <nav class="nav-links" aria-label="Main"><a href="aether.html">Aether Code</a><a href="game-maker.html">Game Maker</a><a href="lab.html">Aether Lab</a><a href="studio.html" aria-current="page">Aether Studio</a><a href="script.html">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a></nav>
+      <div class="nav-tools">
+        <div class="theme-pick">
+          <button class="icon-btn" id="theme-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu" aria-label="Change the theme"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#palette"/></svg></button>
+          <div class="theme-menu" id="theme-menu" role="group" aria-label="Themes" hidden></div>
+        </div>
+        <a class="btn small nav-get magnet" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download</a>
+        <button class="icon-btn nav-menu" id="nav-menu" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-panel" id="nav-panel" hidden><a href="aether.html"><img src="assets/logo-64.png" alt="" width="26" height="26">Aether Code</a><a href="game-maker.html"><img src="assets/game-maker-logo-64.png" alt="" width="26" height="26">Game Maker</a><a href="lab.html"><img src="assets/lab-logo-64.png" alt="" width="26" height="26">Aether Lab</a><a href="studio.html" aria-current="page"><img src="assets/studio-logo-64.png" alt="" width="26" height="26">Aether Studio</a><a href="script.html"><img src="img/aether-script.png" alt="" width="26" height="26">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Marketplace</a><a href="https://redfire3248.github.io/aether-marketplace/docs.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Docs</a><a class="btn" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a></div>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="hero-fallback" aria-hidden="true"></div>
+      <canvas class="hero-gl" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap p-hero">
+        <div class="st-hero-logo rise"><img src="assets/studio-logo.png" alt="" width="220" height="220"></div>
+        <p class="chip-tag rise" style="--d:1"><b>Coming</b><span>Aether Studio</span></p>
+        <h1 class="display rise" style="--d:2" id="hero-h">Videos, pictures and sound. <span class="grad">One studio.</span></h1>
+        <p class="lead rise" style="--d:3">Edit videos on a timeline, retouch pictures in layers, clean up sound and animate titles, all in one native app, with an AI assistant that does the busy work from a prompt.</p>
+        <div class="cta center rise" style="--d:4">
+          <span class="btn big off" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg>Being made now</span>
+          <a class="btn big ghost" href="#studios">See the studios<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
+        </div>
+        <p class="meta rise" style="--d:5"><span>Coming soon</span>&nbsp;·&nbsp;<span>Free, no account, no admin rights</span>&nbsp;·&nbsp;<span>Windows 10 and 11</span></p>
+      </div>
+    </section>
+
+    <section class="sec" id="studios" aria-labelledby="st-h">
+      <div class="wrap">
+        <header class="sec-head center">
+          <p class="eyebrow" data-r>The studios</p>
+          <h2 class="h2 split" id="st-h">Four studios, <span class="g">one place.</span></h2>
+          <p class="lead" data-r>Each studio is a tool of its own, and they share one library, so a picture you retouch or a sound you clean is ready in your video at once.</p>
+        </header>
+        <div class="bento">
+          <article class="tile card glow w3" data-r>
+            <div class="tile-art"><div class="st-tl" aria-hidden="true"><div class="st-trk v"><i style="left:4%;width:34%"></i><i style="left:40%;width:28%"></i><i style="left:70%;width:26%"></i></div><div class="st-trk v2"><i style="left:22%;width:40%"></i></div><div class="st-trk a"><i style="left:4%;width:92%"></i></div><span class="st-head"></span></div></div>
+            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#play"/></svg>Video Studio</h3><p>Cut, trim and arrange clips on many tracks. Colour, speed, keyframes, transitions and captions, then export to MP4 or a GIF.</p></div>
+          </article>
+          <article class="tile card glow w3" data-r style="--i:1">
+            <div class="tile-art"><div class="st-layers" aria-hidden="true"><i></i><i></i><i></i></div></div>
+            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#layers"/></svg>Image Studio</h3><p>Layers, masks and blend modes, with brushes, healing and a one-click background remover. Open PSD-style work and keep every layer.</p></div>
+          </article>
+          <article class="tile card glow w2" data-r>
+            <div class="tile-art"><div class="st-wave" aria-hidden="true"><i style="--h:30"></i><i style="--h:55"></i><i style="--h:80"></i><i style="--h:45"></i><i style="--h:95"></i><i style="--h:60"></i><i style="--h:35"></i><i style="--h:70"></i><i style="--h:50"></i><i style="--h:85"></i><i style="--h:40"></i><i style="--h:65"></i><i style="--h:90"></i><i style="--h:55"></i><i style="--h:30"></i><i style="--h:75"></i><i style="--h:45"></i><i style="--h:60"></i><i style="--h:80"></i><i style="--h:35"></i><i style="--h:55"></i><i style="--h:70"></i><i style="--h:40"></i><i style="--h:65"></i></div></div>
+            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#wave"/></svg>Audio Studio</h3><p>Record, cut and mix sound. Take out noise and hum, level the voice, and add music under it.</p></div>
+          </article>
+          <article class="tile card glow w2" data-r style="--i:1">
+            <div class="tile-art"><div class="st-motion" aria-hidden="true"><b>Title</b><span class="st-key" style="left:12%"></span><span class="st-key" style="left:50%"></span><span class="st-key" style="left:86%"></span></div></div>
+            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#spark"/></svg>Motion Studio</h3><p>Animated titles, lower thirds and logos, with keys on a timeline and easing you can see.</p></div>
+          </article>
+          <article class="tile card glow w2" data-r style="--i:2">
+            <div class="tile-art"><div class="st-pdf" aria-hidden="true"><i></i><i></i><i></i><b></b></div></div>
+            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#pdf"/></svg>PDF editor</h3><p>Moves here from Aether Code: fill and sign forms, edit text and pictures, and join or split files.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="ai-h">
+      <div class="wrap row">
+        <div>
+          <p class="eyebrow" data-r>AI Creative Assistant</p>
+          <h2 class="h2 split" id="ai-h">Say what you want. <span class="g">See it done.</span></h2>
+          <p class="lead" data-r>Tell the assistant what to change, and it edits your project with steps you can see, undo and change.</p>
+          <ul class="list" data-r>
+            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>"Cut the pauses":</b> it finds the silences in a talk and trims them.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>"Make it warmer":</b> it grades the colour of every clip the same way.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>"Add captions":</b> it writes them from the speech, timed to the words.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>Any AI:</b> on your own PC, or a cloud model you choose.</span></li>
+          </ul>
+        </div>
+        <figure class="device float-y" data-r>
+          <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/studio-logo-64.png" alt="">Aether Studio</b></div>
+          <div class="device-view"><div class="device-empty" style="opacity:1"><img src="assets/studio-logo-192.png" alt=""><b>Aether Studio</b><span>Pictures of the app come when it is out.</span></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="fam2-h">
+      <div class="wrap">
+        <header class="sec-head center">
+          <p class="eyebrow" data-r>Part of the family</p>
+          <h2 class="h2 split" id="fam2-h">Works with <span class="g">the other apps.</span></h2>
+        </header>
+        <div class="points">
+          <article class="point card" data-r><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#pad"/></svg></span><h3>Game Maker</h3><p>Trailers for your game, sound effects cleaned up, and sprites cut out of pictures.</p></article>
+          <article class="point card" data-r style="--i:1"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#palette"/></svg></span><h3>The same themes</h3><p>One look, the same themes and the same keys as Aether Code, Game Maker and Lab.</p></article>
+          <article class="point card" data-r style="--i:2"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#bag"/></svg></span><h3>The Marketplace</h3><p>Extensions that say they work in Studio add effects, presets and tools.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec final" aria-labelledby="go-h">
+      <div class="wrap">
+        <div class="final-card card glow" data-r>
+          <div class="rays" aria-hidden="true"></div>
+          <img class="big-logo" src="assets/studio-logo-192.png" alt="" width="140" height="140">
+          <h2 class="h2 split" id="go-h">Coming <span class="g">soon.</span></h2>
+          <p class="lead">Aether Studio is being made now. It will be free, with no account.</p>
+          <div class="cta center">
+            <a class="btn big ghost" href="index.html#family">See the family</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="assets/logo-64.png" alt="" width="32" height="32"><span>Aether</span></a>
+          <p class="small">Tools for making things: code, games, plans, videos and programs. Free to download and use.</p>
+        </div>
+        <div><h4>The family</h4><ul><li><a href="aether.html">Aether Code</a></li><li><a href="game-maker.html">Aether Game Maker</a></li><li><a href="lab.html">Aether Lab</a></li><li><a href="studio.html">Aether Studio</a></li><li><a href="script.html">Aether Script</a></li></ul></div>
+        <div><h4>Get it</h4><ul><li><a href="download.html">Download</a></li><li><a href="download.html#new">What is new</a></li><li><a href="script.html#aether-script">Aether Script tools</a></li></ul></div>
+        <div><h4>Learn</h4><ul><li><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs</a></li><li><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace</a></li><li><a href="https://github.com/Redfire3248/aether-marketplace">Make an extension</a></li></ul></div>
+      </div>
+      <p class="foot-word" aria-hidden="true">AETHER</p>
+      <div class="foot-bottom small"><span>Made by Redfire3248. All rights reserved.</span><span>No tracking, no account.</span></div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js?v=6" defer></script>
+  <script src="assets/js/aurora.js?v=4" defer></script>
+  <script src="assets/js/fx.js?v=4" defer></script>
+</body>
+</html>
