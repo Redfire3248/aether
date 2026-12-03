@@ -119,10 +119,8 @@ code { background: var(--glass-2); border: 1px solid var(--line); padding: .08em
   display: inline-flex; align-items: center; gap: 6px; max-width: 0; overflow: hidden; white-space: nowrap; opacity: 0;
   transform: translateX(-6px); transition: max-width .38s var(--ease), opacity .25s .06s, transform .38s var(--ease), padding .38s var(--ease);
 }
-.nav-links a:hover > img, .nav-links a:focus-visible > img, .nav-links a:hover > .nl-ic, .nav-links a:focus-visible > .nl-ic {
-  max-width: 0; margin: 0; opacity: 0; transform: scale(.4) rotate(-12deg);
-}
-.nav-links a:hover .nl-name, .nav-links a:focus-visible .nl-name { max-width: 160px; opacity: 1; transform: none; padding-inline: 4px; }
+.nav-links a:hover > img, .nav-links a:focus-visible > img, .nav-links a:hover > .nl-ic, .nav-links a:focus-visible > .nl-ic { opacity: 1; filter: none; transform: scale(1.08); }
+.nav-links a:hover .nl-name, .nav-links a:focus-visible .nl-name { max-width: 160px; opacity: 1; transform: none; padding-left: 8px; padding-right: 2px; }
 @media (prefers-reduced-motion: reduce) { .nav-links a > img, .nav-links a > .nl-ic, .nav-links .nl-name { transition: none; } }
 .nav-tools { display: flex; align-items: center; gap: 6px; margin-left: 8px; }
 .icon-btn {
