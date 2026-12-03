@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aether Studio guide</title>
+  <meta name="description" content="How to use Aether Studio: the start screen, projects, the project page, tracks and layers, saving and undo, the PDF editor and the picture tools, and what is coming next.">
+  <meta name="theme-color" content="#05070f">
+  <meta property="og:title" content="Aether Studio guide">
+  <meta property="og:description" content="How to use Aether Studio, the media app of the Aether family, and what is coming next.">
+  <meta property="og:image" content="assets/studio-logo.png">
+  <link rel="icon" href="assets/studio-logo-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=8">
+  <script>try{var t=localStorage.getItem('aether-site-theme');if(t&&/Paper/.test(t))document.documentElement.dataset.mode='light'}catch(e){}</script>
+
+</head>
+<body data-page="studio">
+  <a class="skip" href="#main">Skip to the page</a>
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <div class="bg-lights" aria-hidden="true"><i></i><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="index.html" aria-label="Aether, home"><img src="assets/logo-64.png" alt="" width="32" height="32"><span>Aether</span></a>
+      <nav class="nav-links" aria-label="Main"><a href="aether.html">Aether Code</a><a href="game-maker.html">Game Maker</a><a href="lab.html">Aether Lab</a><a href="studio.html" aria-current="page">Aether Studio</a><a href="script.html">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs<svg class="ic " aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a></nav>
+      <div class="nav-tools">
+        <div class="theme-pick">
+          <button class="icon-btn" id="theme-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu" aria-label="Change the theme"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#palette"/></svg></button>
+          <div class="theme-menu" id="theme-menu" role="group" aria-label="Themes" hidden></div>
+        </div>
+        <a class="btn small nav-get magnet" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download</a>
+        <button class="icon-btn nav-menu" id="nav-menu" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-panel" id="nav-panel" hidden><a href="aether.html"><img src="assets/logo-64.png" alt="" width="26" height="26">Aether Code</a><a href="game-maker.html"><img src="assets/game-maker-logo-64.png" alt="" width="26" height="26">Game Maker</a><a href="lab.html"><img src="assets/lab-logo-64.png" alt="" width="26" height="26">Aether Lab</a><a href="studio.html" aria-current="page"><img src="assets/studio-logo-64.png" alt="" width="26" height="26">Aether Studio</a><a href="script.html"><img src="img/aether-script.png" alt="" width="26" height="26">Aether Script</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Marketplace</a><a href="https://redfire3248.github.io/aether-marketplace/docs.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Docs</a><a class="btn" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a></div>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="hero-fallback" aria-hidden="true"></div>
+      <canvas class="hero-gl" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap p-hero">
+        <div class="st-hero-logo rise"><img src="assets/studio-logo.png" alt="" width="160" height="160"></div>
+        <p class="chip-tag rise" style="--d:1"><b>Guide</b><span>Aether Studio</span></p>
+        <h1 class="display rise" style="--d:2" id="hero-h">Aether Studio, <span class="grad">step by step.</span></h1>
+        <p class="lead rise" style="--d:3">How to use the media app of the Aether family: projects, the workspace, saving and undo, and the tools that are in it today. Parts still being made are marked <b>Coming</b>.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-label="The guide">
+      <div class="wrap guide">
+        <nav class="guide-toc card" aria-label="On this page">
+          <b>On this page</b>
+          <a href="#what">What it is</a>
+          <a href="#get">Getting it</a>
+          <a href="#start">The start screen</a>
+          <a href="#projects">Projects</a>
+          <a href="#page">The project page</a>
+          <a href="#tracks">Tracks and layers</a>
+          <a href="#save">Saving and undo</a>
+          <a href="#pdf">The PDF editor</a>
+          <a href="#pictures">Picture tools</a>
+          <a href="#look">Themes and look</a>
+          <a href="#keys">Keys</a>
+          <a href="#next">Coming next</a>
+        </nav>
+
+        <div class="guide-body">
+          <section class="card" id="what">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#spark"/></svg>What Aether Studio is</h2>
+            <p>Aether Studio is the Aether app for <b>videos, pictures, sound and motion</b>. It sits beside Aether Code (code), Aether Game Maker (games) and Aether Lab (plans and agents), with the same look, themes and keys.</p>
+            <p>It is a native Windows app: it opens fast, works without the internet, and needs no account.</p>
+            <p class="note">Aether Studio is being made now. This guide says what works today. The parts marked <span class="soon">Coming</span> are planned and not in the app yet.</p>
+          </section>
+
+          <section class="card" id="get">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Getting it <span class="soon">Coming</span></h2>
+            <p>The download is not out yet. When it is, it comes from the <a href="download.html">download page</a>.</p>
+            <ul>
+              <li>It installs <b>for you only</b>, with no admin rights, into your own folder.</li>
+              <li>It runs on <b>Windows 10 and 11</b>.</li>
+              <li>It <b>updates itself</b>: it looks for a new version when it opens and every 4 hours, installs it quietly while you work, then offers <b>Restart now</b>. You can turn this off in Settings &gt; About.</li>
+              <li>Your projects and settings stay when you update or reinstall.</li>
+            </ul>
+          </section>
+
+          <section class="card" id="start">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg>The start screen</h2>
+            <p>Aether Studio opens on a <b>stage</b>: a big moving preview of what you can make, with the four kinds of project beside it.</p>
+            <ol>
+              <li>Pick a kind: <b>Video</b>, <b>Picture</b>, <b>Audio</b> or <b>Motion</b>. Each has a little moving picture of what it makes.</li>
+              <li>Type a name in the name box.</li>
+              <li>Press <b>Start</b>. The new project opens in its own tab.</li>
+            </ol>
+            <h3>Your library</h3>
+            <p>Under the stage is your library: every project you made, as cards with a picture. Filter it by kind, search it by name, and show it as <b>posters</b> or <b>rows</b>. Click a project to carry on with it.</p>
+            <h3>What to make</h3>
+            <p>The <b>PDF</b> row under What to make opens the PDF editor, and <b>Open</b> opens a project or a file from anywhere.</p>
+          </section>
+
+          <section class="card" id="projects">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#layers"/></svg>Projects</h2>
+            <p>Each project is a <b>folder</b> in <code>Documents\Aether Studio</code>. Inside it are:</p>
+            <ul>
+              <li>the project file, ending in <code>.astudio</code>: the tracks, layers and settings;</li>
+              <li>a <code>media</code> folder for the videos, pictures and sounds the project uses.</li>
+            </ul>
+            <p>To open a project, click it in the library, use <b>Open File</b>, drag its <code>.astudio</code> file onto the window, or open the file with Aether Studio from Windows. The <b>project chip</b> in the title bar takes you back to the start screen.</p>
+          </section>
+
+          <section class="card" id="page">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#play"/></svg>The project page</h2>
+            <p>An open project is a studio workspace in its own tab:</p>
+            <ul>
+              <li><b>The stage</b> in the middle shows the picture at the project's size.</li>
+              <li><b>The timeline</b> under it has a ruler and a lane for each track.</li>
+              <li><b>The Layers panel</b> shows a picture project's layers.</li>
+              <li><b>The inspector</b> on the right shows what you selected, the project's settings, and the History.</li>
+            </ul>
+            <h3>Project settings</h3>
+            <p>In the inspector, set the project's <b>size</b>, <b>frames a second</b>, <b>sound</b> and <b>background</b>.</p>
+            <h3>Which box you are in</h3>
+            <p>The box you click in gets the accent outline, as in the other Aether apps, and the outline moves when you click another box.</p>
+          </section>
+
+          <section class="card" id="tracks">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#code"/></svg>Tracks and layers</h2>
+            <p>Videos, sound and motion have <b>tracks</b>; pictures have <b>layers</b>. For each one you can:</p>
+            <ul>
+              <li><b>Add</b> a new one, and <b>rename</b> it;</li>
+              <li><b>mute</b> it (sound), <b>hide</b> it (picture), or <b>lock</b> it so it can not be changed;</li>
+              <li><b>move</b> it up or down, and <b>remove</b> it.</li>
+            </ul>
+            <p>The settings are sliding switches: click the switch or the words beside it. Press <kbd>Delete</kbd> to remove the selected track or layer.</p>
+          </section>
+
+          <section class="card" id="save">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Saving and undo</h2>
+            <p>Aether Studio <b>saves by itself</b>:</p>
+            <ul>
+              <li>30 seconds after a change,</li>
+              <li>when you go back to the start screen,</li>
+              <li>and when you close it.</li>
+            </ul>
+            <p>The page shows whether the project is saved. <kbd>Ctrl</kbd> + <kbd>S</kbd> saves at once.</p>
+            <h3>Undo</h3>
+            <p>Every change can be undone: <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes and <kbd>Ctrl</kbd> + <kbd>Y</kbd> redoes. The Undo and Redo buttons say which change they undo or redo. The <b>History</b> in the inspector lists every change: click one to go back to it, or forward again.</p>
+          </section>
+
+          <section class="card" id="pdf">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#pdf"/></svg>The PDF editor</h2>
+            <p>Aether Studio has Aether's PDF editor (it moved here from Aether Code; PDF files still open in Aether Code too). Open it from the <b>PDF</b> row on the start screen, from its button in the dock, or by opening a PDF file.</p>
+            <ul>
+              <li>Fill in a PDF's form fields.</li>
+              <li>Sign it: draw your signature with the mouse or a pen, and place it.</li>
+              <li>Add text, highlight, and draw on a page.</li>
+              <li>Join PDF files into one.</li>
+            </ul>
+          </section>
+
+          <section class="card" id="pictures">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#palette"/></svg>Picture tools</h2>
+            <h3>Remove a background</h3>
+            <p>Cut the subject out of a photo. <b>Instant</b> works at once on plain backgrounds; <b>Remove with AI</b> handles hard ones like hair and busy scenes (it needs the free rembg Python package). The result is a picture with a see-through background.</p>
+            <h3>AI Image Studio</h3>
+            <p>Describe a picture and get it. It runs a light Stable Diffusion model on your own graphics card, so it is private and free (it needs Python with PyTorch). Pick a model, press Start, then describe the picture; short prompts can be filled out by your local AI first.</p>
+          </section>
+
+          <section class="card" id="look">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#feather"/></svg>Themes and look</h2>
+            <p>Aether Studio starts in <b>Studio Night</b>: warm graphite with a coral accent and tungsten amber, its own look in the family. Every Aether theme works in it too; pick one in Settings.</p>
+          </section>
+
+          <section class="card" id="keys">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#code"/></svg>Keys</h2>
+            <table class="keys">
+              <tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Save the project now</td></tr>
+              <tr><td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td><td>Undo</td></tr>
+              <tr><td><kbd>Ctrl</kbd> + <kbd>Y</kbd></td><td>Redo</td></tr>
+              <tr><td><kbd>Delete</kbd></td><td>Remove the selected track or layer</td></tr>
+              <tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></td><td>Every command, by name</td></tr>
+            </table>
+            <p class="note">The keys can be changed in Settings &gt; Keyboard Shortcuts, the same as in Aether Code and Game Maker.</p>
+          </section>
+
+          <section class="card" id="next">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg>Coming next</h2>
+            <p>These are planned, one at a time. Each comes in an update, so an installed Aether Studio gets it by itself.</p>
+            <h3>Video Studio <span class="soon">Coming</span></h3>
+            <p>Bring in videos, pictures and sound; cut, trim and split clips on many tracks; transitions; colour; keyframes; titles; and export to MP4 or a GIF.</p>
+            <h3>Image Studio <span class="soon">Coming</span></h3>
+            <p>Layers with blend modes and masks, selections, brushes, healing, text and shapes, with the background remover and AI built in.</p>
+            <h3>Audio Studio <span class="soon">Coming</span></h3>
+            <p>Record, cut and mix sound on many tracks; take out noise; level a voice; put music under it; export WAV and MP3.</p>
+            <h3>Motion Studio <span class="soon">Coming</span></h3>
+            <p>Animated titles, lower thirds and logos, with keys on a timeline, then into a video or out as a clip.</p>
+            <h3>AI Creative Assistant <span class="soon">Coming</span></h3>
+            <p>Say what you want ("cut the pauses", "make it warmer", "add calm music under it") and it changes the project with steps you can see and undo.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="assets/logo-64.png" alt="" width="32" height="32"><span>Aether</span></a>
+          <p class="small">Tools for making things: code, games, plans, videos and programs. Free to download and use.</p>
+        </div>
+        <div><h4>The family</h4><ul><li><a href="aether.html">Aether Code</a></li><li><a href="game-maker.html">Aether Game Maker</a></li><li><a href="lab.html">Aether Lab</a></li><li><a href="studio.html">Aether Studio</a></li><li><a href="script.html">Aether Script</a></li></ul></div>
+        <div><h4>Get it</h4><ul><li><a href="download.html">Download</a></li><li><a href="download.html#new">What is new</a></li><li><a href="script.html#aether-script">Aether Script tools</a></li></ul></div>
+        <div><h4>Learn</h4><ul><li><a href="studio-guide.html">Aether Studio guide</a></li><li><a href="https://redfire3248.github.io/aether-marketplace/docs.html">Docs</a></li><li><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace</a></li><li><a href="https://github.com/Redfire3248/aether-marketplace">Make an extension</a></li></ul></div>
+      </div>
+      <p class="foot-word" aria-hidden="true">AETHER</p>
+      <div class="foot-bottom small"><span>Made by Redfire3248. All rights reserved.</span><span>No tracking, no account.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    // the contents follow the part you are reading
+    (function () {
+      var links = [].slice.call(document.querySelectorAll('.guide-toc a'));
+      var parts = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+      if (!('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { var i = parts.indexOf(e.target); links.forEach(function (a, j) { a.classList.toggle('on', j === i); }); } });
+      }, { rootMargin: '-30% 0px -60% 0px' });
+      parts.forEach(function (p) { if (p) io.observe(p); });
+    })();
+  </script>
+  <script src="assets/js/site.js?v=6" defer></script>
+  <script src="assets/js/aurora.js?v=4" defer></script>
+  <script src="assets/js/fx.js?v=4" defer></script>
+</body>
+</html>
