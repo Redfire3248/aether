@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=11">
+  <link rel="stylesheet" href="assets/css/site.css?v=12">
   <script>try{var t=localStorage.getItem('aether-site-theme');if(t&&/Paper/.test(t))document.documentElement.dataset.mode='light'}catch(e){}</script>
 
 </head>
@@ -70,7 +70,7 @@
             <ul class="get-has"><li>Editor</li><li>AI, local or cloud</li><li>Debugger</li><li>Terminal</li><li>Git</li><li>Stats</li><li>Apps (.exe, .apk)</li><li>PDF editor</li><li>Arduino and its simulator</li><li>Web preview</li></ul>
             <span class="btn get-btn off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Setup.exe" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg><span class="dl-label">Coming soon</span></span>
             <dl class="get-facts">
-              <div><dt>Version</dt><dd data-f="version">2.0.0</dd></div>
+              <div><dt>Version</dt><dd data-f="version">2.0.13</dd></div>
               <div><dt>Released</dt><dd data-f="date">-</dd></div>
               <div><dt>Download</dt><dd data-f="size">-</dd></div>
               <div><dt>Installed</dt><dd data-f="installed">-</dd></div>
@@ -93,7 +93,7 @@
             <ul class="get-has"><li>Game engine, 2D and 3D</li><li>Scene editor</li><li>Art Studio</li><li>Pixel Studio</li><li>GUI Studio</li><li>Sound Studio</li><li>Aether Script</li><li>Play in the app</li></ul>
             <span class="btn get-btn off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Game-Maker-Setup.exe" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg><span class="dl-label">Coming soon</span></span>
             <dl class="get-facts">
-              <div><dt>Version</dt><dd data-f="version">2.0.0</dd></div>
+              <div><dt>Version</dt><dd data-f="version">2.0.13</dd></div>
               <div><dt>Released</dt><dd data-f="date">-</dd></div>
               <div><dt>Download</dt><dd data-f="size">-</dd></div>
               <div><dt>Installed</dt><dd data-f="installed">-</dd></div>
@@ -155,7 +155,7 @@
             <ul class="get-has"><li>Multi-track video</li><li>Colour and keyframes</li><li>Layers and masks</li><li>Background removal</li><li>Audio cleanup</li><li>Motion titles</li><li>AI assistant</li><li>PDF editor</li></ul>
             <span class="btn get-btn off" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg>Being made now</span>
             <a class="more-link" href="studio.html">Everything in Aether Studio<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-            <p class="small">The PDF editor moves here from Aether Code. Until Studio is out, PDF files still open and edit in Aether Code.</p>
+            <p class="small">Working now: the start screen, projects that save by themselves, undo, the PDF editor, background removal and AI pictures. The Video, Picture, Audio and Motion studios are being built.</p>
           </article>
 
         </div>
@@ -174,6 +174,38 @@
           <li class="card" data-r style="--i:1"><b>Open it</b><p>The apps are new and not code-signed yet, so Windows may warn you. Press <b>More info</b>, then <b>Run anyway</b>. No admin rights are needed.</p></li>
           <li class="card" data-r style="--i:2"><b>Start making</b><p>The app is on your Start menu and desktop. Each app keeps its own settings.</p></li>
         </ol>
+      </div>
+    </section>
+
+    <section class="sec" id="requirements" aria-labelledby="req-h" style="padding-top:20px">
+      <div class="wrap">
+        <header class="sec-head center">
+          <p class="eyebrow" data-r>System requirements</p>
+          <h2 class="h2 split" id="req-h">What your PC <span class="g">needs.</span></h2>
+          <p class="lead" data-r>Every app runs on the same base. Most PCs from the last ten years are fine.</p>
+        </header>
+        <div class="req card" data-r>
+          <table class="req-t">
+            <thead><tr><th scope="col"></th><th scope="col">Needs</th><th scope="col">Best with</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Windows</th><td>Windows 10 or 11, 64-bit</td><td>Windows 11</td></tr>
+              <tr><th scope="row">Processor</th><td>Any 64-bit (x64) processor, 2 cores</td><td>4 cores or more</td></tr>
+              <tr><th scope="row">Memory</th><td>4 GB</td><td>8 GB; 16 GB for 1080p video or local AI</td></tr>
+              <tr><th scope="row">Graphics</th><td>OpenGL 3.3 or DirectX 12</td><td>Any graphics card or chip from the last 8 years</td></tr>
+              <tr><th scope="row">Space</th><td>About 200 MB for each app</td><td>An SSD, and room for your projects</td></tr>
+              <tr><th scope="row">Screen</th><td>1280 x 720</td><td>1920 x 1080 or bigger</td></tr>
+              <tr><th scope="row">Internet</th><td>Not needed</td><td>Only for updates, the Marketplace and cloud AI</td></tr>
+              <tr><th scope="row">Rights</th><td>No admin rights, no account</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="req-apps">
+          <div class="req-a card" data-r><img src="assets/logo-64.png" alt="" width="32" height="32"><b>Aether Code</b><p>To run your code, the language itself (Python, Node.js, and so on). Git for Source Control. An Arduino board needs its USB driver; the simulator needs nothing.</p></div>
+          <div class="req-a card" data-r style="--i:1"><img src="assets/game-maker-logo-64.png" alt="" width="32" height="32"><b>Aether Game Maker</b><p>Nothing more. 3D games run best on a graphics card. Games you export run on Windows, in a browser and on Android.</p></div>
+          <div class="req-a card" data-r style="--i:2"><img src="assets/lab-logo-64.png" alt="" width="32" height="32"><b>Aether Lab</b><p>An AI to build with: a local model (Ollama or LM Studio), your own cloud key, or Claude Code, Codex or Gemini CLI.</p></div>
+          <div class="req-a card" data-r style="--i:3"><img src="assets/studio-logo-64.png" alt="" width="32" height="32"><b>Aether Studio</b><p>Video and sound use Windows' own Media Foundation (Windows N needs the free Media Feature Pack). AI pictures need Python with PyTorch and a graphics card with 4 GB or more; Remove with AI needs Python with rembg.</p></div>
+        </div>
+        <p class="center muted-note" style="margin-top:20px">Local AI in any app: small models run in 8 GB of memory; bigger ones want 16 GB or more and a graphics card.</p>
       </div>
     </section>
 
@@ -207,28 +239,70 @@
     <section class="sec" id="new" aria-labelledby="new-h">
       <div class="wrap-s">
         <header class="sec-head center">
-          <p class="eyebrow" data-r>Version 2.0.1</p>
+          <p class="eyebrow" data-r>Version 2.0.13</p>
           <h2 class="h2 split" id="new-h">What is <span class="g">new.</span></h2>
         </header>
         <article class="rel card newest glow" data-r>
-          <header><h3>Version 2.0.1</h3><span class="rel-new">Newest</span><time data-f="reldate"></time></header>
+          <header><h3>Version 2.0.13</h3><span class="rel-new">Newest</span><time datetime="2026-12-04">4 December 2026</time></header>
           <ul class="rel-notes">
-            <li><b>Game Maker starts with Home:</b> pick a game, or start one from a template; a new game opens straight in its main scene.</li>
-            <li><b>Code first:</b> a node's code is its own class, and the Explorer has Server and Local scripts and a + on everything.</li>
-            <li><b>Play plays what you see:</b> it saves first, and Game Maker saves by itself. It has its own look, Arcade Night.</li>
-            <li><b>Marketplace themes and pet skins</b> work in every app, and each extension says which apps it works in.</li>
-            <li><b>Aether Lab:</b> pets, the Marketplace, every Claude model with effort up to Max, diagrams drawn by the agent, and shortcuts you can change.</li>
-            <li><b>New logos</b> for every app, and a clearer AI panel.</li>
+            <li><b>UI bars with your own pictures:</b> a bar's inside, back and frame can each be a sprite. Bars can also be pieces (hearts, cells), fill from any side and slide to a new value.</li>
+            <li><b>Game Maker opens on its Engine page</b> with your game, has a new logo, and no longer shows the code editor's Files view or start page.</li>
+            <li><b>Every app opens the way you closed it:</b> your game or project comes back, unless you closed the app on its start screen.</li>
+            <li><b>Aether Studio:</b> a PDF row on the start screen, switches instead of checkboxes, a new Studio Night theme, and the box you are in is outlined.</li>
+            <li><b>Fixed:</b> Create game did nothing when the name was taken, Play in the browser opened the Documents folder, and some saved settings were read as empty.</li>
           </ul>
         </article>
         <article class="rel card" data-r>
-          <header><h3>Version 2.0.0</h3></header>
+          <header><h3>Version 2.0.12</h3><time datetime="2026-12-03">3 December 2026</time></header>
           <ul class="rel-notes">
-            <li><b>Aether is now a native app.</b> It starts in a moment, uses far less memory and is a much smaller download. Everything you had is still there.</li>
-            <li><b>Two apps instead of one.</b> Aether is the code editor; Aether Game Maker has the game engine, Art Studio, Pixel Studio, GUI Studio and Sound Studio. Each has its own logo, settings and Start menu entry.</li>
-            <li><b>No admin rights.</b> Each app installs for you only, with a Start menu and desktop shortcut and an entry in Settings, Apps to remove it.</li>
+            <li><b>Every app updates itself.</b> Aether Code, Game Maker and Studio look for a new version when they open and every 4 hours, check it, and install it quietly while you work. A small note then offers Restart now.</li>
+            <li>One release brings the new version of every app, and each app installs only its own.</li>
           </ul>
         </article>
+        <article class="rel card" data-r>
+          <header><h3>Version 2.0.10 and 2.0.11</h3><time datetime="2026-12-03">3 December 2026</time></header>
+          <ul class="rel-notes">
+            <li><b>Aether is now called Aether Code.</b> It keeps its folder and every setting.</li>
+            <li><b>Aether Script does much more of what Python does:</b> tuples and unpacking, sets, negative indexes, <code>del</code>, <code>assert</code>, <code>global</code>, funcs inside funcs, and many more built-ins.</li>
+            <li>The website and downloads moved to this site.</li>
+          </ul>
+        </article>
+        <details class="rel-more" data-r>
+          <summary><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#chevron"/></svg>Versions 2.0.0 to 2.0.7</summary>
+          <article class="rel">
+            <header><h3>Versions 2.0.5 to 2.0.7</h3><time datetime="2026-12-02">2 December 2026</time></header>
+            <ul class="rel-notes">
+              <li><b>Aether Studio opens on a start screen:</b> start a Video, Picture, Audio or Motion project, or carry on with one.</li>
+              <li><b>The project page:</b> a stage at the project's size, a timeline with tracks, layers, an inspector and a History you can click.</li>
+              <li><b>Undo and redo</b> for every change, and Studio saves by itself.</li>
+            </ul>
+          </article>
+          <article class="rel">
+            <header><h3>Versions 2.0.2 to 2.0.4</h3><time datetime="2026-12-01">1 December 2026</time></header>
+            <ul class="rel-notes">
+              <li><b>Starts about 3 times faster:</b> the window is drawn with OpenGL.</li>
+              <li><b>Game Maker</b> has its own dock, a scene view like an engine's, and Play in its status bar.</li>
+              <li>The app icons line up on the taskbar, and each app's own theme comes first.</li>
+            </ul>
+          </article>
+          <article class="rel">
+            <header><h3>Version 2.0.1</h3><time datetime="2026-12-01">1 December 2026</time></header>
+            <ul class="rel-notes">
+              <li><b>Game Maker starts with Home:</b> pick a game, or start one from a template.</li>
+              <li><b>Code first:</b> a node's code is its own class, and Play saves first.</li>
+              <li><b>Marketplace themes and pet skins</b> work in every app.</li>
+              <li><b>Aether Lab:</b> pets, the Marketplace, every Claude model, and diagrams drawn by the agent.</li>
+            </ul>
+          </article>
+          <article class="rel">
+            <header><h3>Version 2.0.0</h3><time datetime="2026-11-26">26 November 2026</time></header>
+            <ul class="rel-notes">
+              <li><b>Aether is now a native app.</b> It starts in a moment, uses far less memory and is a much smaller download.</li>
+              <li><b>Two apps instead of one:</b> Aether Code and Aether Game Maker, each with its own logo and settings.</li>
+              <li><b>No admin rights.</b> Each app installs for you only.</li>
+            </ul>
+          </article>
+        </details>
       </div>
     </section>
   </main>

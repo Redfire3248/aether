@@ -752,6 +752,23 @@ code { background: var(--glass-2); border: 1px solid var(--line); padding: .08em
 .rel-more[open] summary .ic { transform: rotate(180deg); }
 .rel-more > .rel { border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; background: none; backdrop-filter: none; }
 .muted-note { color: var(--muted); }
+/* ---------- system requirements ---------- */
+.req { padding: 8px 26px; overflow-x: auto; }
+.req-t { width: 100%; border-collapse: collapse; font-size: 15px; }
+.req-t th, .req-t td { text-align: left; padding: 14px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.req-t tbody tr:last-child th, .req-t tbody tr:last-child td { border-bottom: 0; }
+.req-t thead th { font: 600 12px var(--font-b); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.req-t tbody th { font-family: var(--font-d); font-weight: 700; white-space: nowrap; width: 1%; padding-right: 28px; }
+.req-t td { color: var(--muted); }
+.req-t td:nth-child(2) { color: var(--text); }
+.req-apps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 18px; }
+.req-a { padding: 22px; display: grid; gap: 8px; align-content: start; }
+.req-a img { width: 32px; height: 32px; }
+.req-a b { font-family: var(--font-d); font-size: 17px; }
+.req-a p { color: var(--muted); font-size: 14px; }
+@media (max-width: 1000px) { .req-apps { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .req-apps { grid-template-columns: 1fr; } .req { padding: 4px 14px; } .req-t th, .req-t td { padding: 11px 8px; } }
+
 .skel { height: 160px; border-radius: var(--r); background: linear-gradient(100deg, var(--glass) 30%, var(--glass-2) 50%, var(--glass) 70%) 0 0 / 300% 100%; animation: shimmer 1.6s linear infinite; border: 1px solid var(--line); }
 
 /* ---------- the footer ---------- */
