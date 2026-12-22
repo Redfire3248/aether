@@ -56,6 +56,7 @@
   const go = () => { if (!running) { running = true; requestAnimationFrame(draw); } };
 
   addEventListener('pointerdown', (e) => {
+    if (root.classList.contains('lite-2')) return; // a slow computer (perf.js)
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     const x = e.clientX, y = e.clientY, now = performance.now();
     const c = (i) => colours[i % colours.length] || '#3fe3ff';
@@ -108,7 +109,7 @@
     }
     if (Math.abs(tx - sx) + Math.abs(ty - sy) > .5) requestAnimationFrame(follow); else moving = false;
   };
-  addEventListener('pointermove', (e) => { tx = e.clientX; ty = e.clientY; spot.classList.add('on'); if (!moving) { moving = true; requestAnimationFrame(follow); } }, { passive: true });
+  addEventListener('pointermove', (e) => { if (root.classList.contains('lite')) return; tx = e.clientX; ty = e.clientY; spot.classList.add('on'); if (!moving) { moving = true; requestAnimationFrame(follow); } }, { passive: true });
   document.addEventListener('pointerleave', () => spot.classList.remove('on'));
 
   // ---------------------------------------------------------------- cards lean towards the mouse

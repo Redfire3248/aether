@@ -1106,3 +1106,16 @@ body[data-page='studio'] { --a1: #19c37d; --a2: #b6f23a; --a3: #3fe3c8; --on-a: 
 .keys td:first-child { width: 190px; }
 kbd { display: inline-block; font: 600 12.5px var(--font-b); color: var(--text); padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line-2); border-bottom-width: 2px; background: var(--glass-2); }
 @media (max-width: 900px) { .guide { grid-template-columns: 1fr; } .guide-toc { position: static; grid-template-columns: repeat(2, 1fr); } .guide-toc b { grid-column: 1 / -1; } }
+
+/* ---------- a slow computer (perf.js): .lite takes away what costs the most and shows the least, .lite-2 the movement too ---------- */
+.lite *, .lite *::before, .lite *::after { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+/* what was see-through glass is solid, so the words on it stay clear */
+.lite .nav.scrolled .nav-in, .lite .nav-panel, .lite .theme-menu { background: var(--bg); }
+.lite .bg-lights, .lite .grain, .lite .fx-spot, .lite .grid-glow, .lite .device-view::after { display: none; }
+.lite img, .lite .hero-logo, .lite .big-logo { filter: none !important; }
+.lite.js [data-r] { filter: none; transition-duration: .4s; }
+.lite [style*='will-change'], .lite .tilt, .lite .stage .mk, .lite .stage .device { will-change: auto; }
+.lite-2 *, .lite-2 *::before, .lite-2 *::after { animation-iteration-count: 1 !important; animation-duration: .01s !important; animation-delay: 0s !important; }
+.lite-2 .tick-track, .lite-2 .rail { animation: none !important; }
+.lite-2 .embers, .lite-2 .fx-canvas { display: none; }
+.lite-2 .fx-rip { display: none; }

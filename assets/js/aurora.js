@@ -158,7 +158,14 @@ void main(){ vec2 d = gl_PointCoord - .5; float r = length(d); float g = smooths
 
   let running = false, onScreen = true;
   // a slow computer: if frames take too long, draw the sky with fewer pixels and fewer specks (twice at most)
-  let last = 0, slow = 0, seen = 0;
+  // (perf.js looks at the whole page: its first step makes the sky cheaper, its second stops it on one frame)
+  let last = 0, slow = 0, seen = 0, calm = false, sized = false;
+  const lite = () => {
+    const c = document.documentElement.classList;
+    if (c.contains('lite') && quality > .6) { quality = .6; nDots = Math.round(N * .4); size(); }
+    calm = c.contains('lite-2');
+    if (sized) { update(); if (!running) frame(performance.now()); }
+  };
   const loop = (now) => {
     if (!running) return;
     if (last && now - last < 250) { seen++; if (now - last > 24) slow++; }
@@ -167,11 +174,12 @@ void main(){ vec2 d = gl_PointCoord - .5; float r = length(d); float g = smooths
     frame(now); requestAnimationFrame(loop);
   };
   const update = () => {
-    const go = onScreen && !document.hidden && !still;
+    const go = onScreen && !document.hidden && !still && !calm;
     if (go && !running) { running = true; requestAnimationFrame(loop); } else if (!go) running = false;
   };
   new IntersectionObserver((e) => { onScreen = e[0].isIntersecting; update(); }).observe(cv);
   document.addEventListener('visibilitychange', update);
-  size(); frame(performance.now()); update();
+  lite(); size(); frame(performance.now()); update(); sized = true;
+  addEventListener('aether-perf', lite);
   document.documentElement.classList.add('gl-on');
 })();
