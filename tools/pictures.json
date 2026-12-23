@@ -1,0 +1,32 @@
+{
+  "window": [1938, 1038],
+  "pictures": {
+    "code-window": {"shot": "c-run", "crop": [9, 9, 1609, 909]},
+    "code-moon": {"shot": "c-run", "crop": [485, 505, 985, 965]},
+    "code-ai": {"shot": "c-ai", "crop": [1262, 410, 1900, 740]},
+    "code-git": {"shot": "c-git", "crop": [117, 88, 509, 720]},
+    "code-arduino": {"shot": "c-ard1", "crop": [95, 178, 1918, 735]},
+    "game-street": {"shot": "g-play", "crop": [308, 350, 1630, 950]},
+    "game-window": {"shot": "g-scene", "crop": [9, 9, 1609, 909]},
+    "game-pixel": {"shot": "g-pixel", "crop": [18, 200, 1905, 985]},
+    "game-pixel-close": {"shot": "g-pixel", "crop": [750, 310, 1280, 840]},
+    "game-art-close": {"shot": "g-art", "crop": [580, 260, 1300, 980]},
+    "game-gui": {"shot": "g-gui", "crop": [300, 250, 1530, 960]},
+    "game-song": {"shot": "g-song", "crop": [22, 195, 1905, 985]},
+    "game-sfx": {"shot": "g-sfx", "crop": [284, 190, 1905, 990]},
+    "game-script": {"shot": "g-aes", "crop": [36, 223, 936, 962]},
+    "studio-window": {"shot": "s-video", "crop": [9, 9, 1609, 909]},
+    "studio-timeline": {"shot": "s-video", "crop": [507, 690, 1515, 956]},
+    "studio-poster": {"shot": "s-picture", "crop": [9, 205, 1909, 985]},
+    "studio-poster-close": {"shot": "s-picture", "crop": [525, 275, 1070, 965]},
+    "studio-sound": {"shot": "s-audio", "crop": [22, 245, 1482, 765]},
+    "studio-motion": {"shot": "s-motion", "crop": [22, 235, 1508, 960]},
+    "lab-window": {"shot": "l-board", "crop": [9, 38, 1609, 938]},
+    "lab-board": {"shot": "l-board", "crop": [374, 185, 1396, 960]},
+    "lab-draw": {"shot": "l-canvas", "crop": [9, 38, 1609, 938]},
+    "lab-nodes": {"shot": "l-canvas", "crop": [620, 185, 1310, 905]},
+    "lab-ask": {"shot": "l-agent", "crop": [494, 335, 1768, 742]},
+    "code-app": {"shot": "c-app", "crop": [9, 9, 1909, 1000]},
+    "code-debug": {"shot": "c-dbg2", "crop": [485, 80, 1905, 985]}
+  }
+}

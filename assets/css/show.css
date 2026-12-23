@@ -222,3 +222,11 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.005em; line-height: .98; }
 @media (min-width: 621px) { .also:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 620px) { .cut-s img { border-radius: 10px 0 0 10px; } .cut-s.off-r img { width: 210%; } }
 @media (min-width: 621px) { .also:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } }
+.duo .shot { margin-bottom: 26px; }
+.duo .facts { margin-top: 20px; }
+/* on a phone a cut picture starts at the part that matters */
+@media (max-width: 620px) {
+  .cut-s img[src*='game-pixel'] { margin-left: -54%; border-radius: 0; }
+  .cut-s img[src*='code-arduino'] { margin-left: -88%; border-radius: 0; }
+  .cut-s img[src*='studio-poster'] { margin-left: -38%; border-radius: 0; }
+}
