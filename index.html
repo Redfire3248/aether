@@ -13,8 +13,9 @@
   <link rel="apple-touch-icon" href="assets/family-logo-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css?v=13">
+  <link rel="stylesheet" href="assets/css/show.css?v=1">
   <script>try{var t=localStorage.getItem('aether-site-theme');if(t&&/Paper/.test(t))document.documentElement.dataset.mode='light'}catch(e){}</script>
   <script>(function(){var h=location.hash,m={'#versions':'download.html#new','#get':'download.html','#download':'download.html','#aether-script':'script.html#aether-script','#story':'aether.html#tour','#live':'aether.html#tools'};if(m[h])location.replace(m[h])})()</script>
 </head>
@@ -40,202 +41,119 @@
   <div class="nav-panel" id="nav-panel" hidden><a href="aether.html"><img src="assets/logo-64.png" alt="" width="26" height="26">Aether Code</a><a href="game-maker.html"><img src="assets/game-maker-logo-64.png" alt="" width="26" height="26">Game Maker</a><a href="lab.html"><img src="assets/lab-logo-64.png" alt="" width="26" height="26">Aether Lab</a><a href="studio.html"><img src="assets/studio-logo-64.png" alt="" width="26" height="26">Aether Studio</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Marketplace</a><a href="https://redfire3248.github.io/aether-marketplace/docs.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Docs</a><a href="script.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#code"/></svg>Aether Script</a><a class="btn" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a></div>
   <main id="main">
     <section class="hero" aria-labelledby="hero-h">
-      <div class="hero-fallback" aria-hidden="true"></div>
-      <canvas class="hero-gl" aria-hidden="true"></canvas>
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="wrap hero-copy">
-        <a class="chip-tag rise" style="--d:0" href="download.html#new"><b>New</b><span>Aether 2.0: native, and now two apps</span><span class="dot" aria-hidden="true"></span></a>
-        <h1 class="display rise" style="--d:1" id="hero-h" aria-label="Make anything.">
-          <span aria-hidden="true">Make <span class="rotor grad" id="rotor" data-words="anything.|code.|games.|pixel art.|plans.|circuits.|apps.|music."><span>anything.</span></span></span>
-        </h1>
-        <p class="lead rise" style="--d:2">The Aether family: a code editor, a game maker, a planner for AI agents and a language of its own. Free, with no account.</p>
-        <div class="cta center rise" style="--d:3">
-          <a class="btn big magnet" href="download.html#apps"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a>
-          <a class="btn big ghost" href="#family">Meet the family<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-        </div>
-        <p class="meta rise" style="--d:4"><span>Coming soon</span>&nbsp;·&nbsp;<span>Windows 10 and 11</span>&nbsp;·&nbsp;<span>No admin rights</span></p>
-      </div>
-
-      <div class="wrap">
-        <div class="stage rise" style="--d:5" aria-label="Pictures of Aether, Aether Game Maker and Aether Lab" role="img">
-          <div class="stage-in">
-            <figure class="device d-l" data-fallback="game" aria-hidden="true">
-              <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/game-maker-logo-64.png" alt="">Aether Game Maker</b></div>
-              <div class="device-view"><img src="assets/shots/game-maker-scene.webp" alt="" decoding="async"><div class="device-empty"><img src="assets/game-maker-logo-192.png" alt=""><b>Aether Game Maker</b></div></div>
-            </figure>
-            <figure class="device d-r" aria-hidden="true">
-              <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/lab-logo-64.png" alt="">Aether Lab</b></div>
-              <div class="device-view"><img src="assets/shots/aether-lab.webp" alt="" decoding="async"><div class="device-empty"><img src="assets/lab-logo-192.png" alt=""><b>Aether Lab</b></div></div>
-            </figure>
-            <figure class="device d-c" data-fallback="editor" aria-hidden="true">
-              <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/logo-64.png" alt="">Aether Code</b></div>
-              <div class="device-view"><img src="assets/shots/aether.webp" alt="" decoding="async"><div class="device-empty"><img src="assets/logo-192.png" alt=""><b>Aether Code</b></div></div>
-            </figure>
-          </div>
-        </div>
-      </div>
+    <div class="hero-fallback" aria-hidden="true"></div>
+    <canvas class="hero-gl" aria-hidden="true"></canvas>
+    <div class="wrap">
+    <h1 class="say rise" id="hero-h">Make <a class="w-code on" href="aether.html">code,</a> <a class="w-game" href="game-maker.html">games,</a> <a class="w-studio" href="studio.html">videos</a> and <a class="w-lab" href="lab.html">plans.</a></h1>
+    <div class="say-row rise" style="--d:1">
+    <p class="lead">Aether is four apps for Windows: a code editor, a game maker, a studio for video, pictures and sound, and a planner that works with AI. They are free, and you need no account.</p>
+    <div class="cta"><a class="btn big" href="download.html#apps">Download the apps</a><a class="btn big ghost" href="#family">See the four apps</a></div>
+    </div>
+    <div class="swap rise" style="--d:2">
+    <div class="swap-pics">
+    <a class="on" href="aether.html" tabindex="-1"><img src="img/code-window.webp" srcset="img/code-window-s.webp 760w, img/code-window.webp 1600w" sizes="(max-width: 620px) 175vw, 1320px" width="1600" height="900" alt="Aether Code with a Python program that paints the moon in the terminal" fetchpriority="high"></a>
+    <a href="game-maker.html" tabindex="-1"><img src="img/game-window.webp" srcset="img/game-window-s.webp 760w, img/game-window.webp 1600w" sizes="(max-width: 620px) 175vw, 1320px" width="1600" height="900" alt="The Lamp Hill street open in Aether Game Maker" loading="lazy" decoding="async"></a>
+    <a href="studio.html" tabindex="-1"><img src="img/studio-window.webp" srcset="img/studio-window-s.webp 760w, img/studio-window.webp 1600w" sizes="(max-width: 620px) 175vw, 1320px" width="1600" height="900" alt="A trailer on the timeline in Aether Studio" loading="lazy" decoding="async"></a>
+    <a href="lab.html" tabindex="-1"><img src="img/lab-window.webp" srcset="img/lab-window-s.webp 760w, img/lab-window.webp 1600w" sizes="(max-width: 620px) 175vw, 1320px" width="1600" height="900" alt="A task board in Aether Lab" loading="lazy" decoding="async"></a>
+    </div>
+    </div>
+    </div>
     </section>
 
-    <section class="ticker" aria-label="Languages Aether understands">
-      <div class="tick-track" aria-hidden="true">
-        <span><img src="img/lang/python.svg" alt="" width="24" height="24">Python</span><span><img src="img/lang/javascript.svg" alt="" width="24" height="24">JavaScript</span><span><img src="img/lang/cplusplus.svg" alt="" width="24" height="24">C++</span><span><img src="img/lang/rust.svg" class="ink" alt="" width="24" height="24">Rust</span><span><img src="img/lang/go.svg" alt="" width="24" height="24">Go</span><span><img src="img/lang/csharp.svg" alt="" width="24" height="24">C#</span><span><img src="img/lang/java.svg" alt="" width="24" height="24">Java</span><span><img src="img/lang/lua.svg" alt="" width="24" height="24">Lua</span><span><img src="img/lang/aether-script.png" alt="" width="24" height="24">Aether Script</span><span><img src="img/lang/typescript.svg" alt="" width="24" height="24">TypeScript</span><span><img src="img/lang/html5.svg" alt="" width="24" height="24">HTML</span><span><img src="img/lang/arduino.svg" alt="" width="24" height="24">Arduino</span>
-        <span><img src="img/lang/python.svg" alt="" width="24" height="24">Python</span><span><img src="img/lang/javascript.svg" alt="" width="24" height="24">JavaScript</span><span><img src="img/lang/cplusplus.svg" alt="" width="24" height="24">C++</span><span><img src="img/lang/rust.svg" class="ink" alt="" width="24" height="24">Rust</span><span><img src="img/lang/go.svg" alt="" width="24" height="24">Go</span><span><img src="img/lang/csharp.svg" alt="" width="24" height="24">C#</span><span><img src="img/lang/java.svg" alt="" width="24" height="24">Java</span><span><img src="img/lang/lua.svg" alt="" width="24" height="24">Lua</span><span><img src="img/lang/aether-script.png" alt="" width="24" height="24">Aether Script</span><span><img src="img/lang/typescript.svg" alt="" width="24" height="24">TypeScript</span><span><img src="img/lang/html5.svg" alt="" width="24" height="24">HTML</span><span><img src="img/lang/arduino.svg" alt="" width="24" height="24">Arduino</span>
-      </div>
+    <section class="night" aria-labelledby="hill-h">
+    <figure class="pano"><img src="img/game-street.webp" srcset="img/game-street-s.webp 760w, img/game-street.webp 1322w" sizes="100vw" width="1322" height="600" alt="A pixel art street at dusk: houses, a hill full of lit windows, a big moon, and a lamplighter with a cat" loading="lazy" decoding="async"></figure>
+    <div class="wrap pano-say">
+    <h2 class="h2" id="hill-h">This is Lamp Hill.</h2>
+    <p class="lead">It is a small game about someone who lights the street lamps before the moon goes down. We made it for these pages, so the pictures show the apps with real work in them: its code, its art, its trailer, and the plan for it.</p>
+    </div>
     </section>
 
-    <section class="sec" id="family" aria-labelledby="fam-h">
-      <div class="wrap">
-        <header class="sec-head center">
-          <p class="eyebrow" data-r>The family</p>
-          <h2 class="h2 split" id="fam-h">One family. <span class="g">Every kind of making.</span></h2>
-          <p class="lead" data-r>Each app does one thing very well, and they share one look, one set of themes and one way of working.</p>
-        </header>
-        <div class="family">
-          <a class="fam card glow c-ae wide" href="aether.html" data-r data-tilt="4">
-            <div class="fam-top"><img class="fam-logo" src="assets/logo-192.png" alt="" width="64" height="64"><div><p class="tag">Code editor</p><h3>Aether Code</h3></div></div>
-            <p>Write code in any language with AI at your side, local or cloud. Debug it, run it in the terminal, and turn it into a real app.</p>
-            <ul><li>AI</li><li>Debugger</li><li>Terminal</li><li>Git</li><li>Arduino</li><li>.exe and .apk</li></ul>
-            <span class="more-link">Explore Aether Code<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></span>
-            <img class="fam-art" src="assets/logo-192.png" alt="">
-          </a>
-          <a class="fam card glow c-gm narrow" href="game-maker.html" data-r style="--i:1" data-tilt="4">
-            <div class="fam-top"><img class="fam-logo" src="assets/game-maker-logo-192.png" alt="" width="64" height="64"><div><p class="tag">Games</p><h3>Aether Game Maker</h3></div><span class="badge">New</span></div>
-            <p>A game engine for 2D, 3D and online games, with studios for art, pixels, menus, sound and music.</p>
-            <ul><li>2D and 3D</li><li>Multiplayer</li><li>Art Studio</li><li>Music Studio</li></ul>
-            <span class="more-link">Explore Game Maker<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></span>
-            <img class="fam-art" src="assets/game-maker-logo-192.png" alt="">
-          </a>
-          <a class="fam card glow c-lab narrow" href="lab.html" data-r data-tilt="4">
-            <div class="fam-top"><img class="fam-logo" src="assets/lab-logo-192.png" alt="" width="64" height="64"><div><p class="tag">Plan and build with AI</p><h3>Aether Lab</h3></div><span class="badge" style="background:linear-gradient(110deg,#ff3b30,#ff8a3d)">New</span></div>
-            <p>Plan a project on a board and a canvas, then let AI agents build it. You check every change first.</p>
-            <ul><li>Planner</li><li>Canvas</li><li>Agents</li><li>Review</li></ul>
-            <span class="more-link">Explore Aether Lab<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></span>
-            <img class="fam-art" src="assets/lab-logo-192.png" alt="">
-          </a>
-          <a class="fam card glow c-as wide" href="script.html" data-r style="--i:1" data-tilt="4">
-            <div class="fam-top"><img class="fam-logo" src="img/aether-script.png" alt="" width="64" height="64"><div><p class="tag">Language</p><h3>Aether Script</h3></div></div>
-            <p>Aether's own language. It reads like Python, opens windows of its own and scripts games. It runs in Aether Code, Game Maker, VS Code and any terminal.</p>
-            <ul><li>Windows</li><li>Game scripts</li><li>VS Code</li><li>aes run</li></ul>
-            <span class="more-link">Explore Aether Script<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></span>
-            <img class="fam-art" src="img/aether-script.png" alt="">
-          </a>
-          <a class="fam card glow c-st wide" href="studio.html" data-r style="--i:2" data-tilt="4">
-            <div class="fam-top"><img class="fam-logo" src="assets/studio-logo-192.png" alt="" width="64" height="64"><div><p class="tag">Video, pictures, sound</p><h3>Aether Studio</h3></div><span class="badge" style="background:linear-gradient(110deg,#19c37d,#b6f23a);color:#062312">Coming</span></div>
-            <p>A creative studio in one app: edit videos on a timeline, retouch pictures in layers, clean up sound, animate titles, and let AI do the busy work.</p>
-            <ul><li>Video Studio</li><li>Image Studio</li><li>Audio Studio</li><li>Motion Studio</li><li>AI assistant</li><li>PDF editor</li></ul>
-            <span class="more-link">Explore Aether Studio<svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></span>
-            <img class="fam-art" src="assets/studio-logo-192.png" alt="">
-          </a>
-        </div>
-      </div>
+    <div id="family">
+    <section class="sec" aria-labelledby="code-h">
+    <div class="wrap">
+    <div class="head-row"><div><img class="mark" src="assets/logo-192.png" alt="" width="60" height="60"><h2 class="h2" id="code-h">Aether Code</h2></div>
+    <div><p class="lead">A code editor for any language, with the terminal, the debugger, Git and AI already in it. It can also turn your program into a Windows .exe or an Android .apk.</p><a class="go" href="aether.html">More about Aether Code</a></div></div>
+    <div class="pins">
+    <figure class="shot s12 cut-s" data-r><img src="img/code-arduino.webp" srcset="img/code-arduino-s.webp 760w, img/code-arduino.webp 1823w" sizes="(max-width: 620px) 200vw, 1320px" width="1823" height="557" alt="An Arduino sketch beside its circuit: three LEDs on a breadboard, wired to an Uno" loading="lazy" decoding="async"><figcaption><b>Arduino.</b> Wire the parts, press Simulate, and the sketch runs without a board.</figcaption></figure>
+    <figure class="shot s5 small-pic" data-r><img src="img/code-ai.webp" width="638" height="330" alt="A change from the AI, shown as a red line and a green line, with Accept all and Reject all" loading="lazy" decoding="async"><figcaption><b>AI.</b> It shows you each change. Your file stays as it is until you accept.</figcaption></figure>
+    <figure class="shot s4 small-pic dn" data-r><img src="img/code-moon.webp" width="500" height="460" alt="A terminal with a yellow moon painted in blocks" loading="lazy" decoding="async"><figcaption><b>Terminal.</b> About forty lines of Python, and tonight's moon.</figcaption></figure>
+    <figure class="shot s3 small-pic" data-r><img src="img/code-git.webp" width="392" height="632" alt="The Git panel: three changed files, a box for the message, and the last commits" loading="lazy" decoding="async"><figcaption><b>Git.</b> What changed, and a button to keep it.</figcaption></figure>
+    </div>
+    </div>
     </section>
 
-    <section class="sec" id="pick" aria-labelledby="pick-h">
-      <div class="wrap">
-        <header class="sec-head center">
-          <p class="eyebrow" data-r>Pick your Aether</p>
-          <h2 class="h2 split" id="pick-h">What do you <span class="g">want to make?</span></h2>
-        </header>
-        <div class="pick" data-r>
-          <div class="pick-tabs" role="tablist" aria-label="What you want to make" aria-orientation="vertical">
-            <button class="pick-tab c-ae" role="tab" id="pt-1" aria-controls="pp-1" aria-selected="true"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#code"/></svg></span><span>I write code<small>Apps, sites, scripts, boards</small></span></button>
-            <button class="pick-tab c-gm" role="tab" id="pt-2" aria-controls="pp-2" aria-selected="false" tabindex="-1"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#pad"/></svg></span><span>I make games<small>2D, 3D and online</small></span></button>
-            <button class="pick-tab c-lab" role="tab" id="pt-3" aria-controls="pp-3" aria-selected="false" tabindex="-1"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#layers"/></svg></span><span>I plan with AI agents<small>Boards, diagrams, reviews</small></span></button>
-            <button class="pick-tab c-as" role="tab" id="pt-4" aria-controls="pp-4" aria-selected="false" tabindex="-1"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#feather"/></svg></span><span>I am learning to code<small>An easy first language</small></span></button>
-          </div>
-          <div class="pick-panel card c-ae show" role="tabpanel" id="pp-1" aria-labelledby="pt-1">
-            <div>
-              <p class="eyebrow" style="color:var(--c2)">Aether Code</p>
-              <h3>A code editor that does it all.</h3>
-              <ul>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>AI that explains, edits and writes tests, with a model on your PC or your own cloud key.</li>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>A debugger for Python and JavaScript, a fast terminal and Git.</li>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>One click makes your program a Windows .exe or an Android .apk.</li>
-              </ul>
-              <a class="btn" href="aether.html">See Aether<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-            </div>
-            <img class="pick-logo" src="assets/logo-192.png" alt="" width="200" height="200">
-          </div>
-          <div class="pick-panel card c-gm" role="tabpanel" id="pp-2" aria-labelledby="pt-2" hidden>
-            <div>
-              <p class="eyebrow" style="color:var(--c2)">Aether Game Maker</p>
-              <h3>Make the game, then play it right there.</h3>
-              <ul>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>2D and 3D scenes, scripts and templates to start from.</li>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Draw, animate with bones, make sounds and songs, design the menus.</li>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Play with friends over Wi-Fi or online. Export to Windows, Android and the web.</li>
-              </ul>
-              <a class="btn" href="game-maker.html">See Game Maker<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-            </div>
-            <img class="pick-logo" src="assets/game-maker-logo-192.png" alt="" width="200" height="200">
-          </div>
-          <div class="pick-panel card c-lab" role="tabpanel" id="pp-3" aria-labelledby="pt-3" hidden>
-            <div>
-              <p class="eyebrow" style="color:var(--c2)">Aether Lab</p>
-              <h3>Plan it visually. Let the agents build it.</h3>
-              <ul>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Milestones, a task board, a timeline and a canvas that links to real tasks.</li>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Any AI: local models, your own cloud keys, Claude Code or Codex.</li>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Agents work in a copy. Nothing reaches your files until you accept it.</li>
-              </ul>
-              <a class="btn" href="lab.html">See Aether Lab<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-            </div>
-            <img class="pick-logo" src="assets/lab-logo-192.png" alt="" width="200" height="200">
-          </div>
-          <div class="pick-panel card c-as" role="tabpanel" id="pp-4" aria-labelledby="pt-4" hidden>
-            <div>
-              <p class="eyebrow" style="color:var(--c2)">Aether Script</p>
-              <h3>A first language that makes real things.</h3>
-              <ul>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>It reads like Python: no brackets to forget.</li>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>Open a window with buttons or a canvas in a few lines.</li>
-                <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg>The same language scripts games in Game Maker.</li>
-              </ul>
-              <a class="btn" href="script.html">See Aether Script<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-            </div>
-            <img class="pick-logo" src="img/aether-script.png" alt="" width="200" height="200">
-          </div>
-        </div>
-      </div>
+    <section class="sec night" aria-labelledby="gm-h">
+    <div class="wrap"><div class="head-row"><div><img class="mark" src="assets/game-maker-logo-192.png" alt="" width="60" height="60"><h2 class="h2" id="gm-h">Aether Game Maker</h2></div>
+    <div><p class="lead">2D, 3D and online games. You draw the characters, write the music, design the menus and press Play, all in the same window.</p><a class="go" href="game-maker.html">More about Game Maker</a></div></div></div>
+    <div class="strip" tabindex="0" role="group" aria-label="Pictures of the studios; scroll sideways">
+    <figure class="shot" style="--r:1.000"><img src="img/game-art-close.webp" width="720" height="720" alt="A lamplighter with a blue hat, an orange scarf and a burning lamp pole, beside a purple cat" loading="lazy" decoding="async"><figcaption><b>Art Studio</b> for drawn characters, with bones to move them.</figcaption></figure>
+    <figure class="shot" style="--r:1.000"><img src="img/game-pixel-close.webp" width="530" height="530" alt="The same lamplighter as pixel art" loading="lazy" decoding="async"><figcaption><b>Pixel Studio</b> for sprites, frame by frame.</figcaption></figure>
+    <figure class="shot" style="--r:2.384"><img src="img/game-song.webp" srcset="img/game-song-s.webp 760w, img/game-song.webp 1883w" sizes="(max-width: 700px) 90vw, 1000px" width="1883" height="790" alt="A song with four tracks and a piano roll" loading="lazy" decoding="async"><figcaption><b>Music Studio.</b> This is the song that plays on the street.</figcaption></figure>
+    <figure class="shot" style="--r:1.732"><img src="img/game-gui.webp" srcset="img/game-gui-s.webp 760w, img/game-gui.webp 1230w" sizes="(max-width: 700px) 90vw, 1000px" width="1230" height="710" alt="A title screen with the buttons Walk out, Settings and Go home" loading="lazy" decoding="async"><figcaption><b>GUI Studio</b> for title screens, menus and buttons.</figcaption></figure>
+    <figure class="shot" style="--r:2.026"><img src="img/game-sfx.webp" srcset="img/game-sfx-s.webp 760w, img/game-sfx.webp 1621w" sizes="(max-width: 700px) 90vw, 1000px" width="1621" height="800" alt="A sound effect as a pink wave, with sliders for its pitch, shape and tone" loading="lazy" decoding="async"><figcaption><b>SFX Studio.</b> The whoosh of a lamp being lit.</figcaption></figure>
+    </div>
     </section>
 
-    <section class="sec" aria-label="Aether in numbers" style="padding-block:20px 40px">
-      <div class="wrap">
-        <div class="stats" data-r>
-          <div class="stat"><b class="grad">4</b><span>apps in the family</span></div>
-          <div class="stat"><b class="grad">0.1 s</b><span>to open Aether Code</span></div>
-          <div class="stat"><b class="grad">Free</b><span>with no account</span></div>
-          <div class="stat"><b class="grad">0</b><span>admin rights needed</span></div>
-        </div>
-      </div>
+    <section class="sec" aria-labelledby="st-h">
+    <div class="wrap beside">
+    <figure class="shot small-pic" data-r><img src="img/studio-poster-close.webp" width="545" height="690" alt="The Lamp Hill poster: the lamplighter on a cobbled street under a big moon" loading="lazy" decoding="async"><figcaption>The poster has nine layers. The glow of the lamps is one of them.</figcaption></figure>
+    <div>
+    <img class="mark" src="assets/studio-logo-192.png" alt="" width="60" height="60" style="margin-bottom:14px">
+    <h2 class="h2" id="st-h">Aether Studio</h2>
+    <p class="lead">Video, pictures, sound, moving titles and PDFs. Cut the trailer, paint the poster and mix the voice without changing app.</p>
+    <a class="go" href="studio.html">More about Studio</a>
+    <div style="height:36px"></div>
+    <figure class="shot off-r cut-s" data-r><img src="img/studio-timeline.webp" srcset="img/studio-timeline-s.webp 760w, img/studio-timeline.webp 1008w" sizes="(max-width: 620px) 200vw, (max-width: 1000px) 100vw, 900px" width="1008" height="266" alt="A video timeline with titles, pictures and a narrator" loading="lazy" decoding="async"><figcaption>The trailer: titles, five pictures and a narrator.</figcaption></figure>
+    <div style="height:26px"></div>
+    <figure class="shot off-r cut-s" data-r><img src="img/studio-sound.webp" srcset="img/studio-sound-s.webp 760w, img/studio-sound.webp 1460w" sizes="(max-width: 620px) 200vw, (max-width: 1000px) 100vw, 900px" width="1460" height="520" alt="Four sound tracks: narrator, music, steps and wind" loading="lazy" decoding="async"><figcaption>The music gets quieter when the narrator speaks.</figcaption></figure>
+    </div>
+    </div>
     </section>
 
-    <section class="sec" id="market" aria-labelledby="mk-h">
-      <div class="wrap">
-        <header class="sec-head center">
-          <p class="eyebrow" data-r>Marketplace</p>
-          <h2 class="h2 split" id="mk-h">Add only <span class="g">what you want.</span></h2>
-          <p class="lead" data-r>Aether comes with lots of themes. More free extensions are one click away: themes, tools and more pets. Anyone can share their own.</p>
-        </header>
-      </div>
-      <div class="rails" aria-hidden="true"><div class="rail" id="rail1"></div><div class="rail back" id="rail2"></div></div>
-      <p class="center" style="margin-top:34px"><a class="btn ghost" href="https://redfire3248.github.io/aether-marketplace/marketplace.html">See the whole Marketplace<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a></p>
+    <section class="sec" aria-labelledby="lab-h" style="padding-top:0">
+    <div class="wrap beside big-l">
+    <div class="off-l"><figure class="shot cut-s" data-r><img src="img/lab-board.webp" srcset="img/lab-board-s.webp 760w, img/lab-board.webp 1022w" sizes="(max-width: 620px) 200vw, (max-width: 1000px) 100vw, 1000px" width="1022" height="775" alt="A task board in Aether Lab with the columns Backlog, Ready and In Progress" loading="lazy" decoding="async"></figure></div>
+    <div>
+    <img class="mark" src="assets/lab-logo-192.png" alt="" width="60" height="60" style="margin-bottom:14px">
+    <h2 class="h2" id="lab-h">Aether Lab</h2>
+    <p class="lead">Plan the project as tasks and drawings. Then give a task to an AI agent, and look at what it changed before you keep it.</p>
+    <a class="go" href="lab.html">More about Lab</a>
+    </div>
+    </div>
+    </section>
+    </div>
+
+    <section class="sec" aria-labelledby="as-h" style="padding-top:0">
+    <div class="wrap beside even">
+    <div>
+    <img class="mark" src="img/aether-script.png" alt="" width="60" height="60" style="margin-bottom:14px">
+    <h2 class="h2" id="as-h">Aether Script</h2>
+    <p class="lead">Aether has its own language too. It reads like Python, opens windows, and moves the characters in Game Maker. This is the script that walks the lamplighter.</p>
+    <ul class="facts"><li><b>Easy to start with:</b> no brackets to forget, and a window with a button takes a few lines.</li><li><b>Runs in</b> Aether Code, Game Maker, VS Code and any terminal.</li></ul>
+    <a class="go" href="script.html">More about Aether Script</a>
+    </div>
+    <figure class="shot off-r cut-s" data-r><img src="img/game-script.webp" srcset="img/game-script-s.webp 760w, img/game-script.webp 900w" sizes="(max-width: 620px) 200vw, 760px" width="900" height="739" alt="The lamplighter script in Aether Script: speed, hop, and what happens near a dark lamp" loading="lazy" decoding="async"></figure>
+    </div>
     </section>
 
-    <section class="sec final" aria-labelledby="go-h">
-      <div class="wrap">
-        <div class="final-card card glow" data-r>
-          <div class="rays" aria-hidden="true"></div>
-          <img class="big-logo" src="assets/logo-192.png" alt="" width="140" height="140">
-          <h2 class="h2 split" id="go-h">Start <span class="g">making.</span></h2>
-          <p class="lead">Free, with no account. Pick the app you want, or all of them.</p>
-          <div class="cta center">
-            <a class="btn big magnet" href="download.html#apps"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a>
-            <a class="btn big ghost" href="download.html#apps">All the apps</a>
-          </div>
-          <p class="meta" style="justify-content:center"><span>Coming soon</span>&nbsp;·&nbsp;<span>Windows 10 and 11</span></p>
-        </div>
-      </div>
+    <section class="sec" id="market" aria-labelledby="mk-h" style="padding-top:0">
+    <div class="wrap"><div class="head-row"><h2 class="h2" id="mk-h">Make it look like yours</h2>
+    <div><p class="lead">All four apps share the same themes, and there are lots. The Marketplace has more, with tools and pets, and anyone can add their own.</p><a class="go" href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Open the Marketplace</a></div></div></div>
+
+    <div class="rails" aria-hidden="true" style="margin-top:34px"><div class="rail" id="rail1"></div><div class="rail back" id="rail2"></div></div>
+    </section>
+
+    <section class="end" aria-labelledby="go-h">
+    <div class="wrap">
+    <h2 class="display" id="go-h" style="margin-bottom:36px">Free, and no account</h2>
+    <ul class="apps">
+    <li><a href="aether.html"><img src="assets/logo-192.png" alt="" width="62" height="62" loading="lazy"><b>Aether Code</b><span>Write, run and debug. Opens in a tenth of a second.</span><i>Coming soon</i></a></li>
+    <li><a href="game-maker.html"><img src="assets/game-maker-logo-192.png" alt="" width="62" height="62" loading="lazy"><b>Aether Game Maker</b><span>Games for Windows, Android and the web.</span><i>Coming soon</i></a></li>
+    <li><a href="studio.html"><img src="assets/studio-logo-192.png" alt="" width="62" height="62" loading="lazy"><b>Aether Studio</b><span>Video, pictures, sound, titles and PDFs.</span><i>Coming soon</i></a></li>
+    <li><a href="lab.html"><img src="assets/lab-logo-192.png" alt="" width="62" height="62" loading="lazy"><b>Aether Lab</b><span>Plans, diagrams and AI agents. An early version.</span><i>Coming soon</i></a></li>
+    </ul>
+    <p class="lead" style="margin-top:26px">For Windows 10 and 11. You can install them without admin rights.</p>
+    </div>
     </section>
   </main>
 
@@ -259,5 +177,6 @@
   <script src="assets/js/site.js?v=6" defer></script>
   <script src="assets/js/aurora.js?v=5" defer></script>
   <script src="assets/js/fx.js?v=5" defer></script>
+  <script src="assets/js/show.js?v=1" defer></script>
 </body>
 </html>

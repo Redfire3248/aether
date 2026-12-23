@@ -13,8 +13,9 @@
   <link rel="apple-touch-icon" href="assets/game-maker-logo-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css?v=13">
+  <link rel="stylesheet" href="assets/css/show.css?v=1">
   <script>try{var t=localStorage.getItem('aether-site-theme');if(t&&/Paper/.test(t))document.documentElement.dataset.mode='light'}catch(e){}</script>
 
 </head>
@@ -40,173 +41,61 @@
   <div class="nav-panel" id="nav-panel" hidden><a href="aether.html"><img src="assets/logo-64.png" alt="" width="26" height="26">Aether Code</a><a href="game-maker.html" aria-current="page"><img src="assets/game-maker-logo-64.png" alt="" width="26" height="26">Game Maker</a><a href="lab.html"><img src="assets/lab-logo-64.png" alt="" width="26" height="26">Aether Lab</a><a href="studio.html"><img src="assets/studio-logo-64.png" alt="" width="26" height="26">Aether Studio</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Marketplace</a><a href="https://redfire3248.github.io/aether-marketplace/docs.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Docs</a><a href="script.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#code"/></svg>Aether Script</a><a class="btn" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a></div>
   <main id="main">
     <section class="hero" aria-labelledby="hero-h">
-      <div class="hero-fallback" aria-hidden="true"></div>
-      <canvas class="hero-gl" aria-hidden="true"></canvas>
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="wrap p-hero">
-        <div class="gm-hero-logo rise"><img src="assets/game-maker-logo.png" alt="" width="220" height="220"></div>
-        <p class="chip-tag rise" style="--d:1"><b>New</b><span>Aether Game Maker</span></p>
-        <h1 class="display rise" style="--d:2" id="hero-h">Make the game <span class="grad">you imagine.</span></h1>
-        <p class="lead rise" style="--d:3">2D and 3D games with art, sound, music and menus, all made in one app. Press Play and your game runs right where you made it.</p>
-        <div class="cta center rise" style="--d:4">
-          <span class="btn big dl-gm off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Game-Maker-Setup.exe" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg><span class="dl-label">Coming soon</span></span>
-          <a class="btn big ghost" href="#studios">See the studios<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-        </div>
-        <p class="meta rise" style="--d:5"><span>Coming soon</span>&nbsp;·&nbsp;<span>Free, no account, no admin rights</span>&nbsp;·&nbsp;<span>Windows 10 and 11</span></p>
-      </div>
-      <div class="wrap showcase rise" style="--d:6">
-        <figure class="device" data-fallback="game">
-          <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/game-maker-logo-64.png" alt="">Aether Game Maker</b></div>
-          <div class="device-view"><img src="assets/shots/game-maker-scene.webp" alt="A game scene open in Aether Game Maker" decoding="async"><div class="device-empty"><img src="assets/game-maker-logo-192.png" alt=""><b>Aether Game Maker</b><span>A picture of the app is on its way.</span></div></div>
-        </figure>
-      </div>
+    <div class="hero-fallback" aria-hidden="true"></div>
+    <canvas class="hero-gl" aria-hidden="true"></canvas>
+    <div class="wrap">
+    <div class="top">
+    <div><img class="top-logo rise" src="assets/game-maker-logo-192.png" alt="" width="84" height="84"><h1 class="display rise" style="--d:1" id="hero-h">Draw it, script it, play it</h1></div>
+    <div class="top-side rise" style="--d:2"><p class="lead">Make 2D, 3D and online games. The art, the sound, the music and the menus are made in the same app, and your game runs right where you built it.</p><div class="cta"><span class="btn big dl-gm off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Game-Maker-Setup.exe" aria-disabled="true"><span class="dl-label">Coming soon</span></span><a class="btn big ghost" href="#studios">See the studios</a></div><p class="meta"><span>Free, no account, no admin rights. Windows 10 and 11</span></p></div>
+    </div>
+    <div class="top-shot off-r rise" style="--d:3"><div class="shot lift"><img src="img/game-window.webp" srcset="img/game-window-s.webp 760w, img/game-window.webp 1600w" sizes="(max-width: 620px) 175vw, 95vw" width="1600" height="900" alt="Aether Game Maker with a street scene: the list of things on the left, the level in the middle, its settings on the right" fetchpriority="high"></div></div>
+    </div>
+    </section>
+    <section class="sec" aria-labelledby="play-h"><div class="wrap"><div class="head-row"><h2 class="h2" id="play-h">Press Play</h2><p class="lead">The game starts in a tab. Try it as a PC or as a phone, stop, move a lamp, and play again.</p></div></div>
+    <figure class="pano night" data-r><img src="img/game-street.webp" srcset="img/game-street-s.webp 760w, img/game-street.webp 1322w" sizes="100vw" width="1322" height="600" alt="The game running: the lamplighter on the street, three of five lamps lit" loading="lazy" decoding="async"></figure>
+    <div class="wrap" style="margin-top:34px"><dl class="also" data-r><div><dt>2D and 3D</dt><dd>Paint levels from tiles, or bring in 3D models (.glb, .gltf, .fbx, .obj) with their animations, and pose your own on a timeline.</dd></div><div><dt>Ready-made scripts</dt><dd>Players that run or walk, enemies, coins, doors, waves and chat. Pick one and change it.</dd></div><div><dt>Play together</dt><dd>Phones and PCs over Wi-Fi, or online from anywhere with Firebase, with accounts and an admin panel.</dd></div></dl></div>
     </section>
 
-    <section class="sec" aria-labelledby="eng-h">
-      <div class="wrap">
-        <header class="sec-head center">
-          <p class="eyebrow" data-r>The engine</p>
-          <h2 class="h2 split" id="eng-h">Build it. <span class="g">Play it. Share it.</span></h2>
-        </header>
-        <div class="points">
-          <article class="point card" data-r><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#cube"/></svg></span><h3>2D and 3D</h3><p>Paint levels from tiles, or bring in 3D models (.glb, .gltf, .fbx, .obj) with their animations, and pose your own on a timeline.</p></article>
-          <article class="point card" data-r style="--i:1"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#play"/></svg></span><h3>Play inside the app</h3><p>Press Play to test as a PC or a phone, then Stop and keep building. Scripts in Aether Script or JavaScript.</p></article>
-          <article class="point card" data-r style="--i:2"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#users"/></svg></span><h3>Multiplayer</h3><p>Host over Wi-Fi so phones and PCs play together, or go online from anywhere with Firebase, with accounts and an admin panel.</p></article>
-        </div>
-      </div>
-    </section>
+    <section class="sec night" id="studios" aria-labelledby="px-h"><div class="wrap">
+    <div class="head-row"><h2 class="h2" id="px-h">Pixel Studio</h2><p class="lead">The lamplighter is 32 pixels wide. Layers for the coat, the scarf and the flame, four frames to breathe, and onion skin to see the one before.</p></div>
+    <figure class="shot cut-s" data-r><img src="img/game-pixel.webp" srcset="img/game-pixel-s.webp 760w, img/game-pixel.webp 1887w" sizes="(max-width: 620px) 200vw, 1320px" width="1887" height="785" alt="The lamplighter in Pixel Studio, with the palette, three layers and four frames" loading="lazy" decoding="async"></figure>
+    <div style="height:26px"></div>
+    <ul class="facts"><li>Save a GIF or a sprite sheet, or turn any picture into clean pixel art.</li></ul>
+    </div></section>
 
-    <section class="sec" aria-labelledby="play-h">
-      <div class="wrap row">
-        <div>
-          <p class="eyebrow" data-r>Press Play</p>
-          <h2 class="h2 split" id="play-h">Test it the moment <span class="g">you make it.</span></h2>
-          <p class="lead" data-r>A Studio-style editor: a ribbon of tools, the Explorer on the left, Properties on the right, and your game in the middle.</p>
-          <ul class="list" data-r>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>Scripts from a gallery:</b> platformer and top-down players, enemies, coins, doors, waves and chat.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>PC and phone apps from one game:</b> a Windows .exe, an Android .apk and a web game together.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>Publish to the web:</b> your game on GitHub Pages, with a link anyone can open.</span></li>
-          </ul>
-        </div>
-        <figure class="device float-y" data-r data-fallback="game">
-          <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/game-maker-logo-64.png" alt="">Playing</b></div>
-          <div class="device-view"><img src="assets/shots/game-maker-play.webp" alt="A game being played inside Aether Game Maker" loading="lazy" decoding="async"><div class="device-empty"><img src="assets/game-maker-logo-192.png" alt=""><b>Playing a game</b></div></div>
-        </figure>
-      </div>
-    </section>
+    <section class="sec" aria-labelledby="art-h"><div class="wrap beside even">
+    <div class="off-l"><figure class="shot " data-r><img src="img/game-art-close.webp" width="720" height="720" alt="The lamplighter drawn in Art Studio, with his cat and the moon" loading="lazy" decoding="async"></figure></div>
+    <div><h2 class="h2" id="art-h">Art Studio</h2><p class="lead">Paint, or draw with shapes that stay sharp. Then put bones in the drawing and it walks.</p>
+    <ul class="facts"><li><b>Make a skeleton:</b> for a character standing in a T, Aether puts the spine, head, arms and legs in the right places.</li><li><b>Ready skeletons</b> for faces, animals on four legs, birds, tails and hands.</li><li><b>Limbs bend by themselves</b> when you pull a hand or a foot, and a dopesheet times every key.</li><li><b>Things to hold:</b> swap a lamp for a sword, an axe or another hat.</li></ul></div>
+    </div></section>
 
-    <section class="sec" id="studios" aria-labelledby="st-h">
-      <div class="wrap">
-        <header class="sec-head center">
-          <p class="eyebrow" data-r>The studios</p>
-          <h2 class="h2 split" id="st-h">Every part of the game, <span class="g">made here.</span></h2>
-          <p class="lead" data-r>Art, sound, music and menus are tools of their own, and each one puts its work straight into your game.</p>
-        </header>
-        <div class="bento">
-          <article class="tile card glow w3" data-r>
-            <div class="tile-art" style="display:grid;justify-items:center">
-              <svg class="rig" viewBox="0 0 240 220" aria-hidden="true">
-                <g class="head"><rect class="part" x="96" y="26" width="48" height="46" rx="12"/><circle cx="111" cy="48" r="4" fill="#2a1650"/><circle cx="129" cy="48" r="4" fill="#2a1650"/></g>
-                <rect class="part" x="100" y="72" width="40" height="64" rx="10"/>
-                <rect class="part" x="104" y="136" width="14" height="56" rx="6"/><rect class="part" x="122" y="136" width="14" height="56" rx="6"/>
-                <g transform="rotate(60 84 92)"><rect class="part" x="44" y="86" width="44" height="13" rx="6"/></g>
-                <g class="arm-r"><rect class="part" x="152" y="86" width="44" height="13" rx="6"/><g class="fore-r"><rect class="part" x="192" y="86" width="36" height="12" rx="6"/></g></g>
-                <path class="bone" d="M120 72 L124 104 L120 136 L116 104 Z"/><path class="bone r" d="M111 140 L115 165 L111 190 L107 165Z"/><path class="bone l" d="M129 140 L133 165 L129 190 L125 165Z"/>
-                <circle class="joint" cx="120" cy="72" r="5"/><circle class="joint" cx="120" cy="136" r="5"/><circle class="joint" cx="156" cy="92" r="4.5"/>
-              </svg>
-              <div class="dope" aria-hidden="true"><div>Arm<s><i style="left:6%"></i><i style="left:48%"></i><i style="left:92%"></i></s></div><div>Forearm<s><i style="left:6%"></i><i style="left:48%"></i><i style="left:92%"></i></s></div><div>Head<s><i style="left:20%"></i><i style="left:70%"></i></s></div><span class="head-line"></span></div>
-            </div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#bone"/></svg>Art Studio</h3><p>Paint or draw vector art, then give it bones. Aether can place a skeleton for you, IK bends the limbs, and a dopesheet times every key.</p></div>
-          </article>
-          <article class="tile card glow w3" data-r style="--i:1">
-            <div class="tile-art"><div class="paint" data-paint aria-hidden="true"></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#grid"/></svg>Pixel Studio</h3><p>Sprites with frames, onion skin and playback, exported as GIFs or sprite sheets. Turn any picture into clean pixel art.</p></div>
-          </article>
-          <article class="tile card w2" data-r>
-            <div class="tile-art"><div class="gui-demo" data-gui aria-hidden="true"><div class="gui-menu"><p class="gt">ORE RUSH</p><span>Play</span><span class="ghost">Settings</span><span class="ghost">Quit</span></div><div class="gui-sel" style="opacity:0"></div></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#layout"/></svg>GUI Studio</h3><p>Design menus, HUDs and buttons like in Figma, then add them to your scene.</p></div>
-          </article>
-          <article class="tile card w2" data-r style="--i:1">
-            <div class="tile-art"><div class="eq" data-eq aria-hidden="true"></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#wave"/></svg>SFX Studio</h3><p>Jumps, coins and lasers from layered waves and effects, with 64 presets and your own voice.</p></div>
-          </article>
-          <article class="tile card w2" data-r style="--i:2">
-            <div class="tile-art"><div class="roll" data-roll aria-hidden="true"></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#music"/></svg>Music Studio</h3><p>Songs made of tracks, with a piano roll per track. Compose writes one in a style for you.</p></div>
-          </article>
-          <article class="tile card w2" data-r>
-            <div class="tile-art"><div class="gen" aria-hidden="true"><canvas data-gen width="160" height="160"></canvas><div class="prompt">a castle at sunset<b>starting</b></div></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#image"/></svg>AI Image Studio</h3><p>Make pictures on your own PC with Stable Diffusion, then turn them into sprites.</p></div>
-          </article>
-          <article class="tile card w2" data-r style="--i:1">
-            <div class="tile-art">
-              <div class="cut" aria-hidden="true"><div class="before"></div>
-                <svg viewBox="0 0 100 120"><ellipse cx="50" cy="112" rx="30" ry="5" fill="rgb(0 0 0 / .25)"/><path d="M20 108 C18 70 30 50 50 50 C70 50 82 70 80 108Z" fill="#7c3aed"/><circle cx="50" cy="34" r="22" fill="#f5c9a8"/><path d="M28 30 C30 10 70 10 72 30 C64 22 40 20 28 30Z" fill="#3b1a6b"/><circle cx="42" cy="36" r="3" fill="#2a1650"/><circle cx="58" cy="36" r="3" fill="#2a1650"/></svg>
-                <span class="line"></span></div>
-            </div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#scissors"/></svg>Remove background</h3><p>Take the background off any picture, with clean edges that look right in a game.</p></div>
-          </article>
-          <article class="tile card w2" data-r style="--i:2">
-            <div class="tile-art"><div class="mini" aria-hidden="true"><div class="mini-h"><b>Claude Code</b><span class="sp">Aether tools</span></div><div class="mini-b mcp" data-mcp style="height:170px"></div></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#plug"/></svg>Build with Claude</h3><p>Connect Claude Code to your game. It reads the engine guide, edits scenes with checked changes, writes scripts and plays the game to test it.</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
+    <section class="sec" aria-labelledby="snd-h" style="padding-top:0"><div class="wrap">
+    <div class="head-row"><h2 class="h2" id="snd-h">Songs and sounds</h2><p class="lead">The evening song has a flute, a bass, chords and drums. The whoosh is two waves on top of each other.</p></div>
+    <div class="pins">
+    <figure class="shot s9 cut-s" data-r><img src="img/game-song.webp" srcset="img/game-song-s.webp 760w, img/game-song.webp 1883w" sizes="(max-width: 620px) 200vw, 1000px" width="1883" height="790" alt="Music Studio: four tracks and a piano roll with the notes of the flute" loading="lazy" decoding="async"><figcaption><b>Music Studio.</b> Click to add a note, drag to make it longer. Compose writes a song in a style you pick.</figcaption></figure>
+    <figure class="shot s8 cut-s" data-r><img src="img/game-sfx.webp" srcset="img/game-sfx-s.webp 760w, img/game-sfx.webp 1621w" sizes="(max-width: 620px) 200vw, 900px" width="1621" height="800" alt="SFX Studio: a pink sound wave and rows of sliders" loading="lazy" decoding="async"><figcaption><b>SFX Studio.</b> 64 sounds to start from, like jumps, coins and lasers. Or record your own voice.</figcaption></figure>
+    <p class="says s4 dn" data-r>Add to game, and it plays when the lamp is lit.</p>
+    </div></div></section>
 
-    <section class="sec" aria-labelledby="art-h">
-      <div class="wrap row flip">
-        <div>
-          <p class="eyebrow" data-r>Art Studio</p>
-          <h2 class="h2 split" id="art-h">Draw it. <span class="g">Then make it move.</span></h2>
-          <p class="lead" data-r>Paint, vector and pixel art in one place, with bones that bend the picture.</p>
-          <ul class="list" data-r>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>Make a skeleton:</b> for a character in a T-pose, Aether places the spine, head, arms and legs at the right joints.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>Rig templates</b> for faces, four-legged animals, birds, tails and hands.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>Swappable items:</b> a sword, an axe or a hat held on a bone.</span></li>
-          </ul>
-        </div>
-        <figure class="device float-y" data-r>
-          <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/game-maker-logo-64.png" alt="">Art Studio</b></div>
-          <div class="device-view"><img src="assets/shots/game-maker-art.webp" alt="A character with bones in Art Studio" loading="lazy" decoding="async"><div class="device-empty"><img src="assets/game-maker-logo-192.png" alt=""><b>Art Studio</b><span>A picture of it is on its way.</span></div></div>
-        </figure>
-      </div>
-    </section>
+    <section class="sec" aria-labelledby="gui-h" style="padding-top:0"><div class="wrap beside pic-last">
+    <div><h2 class="h2" id="gui-h">GUI Studio</h2><p class="lead">Title screens, menus, health bars and buttons. Drag them into place, give them a glow or a shadow, and add the screen to your game.</p></div>
+    <figure class="shot off-r" data-r><img src="img/game-gui.webp" srcset="img/game-gui-s.webp 760w, img/game-gui.webp 1230w" sizes="(max-width: 1000px) 100vw, 1000px" width="1230" height="710" alt="The title screen of Lamp Hill in GUI Studio" loading="lazy" decoding="async"></figure>
+    </div></section>
 
-    <section class="sec" aria-labelledby="tpl-h">
-      <div class="wrap">
-        <header class="sec-head center">
-          <p class="eyebrow" data-r>Start from a template</p>
-          <h2 class="h2 split" id="tpl-h">Three games, <span class="g">ready to change.</span></h2>
-        </header>
-        <div class="tpl">
-          <article class="card" data-r><canvas data-game="platform" width="200" height="125" aria-hidden="true"></canvas><div class="tile-words"><h3>2D platformer</h3><p>Run, jump and collect coins.</p></div></article>
-          <article class="card" data-r style="--i:1"><canvas data-game="topdown" width="200" height="125" aria-hidden="true"></canvas><div class="tile-words"><h3>2D top-down</h3><p>Walk a world from above.</p></div></article>
-          <article class="card" data-r style="--i:2"><canvas data-game="fps" width="200" height="125" aria-hidden="true"></canvas><div class="tile-words"><h3>3D first-person</h3><p>Textured walls and 3D sprites, with a phone joystick.</p></div></article>
-        </div>
-        <div class="export-row" data-r style="margin-top:40px">
-          <span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#windows"/></svg>Windows .exe</span>
-          <span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>Android .apk</span>
-          <span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#globe"/></svg>Web</span>
-          <span><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#github"/></svg>Publish to GitHub Pages</span>
-        </div>
-      </div>
-    </section>
+    <section class="sec night" aria-labelledby="scr-h"><div class="wrap beside even">
+    <figure class="shot cut-s" data-r><img src="img/game-script.webp" srcset="img/game-script-s.webp 760w, img/game-script.webp 900w" sizes="(max-width: 620px) 200vw, 700px" width="900" height="739" alt="The script of the lamplighter, 26 lines of Aether Script" loading="lazy" decoding="async"></figure>
+    <div><h2 class="h2" id="scr-h">26 lines, and it walks</h2><p class="lead">Scripts are in Aether Script or JavaScript. This one walks, hops, and lights a lamp when it is near.</p>
+    <div class="mini" style="margin-top:28px"><div class="mini-h"><b>Claude Code</b><span class="sp">Aether tools</span></div><div class="mini-b mcp" data-mcp style="height:170px"></div></div>
+    <p style="color:var(--muted);margin-top:14px">You can also connect Claude Code to your game. It edits scenes, writes scripts and plays the game to test it.</p></div>
+    </div></section>
 
-    <section class="sec final" aria-labelledby="go-h">
-      <div class="wrap">
-        <div class="final-card card glow" data-r>
-          <div class="rays" aria-hidden="true"></div>
-          <img class="big-logo" src="assets/game-maker-logo-192.png" alt="" width="140" height="140">
-          <h2 class="h2 split" id="go-h">Make your <span class="g">first game.</span></h2>
-          <p class="lead">Get Game Maker, start a new game and pick a template. Free, with no account.</p>
-          <div class="cta center">
-            <span class="btn big dl-gm off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Game-Maker-Setup.exe" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg><span class="dl-label">Coming soon</span></span>
-            <a class="btn big ghost" href="https://redfire3248.github.io/aether-marketplace/docs.html#games">Read the guide</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="sec" aria-labelledby="tpl-h"><div class="wrap">
+    <div class="head-row"><h2 class="h2" id="tpl-h">Start from a game that works</h2><p class="lead">Pick one of these three, then change everything about it.</p></div>
+    <div class="tpl"><article class="card" data-r><canvas data-game="platform" aria-hidden="true"></canvas><div class="tile-words"><h3>2D platformer</h3><p>Run, jump and collect coins.</p></div></article><article class="card" data-r><canvas data-game="topdown" aria-hidden="true"></canvas><div class="tile-words"><h3>2D top-down</h3><p>Walk a world from above.</p></div></article><article class="card" data-r><canvas data-game="fps" aria-hidden="true"></canvas><div class="tile-words"><h3>3D first-person</h3><p>Textured walls and 3D sprites, with a phone joystick.</p></div></article></div>
+    <div style="height:60px"></div>
+    <dl class="also" data-r><div><dt>One game, three places</dt><dd>A Windows .exe, an Android .apk and a web game, made together.</dd></div><div><dt>A link to send</dt><dd>Publish to GitHub Pages and anyone can play it in a browser.</dd></div><div><dt>AI Image Studio</dt><dd>Make pictures on your own PC with Stable Diffusion, then turn them into sprites.</dd></div><div><dt>Remove background</dt><dd>Cuts the subject out of any picture, with clean edges that look right in a game.</dd></div></dl>
+    </div></section>
+    <section class="end" aria-labelledby="go-h"><div class="wrap"><h2 class="display" id="go-h">Make your first game</h2><p class="lead" style="margin-top:20px">Start a new game, pick a template and press Play.</p><div class="cta"><span class="btn big dl-gm off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Game-Maker-Setup.exe" aria-disabled="true"><span class="dl-label">Coming soon</span></span><a class="btn big ghost" href="https://redfire3248.github.io/aether-marketplace/docs.html#games">Read the guide</a></div></div></section>
   </main>
 
   <footer class="foot">

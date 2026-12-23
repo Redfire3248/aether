@@ -13,8 +13,9 @@
   <link rel="apple-touch-icon" href="assets/studio-logo-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css?v=13">
+  <link rel="stylesheet" href="assets/css/show.css?v=1">
   <script>try{var t=localStorage.getItem('aether-site-theme');if(t&&/Paper/.test(t))document.documentElement.dataset.mode='light'}catch(e){}</script>
 
 </head>
@@ -40,103 +41,47 @@
   <div class="nav-panel" id="nav-panel" hidden><a href="aether.html"><img src="assets/logo-64.png" alt="" width="26" height="26">Aether Code</a><a href="game-maker.html"><img src="assets/game-maker-logo-64.png" alt="" width="26" height="26">Game Maker</a><a href="lab.html"><img src="assets/lab-logo-64.png" alt="" width="26" height="26">Aether Lab</a><a href="studio.html" aria-current="page"><img src="assets/studio-logo-64.png" alt="" width="26" height="26">Aether Studio</a><a href="https://redfire3248.github.io/aether-marketplace/marketplace.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Marketplace</a><a href="https://redfire3248.github.io/aether-marketplace/docs.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Docs</a><a href="script.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#code"/></svg>Aether Script</a><a class="btn" href="download.html"><svg class="ic " aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download the apps</a></div>
   <main id="main">
     <section class="hero" aria-labelledby="hero-h">
-      <div class="hero-fallback" aria-hidden="true"></div>
-      <canvas class="hero-gl" aria-hidden="true"></canvas>
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="wrap p-hero">
-        <div class="st-hero-logo rise"><img src="assets/studio-logo.png" alt="" width="220" height="220"></div>
-        <p class="chip-tag rise" style="--d:1"><b>Coming</b><span>Aether Studio</span></p>
-        <h1 class="display rise" style="--d:2" id="hero-h">Videos, pictures and sound. <span class="grad">One studio.</span></h1>
-        <p class="lead rise" style="--d:3">Edit videos on a timeline, retouch pictures in layers, clean up sound and animate titles, all in one native app, with an AI assistant that does the busy work from a prompt.</p>
-        <div class="cta center rise" style="--d:4">
-          <span class="btn big off" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg>Being made now</span>
-          <a class="btn big ghost" href="#studios">See the studios<svg class="ic ic-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
-          <a class="btn big ghost" href="studio-guide.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Read the guide</a>
-        </div>
-        <p class="meta rise" style="--d:5"><span>Coming soon</span>&nbsp;·&nbsp;<span>Free, no account, no admin rights</span>&nbsp;·&nbsp;<span>Windows 10 and 11</span></p>
-      </div>
+    <div class="hero-fallback" aria-hidden="true"></div>
+    <canvas class="hero-gl" aria-hidden="true"></canvas>
+    <div class="wrap">
+    <div class="top">
+    <div><img class="top-logo rise" src="assets/studio-logo-192.png" alt="" width="84" height="84"><h1 class="display rise" style="--d:1" id="hero-h">Cut the trailer, paint the poster</h1></div>
+    <div class="top-side rise" style="--d:2"><p class="lead">Video, pictures, sound, moving titles and PDFs in one native app. An AI assistant does the slow parts when you ask.</p><div class="cta"><span class="btn big off" aria-disabled="true">Coming soon</span><a class="btn big ghost" href="studio-guide.html">Read the guide</a></div><p class="meta"><span>Free, no account, no admin rights. Windows 10 and 11</span></p></div>
+    </div>
+    <div class="top-shot off-r rise" style="--d:3"><div class="shot lift"><img src="img/studio-window.webp" srcset="img/studio-window-s.webp 760w, img/studio-window.webp 1600w" sizes="(max-width: 620px) 175vw, 95vw" width="1600" height="900" alt="The Lamp Hill trailer in Aether Studio: the media, the picture and the timeline" fetchpriority="high"></div></div>
+    </div>
+    </section>
+    <section class="sec" id="studios" aria-labelledby="vid-h"><div class="wrap">
+    <div class="head-row"><h2 class="h2" id="vid-h">Twenty seconds of trailer</h2><p class="lead">Two titles, five pictures that fade into each other, a narrator, music and steps. Drag a clip to move it, pull its edge to trim it.</p></div>
+    <figure class="shot cut-s" data-r><img src="img/studio-timeline.webp" srcset="img/studio-timeline-s.webp 760w, img/studio-timeline.webp 1008w" sizes="(max-width: 620px) 200vw, (max-width: 1000px) 100vw, 1320px" width="1008" height="266" alt="The timeline, close up: titles, pictures and the narrator" loading="lazy" decoding="async"></figure>
+    <div style="height:30px"></div>
+    <dl class="also" data-r><div><dt>Change the picture</dt><dd>Colour, speed, keyframes, transitions and effects on any clip.</dd></div><div><dt>Captions</dt><dd>Written from the speech, timed to the words.</dd></div><div><dt>Save it</dt><dd>As an MP4 or a GIF.</dd></div></dl>
+    </div></section>
+
+    <section class="sec night" aria-labelledby="pic-h"><div class="wrap beside even">
+    <figure class="shot lift" data-r><img src="img/studio-poster-close.webp" width="545" height="690" alt="The Lamp Hill poster" loading="lazy" decoding="async"></figure>
+    <div><h2 class="h2" id="pic-h">The poster, in nine layers</h2><p class="lead">Sky, moon, clouds, village, street and the lamplighter. Then a layer of light set to Screen, a warmer colour over everything, and the title.</p>
+    <ul class="facts"><li><b>Layers, masks and blend modes,</b> with brushes and healing.</li><li><b>Remove a background</b> with one click.</li><li><b>PSD-style files</b> open with every layer kept.</li></ul></div>
+    </div>
+    <div class="wrap" style="margin-top:clamp(40px,5vw,80px)"><figure class="shot cut-s" data-r><img src="img/studio-poster.webp" srcset="img/studio-poster-s.webp 760w, img/studio-poster.webp 1900w" sizes="(max-width: 620px) 200vw, 1320px" width="1900" height="780" alt="The poster open in the picture editor, with the brush settings and the list of layers" loading="lazy" decoding="async"><figcaption><b>The same poster in the app.</b> Tools on the left, layers on the right.</figcaption></figure></div>
     </section>
 
-    <section class="sec" id="studios" aria-labelledby="st-h">
-      <div class="wrap">
-        <header class="sec-head center">
-          <p class="eyebrow" data-r>The studios</p>
-          <h2 class="h2 split" id="st-h">Four studios, <span class="g">one place.</span></h2>
-          <p class="lead" data-r>Each studio is a tool of its own, and they share one library, so a picture you retouch or a sound you clean is ready in your video at once.</p>
-        </header>
-        <div class="bento">
-          <article class="tile card glow w3" data-r>
-            <div class="tile-art"><div class="st-tl" aria-hidden="true"><div class="st-trk v"><i style="left:4%;width:34%"></i><i style="left:40%;width:28%"></i><i style="left:70%;width:26%"></i></div><div class="st-trk v2"><i style="left:22%;width:40%"></i></div><div class="st-trk a"><i style="left:4%;width:92%"></i></div><span class="st-head"></span></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#play"/></svg>Video Studio</h3><p>Cut, trim and arrange clips on many tracks. Colour, speed, keyframes, transitions and captions, then export to MP4 or a GIF.</p></div>
-          </article>
-          <article class="tile card glow w3" data-r style="--i:1">
-            <div class="tile-art"><div class="st-layers" aria-hidden="true"><i></i><i></i><i></i></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#layers"/></svg>Image Studio</h3><p>Layers, masks and blend modes, with brushes, healing and a one-click background remover. Open PSD-style work and keep every layer.</p></div>
-          </article>
-          <article class="tile card glow w2" data-r>
-            <div class="tile-art"><div class="st-wave" aria-hidden="true"><i style="--h:30"></i><i style="--h:55"></i><i style="--h:80"></i><i style="--h:45"></i><i style="--h:95"></i><i style="--h:60"></i><i style="--h:35"></i><i style="--h:70"></i><i style="--h:50"></i><i style="--h:85"></i><i style="--h:40"></i><i style="--h:65"></i><i style="--h:90"></i><i style="--h:55"></i><i style="--h:30"></i><i style="--h:75"></i><i style="--h:45"></i><i style="--h:60"></i><i style="--h:80"></i><i style="--h:35"></i><i style="--h:55"></i><i style="--h:70"></i><i style="--h:40"></i><i style="--h:65"></i></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#wave"/></svg>Audio Studio</h3><p>Record, cut and mix sound. Take out noise and hum, level the voice, and add music under it.</p></div>
-          </article>
-          <article class="tile card glow w2" data-r style="--i:1">
-            <div class="tile-art"><div class="st-motion" aria-hidden="true"><b>Title</b><span class="st-key" style="left:12%"></span><span class="st-key" style="left:50%"></span><span class="st-key" style="left:86%"></span></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#spark"/></svg>Motion Studio</h3><p>Animated titles, lower thirds and logos, with keys on a timeline and easing you can see.</p></div>
-          </article>
-          <article class="tile card glow w2" data-r style="--i:2">
-            <div class="tile-art"><div class="st-pdf" aria-hidden="true"><i></i><i></i><i></i><b></b></div></div>
-            <div class="tile-words"><h3><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#pdf"/></svg>PDF editor</h3><p>Moves here from Aether Code: fill and sign forms, edit text and pictures, and join or split files.</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
+    <section class="sec" aria-labelledby="snd-h"><div class="wrap beside big-l pic-last">
+    <div class="off-l"><figure class="shot cut-s" data-r><img src="img/studio-sound.webp" srcset="img/studio-sound-s.webp 760w, img/studio-sound.webp 1460w" sizes="(max-width: 620px) 200vw, (max-width: 1000px) 100vw, 1000px" width="1460" height="520" alt="Four tracks in the sound editor: narrator in green, music, steps in blue and wind in yellow" loading="lazy" decoding="async"></figure></div>
+    <div><h2 class="h2" id="snd-h">Hear the voice, then the wind</h2><p class="lead">The line on the music track is its volume. It drops by itself while the narrator speaks.</p>
+    <ul class="facts"><li>Record, cut and mix on many tracks.</li><li>Take out noise and hum, and make a quiet voice louder.</li></ul></div>
+    </div></section>
 
-    <section class="sec" aria-labelledby="ai-h">
-      <div class="wrap row">
-        <div>
-          <p class="eyebrow" data-r>AI Creative Assistant</p>
-          <h2 class="h2 split" id="ai-h">Say what you want. <span class="g">See it done.</span></h2>
-          <p class="lead" data-r>Tell the assistant what to change, and it edits your project with steps you can see, undo and change.</p>
-          <ul class="list" data-r>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>"Cut the pauses":</b> it finds the silences in a talk and trims them.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>"Make it warmer":</b> it grades the colour of every clip the same way.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>"Add captions":</b> it writes them from the speech, timed to the words.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><span><b>Any AI:</b> on your own PC, or a cloud model you choose.</span></li>
-          </ul>
-        </div>
-        <figure class="device float-y" data-r>
-          <div class="mk-bar"><i></i><i></i><i></i><b><img src="assets/studio-logo-64.png" alt="">Aether Studio</b></div>
-          <div class="device-view"><div class="device-empty" style="opacity:1"><img src="assets/studio-logo-192.png" alt=""><b>Aether Studio</b><span>Pictures of the app come when it is out.</span></div></div>
-        </figure>
-      </div>
-    </section>
+    <section class="sec" aria-labelledby="mot-h" style="padding-top:0"><div class="wrap beside pic-last">
+    <div><h2 class="h2" id="mot-h">Titles that move</h2><p class="lead">The letters of Lamp Hill come up one after another. Each diamond on the timeline is a key you can drag.</p><ul class="facts"><li>Titles, lower thirds and logos.</li><li>You can see how each move speeds up and slows down.</li></ul></div>
+    <figure class="shot off-r" data-r><img src="img/studio-motion.webp" srcset="img/studio-motion-s.webp 760w, img/studio-motion.webp 1486w" sizes="(max-width: 1000px) 100vw, 1000px" width="1486" height="725" alt="The title card: Lamp Hill in dark letters on a pale moon, with keys on the timeline" loading="lazy" decoding="async"></figure>
+    </div></section>
 
-    <section class="sec" aria-labelledby="fam2-h">
-      <div class="wrap">
-        <header class="sec-head center">
-          <p class="eyebrow" data-r>Part of the family</p>
-          <h2 class="h2 split" id="fam2-h">Works with <span class="g">the other apps.</span></h2>
-        </header>
-        <div class="points">
-          <article class="point card" data-r><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#pad"/></svg></span><h3>Game Maker</h3><p>Trailers for your game, sound effects cleaned up, and sprites cut out of pictures.</p></article>
-          <article class="point card" data-r style="--i:1"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#palette"/></svg></span><h3>The same themes</h3><p>One look, the same themes and the same keys as Aether Code, Game Maker and Lab.</p></article>
-          <article class="point card" data-r style="--i:2"><span class="pi"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#bag"/></svg></span><h3>The Marketplace</h3><p>Extensions that say they work in Studio add effects, presets and tools.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec final" aria-labelledby="go-h">
-      <div class="wrap">
-        <div class="final-card card glow" data-r>
-          <div class="rays" aria-hidden="true"></div>
-          <img class="big-logo" src="assets/studio-logo-192.png" alt="" width="140" height="140">
-          <h2 class="h2 split" id="go-h">Coming <span class="g">soon.</span></h2>
-          <p class="lead">Aether Studio is being made now. It will be free, with no account.</p>
-          <div class="cta center">
-            <a class="btn big" href="studio-guide.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Read the guide</a>
-            <a class="btn big ghost" href="index.html#family">See the family</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="sec" aria-labelledby="ai-h" style="padding-top:0"><div class="wrap">
+    <div class="head-row"><h2 class="h2" id="ai-h">Ask for the slow parts</h2><p class="lead">Tell the assistant what to change. It works in steps you can see and undo, with an AI on your own PC or a cloud one you choose.</p></div>
+    <dl class="also" data-r><div><dt>"Cut the pauses"</dt><dd>It finds the silences in a talk and takes them out.</dd></div><div><dt>"Make it warmer"</dt><dd>It changes the colour of every clip in the same way.</dd></div><div><dt>"Add captions"</dt><dd>It writes them from the speech, timed to the words.</dd></div><div><dt>PDF editor</dt><dd>Fill and sign forms, change the words and pictures, join and split files. It moves here from Aether Code.</dd></div><div><dt>With the other apps</dt><dd>Make trailers for your Game Maker game, clean up its sounds, and cut sprites out of pictures.</dd></div><div><dt>Themes and extensions</dt><dd>The same themes and keys as the other apps, and effects and presets from the <a href="https://redfire3248.github.io/aether-marketplace/marketplace.html">Marketplace</a>.</dd></div></dl>
+    </div></section>
+    <section class="end" aria-labelledby="go-h"><div class="wrap"><h2 class="display" id="go-h">Coming soon</h2><p class="lead" style="margin-top:20px">Aether Studio will be free, with no account. The guide shows how each part works.</p><div class="cta"><a class="btn big" href="studio-guide.html">Read the guide</a><a class="btn big ghost" href="index.html#family">See the other apps</a></div></div></section>
   </main>
 
   <footer class="foot">
