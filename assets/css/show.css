@@ -229,4 +229,23 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.005em; line-height: .98; }
   .cut-s img[src*='game-pixel'] { margin-left: -54%; border-radius: 0; }
   .cut-s img[src*='code-arduino'] { margin-left: -88%; border-radius: 0; }
   .cut-s img[src*='studio-poster'] { margin-left: -38%; border-radius: 0; }
+  .cut-s.off-r img[src*='studio-motion'] { margin-left: -58%; border-radius: 0; }
 }
+/* the guide: one long page to read, with the pictures of each studio */
+.guide-body { gap: 0; }
+.guide-body section.card { background: none; border: 0; border-top: 1px solid var(--line-2); border-radius: 0; padding: 34px 0 44px; }
+.guide-body section.card:first-child { border-top: 0; padding-top: 0; }
+.guide-body section.card::after { content: none; }
+.guide-body h2 { font-size: clamp(30px, 3vw, 42px); font-weight: 600; }
+.guide-body h2 .ic { display: none; }
+.guide-body h3 { font-size: 23px; }
+.guide-body p, .guide-body li { font-size: 17px; max-width: 42em; }
+.guide-body .shot { margin: 6px 0 22px; }
+.guide-body kbd { white-space: nowrap; }
+.guide-toc.card { background: none; border: 0; padding: 0; }
+.guide-toc b { letter-spacing: 0; text-transform: none; font-size: 17px; color: var(--text); }
+.guide-toc a { font-size: 16px; padding-left: 0; }
+.guide-toc a:hover, .guide-toc a.on { background: none; }
+.st-hero-logo { width: 110px; } .st-hero-logo::before { content: none; } .st-hero-logo img { filter: none; animation: none; height: auto; }
+.guide-body ul + p, .guide-body ol + p { margin-top: 12px; }
+.guide-body .soon { background: none; border: 0; padding: 0; color: var(--muted); font-size: 17px; letter-spacing: 0; text-transform: none; }

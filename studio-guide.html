@@ -47,8 +47,8 @@
       <div class="wrap p-hero">
         <div class="st-hero-logo rise"><img src="assets/studio-logo.png" alt="" width="160" height="160"></div>
         <p class="chip-tag rise" style="--d:1"><b>Guide</b><span>Aether Studio</span></p>
-        <h1 class="display rise" style="--d:2" id="hero-h">Aether Studio, <span class="grad">step by step.</span></h1>
-        <p class="lead rise" style="--d:3">How to use the media app of the Aether family: projects, the workspace, saving and undo, and the tools that are in it today. Parts still being made are marked <b>Coming</b>.</p>
+        <h1 class="display rise" style="--d:2" id="hero-h">Aether Studio, step by step</h1>
+        <p class="lead rise" style="--d:3">How to use the media app of the Aether family: projects, the workspace, saving and undo, and what each studio does.</p>
       </div>
     </section>
 
@@ -63,6 +63,10 @@
           <a href="#page">The project page</a>
           <a href="#tracks">Tracks and layers</a>
           <a href="#save">Saving and undo</a>
+          <a href="#video">Video Studio</a>
+          <a href="#picture">Picture Studio</a>
+          <a href="#audio">Audio Studio</a>
+          <a href="#motion">Motion Studio</a>
           <a href="#pdf">The PDF editor</a>
           <a href="#pictures">Picture tools</a>
           <a href="#look">Themes and look</a>
@@ -75,7 +79,6 @@
             <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#spark"/></svg>What Aether Studio is</h2>
             <p>Aether Studio is the Aether app for <b>videos, pictures, sound and motion</b>. It sits beside Aether Code (code), Aether Game Maker (games) and Aether Lab (plans and agents), with the same look, themes and keys.</p>
             <p>It is a native Windows app: it opens fast, works without the internet, and needs no account.</p>
-            <p class="note">Aether Studio is being made now. This guide says what works today. The parts marked <span class="soon">Coming</span> are planned and not in the app yet.</p>
           </section>
 
           <section class="card" id="get">
@@ -152,6 +155,57 @@
             <p>Every change can be undone: <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes and <kbd>Ctrl</kbd> + <kbd>Y</kbd> redoes. The Undo and Redo buttons say which change they undo or redo. The <b>History</b> in the inspector lists every change: click one to go back to it, or forward again.</p>
           </section>
 
+          <section class="card" id="video">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#play"/></svg>Video Studio</h2>
+            <figure class="shot"><img src="img/studio-window.webp" srcset="img/studio-window-s.webp 760w, img/studio-window.webp 1600w" sizes="(max-width: 620px) 200vw, 1000px" width="1600" height="900" alt="A Video project: the media on the left, the picture in the middle and the timeline under it" loading="lazy" decoding="async"></figure>
+            <p>Press <b>Import</b>, or drop videos, pictures and sounds on the window. Drag one from Media onto a track.</p>
+            <ul>
+              <li>Drag a clip to move it, and drag its edge to trim it. <kbd>S</kbd> splits at the playhead.</li>
+              <li><kbd>Space</kbd> plays and pauses. The arrow keys step one frame.</li>
+              <li><b>Title</b> adds words. Drag them on the picture, or double-click them to type.</li>
+              <li>Drag a <b>transition</b> onto a cut. There are 21.</li>
+              <li><b>Effects</b> and <b>Colour</b> change the clip you picked. The colour wheels are there too, and you can load a LUT file.</li>
+              <li>The small diamond beside a setting adds a key, so the setting can change over time.</li>
+            </ul>
+            <h3>Save the video</h3>
+            <p>Export makes an MP4, a GIF or pictures. There are ready sizes for YouTube, Shorts, square posts and small files.</p>
+          </section>
+
+          <section class="card" id="picture">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#palette"/></svg>Picture Studio</h2>
+            <figure class="shot cut-s"><img src="img/studio-poster.webp" srcset="img/studio-poster-s.webp 760w, img/studio-poster.webp 1900w" sizes="(max-width: 620px) 200vw, 1000px" width="1900" height="780" alt="A Picture project: tools on the left, brush settings and layers on the right" loading="lazy" decoding="async"></figure>
+            <p>Open or drop PNG, JPG, WebP, BMP and GIF pictures. Each one becomes a layer.</p>
+            <ul>
+              <li>Every layer has its own opacity and blend mode, and can have a mask.</li>
+              <li><kbd>Ctrl</kbd> + <kbd>G</kbd> puts a layer in a group.</li>
+              <li>Adjustment layers change what is under them: levels, curves, colour and brightness.</li>
+              <li>Blur, sharpen, noise and vignette can be turned off again at any time.</li>
+              <li>There are brushes, selections, a clone stamp, healing, shapes and text.</li>
+              <li><b>Remove</b> takes out a small thing you paint over.</li>
+            </ul>
+            <p>Export saves a PNG, JPG or WebP. The project keeps every layer.</p>
+          </section>
+
+          <section class="card" id="audio">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#feather"/></svg>Audio Studio</h2>
+            <figure class="shot cut-s"><img src="img/studio-sound.webp" srcset="img/studio-sound-s.webp 760w, img/studio-sound.webp 1460w" sizes="(max-width: 620px) 200vw, 1000px" width="1460" height="520" alt="An Audio project with four tracks: narrator, music, steps and wind" loading="lazy" decoding="async"></figure>
+            <p>Import sounds, or press <kbd>R</kbd> to record from your microphone onto a new track.</p>
+            <ul>
+              <li>Trim, split and move clips. Drag the dots at the top corners of a clip to fade it.</li>
+              <li>Change the speed from 50% to 200%; the voice does not get higher or lower.</li>
+              <li>A clip can have its noise removed, and a voice can be cleaned up.</li>
+              <li>A track has bass, middle and treble, a compressor, echo and reverb.</li>
+              <li><b>Duck under Voice</b> makes the music quieter while somebody speaks.</li>
+            </ul>
+            <p>Export saves a WAV, MP3 or M4A.</p>
+          </section>
+
+          <section class="card" id="motion">
+            <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#spark"/></svg>Motion Studio</h2>
+            <figure class="shot"><img src="img/studio-motion.webp" srcset="img/studio-motion-s.webp 760w, img/studio-motion.webp 1486w" sizes="(max-width: 620px) 200vw, 1000px" width="1486" height="725" alt="A Motion project: a title card, and its keys on the timeline" loading="lazy" decoding="async"></figure>
+            <p>For titles, lower thirds and logos that move. Add text, shapes or pictures, move the playhead, and change something: the diamonds on the timeline are the keys, and you can drag them.</p>
+          </section>
+
           <section class="card" id="pdf">
             <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#pdf"/></svg>The PDF editor</h2>
             <p>Aether Studio has Aether's PDF editor (it moved here from Aether Code; PDF files still open in Aether Code too). Open it from the <b>PDF</b> row on the start screen, from its button in the dock, or by opening a PDF file.</p>
@@ -190,17 +244,12 @@
 
           <section class="card" id="next">
             <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg>Coming next</h2>
-            <p>These are planned, one at a time. Each comes in an update, so an installed Aether Studio gets it by itself.</p>
-            <h3>Video Studio <span class="soon">Coming</span></h3>
-            <p>Bring in videos, pictures and sound; cut, trim and split clips on many tracks; transitions; colour; keyframes; titles; and export to MP4 or a GIF.</p>
-            <h3>Image Studio <span class="soon">Coming</span></h3>
-            <p>Layers with blend modes and masks, selections, brushes, healing, text and shapes, with the background remover and AI built in.</p>
-            <h3>Audio Studio <span class="soon">Coming</span></h3>
-            <p>Record, cut and mix sound on many tracks; take out noise; level a voice; put music under it; export WAV and MP3.</p>
-            <h3>Motion Studio <span class="soon">Coming</span></h3>
-            <p>Animated titles, lower thirds and logos, with keys on a timeline, then into a video or out as a clip.</p>
-            <h3>AI Creative Assistant <span class="soon">Coming</span></h3>
-            <p>Say what you want ("cut the pauses", "make it warmer", "add calm music under it") and it changes the project with steps you can see and undo.</p>
+            <p>These are being made. Aether Studio updates itself, so you get them without doing anything.</p>
+            <ul>
+              <li><b>A screen recorder</b> with scenes, your webcam and your microphone.</li>
+              <li><b>Green screen, masks and layouts</b> in Video Studio.</li>
+              <li><b>Moving, turning and joining</b> several picture layers at once.</li>
+            </ul>
           </section>
         </div>
       </div>
