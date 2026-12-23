@@ -30,7 +30,7 @@
     g.globalCompositeOperation = light() ? 'source-over' : 'lighter';
     for (let i = rings.length - 1; i >= 0; i--) {
       const r = rings[i], k = (now - r.t) / r.life;
-      if (k >= 1) { rings.splice(i, 1); continue; }
+      if (k >= 1) { rings.splice(i, 1); continue; } if (k < 0) continue; // it starts after this frame
       const e = 1 - Math.pow(1 - k, 3), rad = r.from + (r.to - r.from) * e;
       g.globalAlpha = (1 - k) * (1 - k) * r.a;
       g.strokeStyle = r.c; g.lineWidth = r.w * (1 - k) + .6;
@@ -39,7 +39,7 @@
     }
     for (let i = sparks.length - 1; i >= 0; i--) {
       const s = sparks[i], k = (now - s.t) / s.life;
-      if (k >= 1) { sparks.splice(i, 1); continue; }
+      if (k >= 1) { sparks.splice(i, 1); continue; } if (k < 0) continue;
       s.vx *= .94; s.vy = s.vy * .94 + .06; s.x += s.vx; s.y += s.vy;
       g.globalAlpha = 1 - k; g.fillStyle = s.c;
       const z = s.z * (1 - k * .6);
