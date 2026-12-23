@@ -207,7 +207,7 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.005em; line-height: .98; }
 .steps li.card, .steps li { background: none; border: 0; border-top: 1px solid var(--line-2); border-radius: 0; padding: 20px 0; }
 .steps li::before { background: none; color: var(--a2); width: auto; height: auto; place-items: start; font-size: 44px; line-height: 1; margin: 0; }
 .steps li::after { content: none; }
-.steps b { font-size: 24px; }
+.steps li > b { font-size: 24px; } .steps p b { font: inherit; font-weight: 600; color: var(--text); }
 .steps p { font-size: 17px; }
 .req-t th { text-transform: none; letter-spacing: 0; font-size: 15px; }
 .center.muted-note { text-align: left; }
@@ -249,3 +249,13 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.005em; line-height: .98; }
 .st-hero-logo { width: 110px; } .st-hero-logo::before { content: none; } .st-hero-logo img { filter: none; animation: none; height: auto; }
 .guide-body ul + p, .guide-body ol + p { margin-top: 12px; }
 .guide-body .soon { background: none; border: 0; padding: 0; color: var(--muted); font-size: 17px; letter-spacing: 0; text-transform: none; }
+/* the narrow parts start at the same left edge as the rest */
+.wrap-s { width: min(1320px, 100% - 2 * var(--gut)); }
+.wrap-s > * { max-width: 900px; margin-inline: 0; }
+.showcase > .mk { margin-inline: 0; transform: none; }
+.point code, .dl-card code { white-space: nowrap; }
+.boot-bar.again i, .boot-key .k-again { background: var(--c1, var(--a1)); box-shadow: none; }
+.boot-bar.again b { color: var(--text); }
+.know-i.card { background: none; border: 0; border-top: 1px solid var(--line-2); border-radius: 0; padding: 20px 0; }
+.know-i.card::after { content: none; } .know-i .ic { display: none; }
+.know-i b { font: 600 24px/1.1 var(--font-d); }
