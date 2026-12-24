@@ -111,7 +111,8 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.005em; line-height: .98; }
 
 /* the themes: the same file in many looks, cut side by side */
 .slices { display: flex; gap: 0; margin: 0; height: clamp(300px, 38vw, 560px); overflow: hidden; }
-.slices span { flex: 1; min-width: 0; margin-left: -4.2%; clip-path: polygon(26% 0, 100% 0, 74% 100%, 0 100%); transition: flex-grow .5s var(--ease); background: no-repeat 0 0 / auto 100%; }
+.slices span { flex: 1; min-width: 0; margin-left: -4.2%; clip-path: polygon(26% 0, 100% 0, 74% 100%, 0 100%); transition: flex-grow .5s var(--ease); overflow: hidden; }
+.slices img { display: block; height: 100%; width: auto; max-width: none; }
 .slices span:first-child { margin-left: -5%; } .slices span:last-child { margin-right: -5%; }
 .slices span:hover { flex-grow: 1.7; }
 
@@ -260,5 +261,15 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.005em; line-height: .98; }
 .know-i.card::after { content: none; } .know-i .ic { display: none; }
 .know-i b { font: 600 24px/1.1 var(--font-d); }
 /* the Explorer of Game Maker, tall and narrow */
-@media (min-width: 1001px) { .beside.tree { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 34px clamp(40px, 8vw, 130px); } }
-.beside.tree .shot img { max-width: 400px; }
+@media (min-width: 1001px) { .beside.slim { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 34px clamp(40px, 8vw, 130px); } }
+.beside.slim .shot img { max-width: 400px; }
+.guide-body p + .shot { margin-top: 24px; }
+@media (max-width: 620px) { .cut-s img[src*='studio-keys'] { margin-left: -92%; border-radius: 0; } }
+/* eight themes are too thin next to each other on a phone: two rows of four, moved to the list of files */
+@media (max-width: 620px) {
+  .slices { flex-wrap: wrap; height: auto; gap: 5px 0; }
+  .slices span { flex: 1 1 29%; height: 215px; }
+  .slices img { height: 330px; margin: -14px 0 0 -58px; }
+  .slices span:nth-child(4n + 1) { margin-left: -6%; } .slices span:nth-child(4n) { margin-right: -6%; }
+}
+@media (max-width: 620px) { .cut-s img[src$='game-art.webp'] { margin-left: -84%; border-radius: 0; } }

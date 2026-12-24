@@ -26,7 +26,7 @@
     "lab-draw": {"shot": "l-canvas", "crop": [9, 38, 1609, 938]},
     "lab-nodes": {"shot": "l-canvas", "crop": [620, 185, 1310, 905]},
     "lab-ask": {"shot": "l-agent", "crop": [494, 335, 1768, 742]},
-    "code-app": {"shot": "c-app", "crop": [95, 69, 1500, 985]},
+    "code-app": {"shot": "c-app", "crop": [95, 69, 1500, 952]},
     "code-debug": {"shot": "c-dbg2", "crop": [523, 81, 1917, 957]},
     "game-art": {"shot": "g-art", "crop": [22, 187, 1553, 991]},
     "game-tree": {"shot": "g-tree", "crop": [22, 250, 334, 991]},
