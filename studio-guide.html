@@ -67,6 +67,7 @@
           <a href="#picture">Picture Studio</a>
           <a href="#audio">Audio Studio</a>
           <a href="#motion">Motion Studio</a>
+          <a href="#record">The screen recorder</a>
           <a href="#pdf">The PDF editor</a>
           <a href="#pictures">Picture tools</a>
           <a href="#look">Themes and look</a>
@@ -94,16 +95,17 @@
 
           <section class="card" id="start">
             <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#rocket"/></svg>The start screen</h2>
-            <p>Aether Studio opens on a <b>stage</b>: a big moving preview of what you can make, with the four kinds of project beside it.</p>
+            <figure class="shot"><figure class="shot" data-r><img src="img/studio-home.webp" srcset="img/studio-home-s.webp 760w, img/studio-home.webp 1920w" sizes="(max-width: 900px) 100vw, 640px" width="1920" height="1020" alt="Home: four kinds of project on top, the start box in the middle and your projects below" loading="lazy" decoding="async"></figure></figure>
+            <p>Aether Studio opens on <b>Home</b>, with the four kinds of project in a row on top.</p>
             <ol>
-              <li>Pick a kind: <b>Video</b>, <b>Picture</b>, <b>Audio</b> or <b>Motion</b>. Each has a little moving picture of what it makes.</li>
-              <li>Type a name in the name box.</li>
+              <li>Pick a kind: <b>Video</b>, <b>Picture</b>, <b>Audio</b> or <b>Motion</b>.</li>
+              <li>Type a name in the box. The line under it says where the project is saved, and <b>Change</b> picks another folder.</li>
               <li>Press <b>Start</b>. The new project opens in its own tab.</li>
             </ol>
-            <h3>Your library</h3>
-            <p>Under the stage is your library: every project you made, as cards with a picture. Filter it by kind, search it by name, and show it as <b>posters</b> or <b>rows</b>. Click a project to carry on with it.</p>
-            <h3>What to make</h3>
-            <p>The <b>PDF</b> row under What to make opens the PDF editor, and <b>Open</b> opens a project or a file from anywhere.</p>
+            <h3>Your projects</h3>
+            <p>Every project you made is below, as cards with a picture. Show only one kind, search by name, or switch from cards to a list. Click a project to carry on with it.</p>
+            <h3>Open</h3>
+            <p><b>Open a project</b> and <b>Open a PDF</b> are on the right. Under them you can ask the AI for ideas, a script or help with a project.</p>
           </section>
 
           <section class="card" id="projects">
@@ -113,7 +115,7 @@
               <li>the project file, ending in <code>.astudio</code>: the tracks, layers and settings;</li>
               <li>a <code>media</code> folder for the videos, pictures and sounds the project uses.</li>
             </ul>
-            <p>To open a project, click it in the library, use <b>Open File</b>, drag its <code>.astudio</code> file onto the window, or open the file with Aether Studio from Windows. The <b>project chip</b> in the title bar takes you back to the start screen.</p>
+            <p>To open a project, click it on Home, use <b>Open File</b>, drag its <code>.astudio</code> file onto the window, or open the file with Aether Studio from Windows. The <b>project chip</b> in the title bar takes you back to the start screen.</p>
           </section>
 
           <section class="card" id="page">
@@ -165,7 +167,9 @@
               <li><b>Title</b> adds words. Drag them on the picture, or double-click them to type.</li>
               <li>Drag a <b>transition</b> onto a cut. There are 21.</li>
               <li><b>Effects</b> and <b>Colour</b> change the clip you picked. The colour wheels are there too, and you can load a LUT file.</li>
-              <li>The small diamond beside a setting adds a key, so the setting can change over time.</li>
+              <li>The small diamond beside a setting adds a key, so the setting can change over time. Right-click a key to change how it moves.</li>
+              <li><b>Green screen</b>, <b>crop</b> and <b>masks</b> take away what you do not want to see.</li>
+              <li><b>Reframe for Shorts</b> makes a tall version, and <b>Stabilise</b> calms a shaky one.</li>
             </ul>
             <h3>Save the video</h3>
             <p>Export makes an MP4, a GIF or pictures. There are ready sizes for YouTube, Shorts, square posts and small files.</p>
@@ -204,6 +208,15 @@
             <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#spark"/></svg>Motion Studio</h2>
             <figure class="shot"><img src="img/studio-motion.webp" srcset="img/studio-motion-s.webp 760w, img/studio-motion.webp 1486w" sizes="(max-width: 620px) 200vw, 1000px" width="1486" height="725" alt="A Motion project: a title card, and its keys on the timeline" loading="lazy" decoding="async"></figure>
             <p>For titles, lower thirds and logos that move. Add text, shapes or pictures, move the playhead, and change something: the diamonds on the timeline are the keys, and you can drag them.</p>
+            <figure class="shot"><figure class="shot" data-r><img src="img/studio-keys.webp" srcset="img/studio-keys-s.webp 760w, img/studio-keys.webp 995w" sizes="(max-width: 900px) 100vw, 640px" width="995" height="488" alt="The menu of a key on the timeline" loading="lazy" decoding="async"></figure></figure>
+            <p>Right-click a key to pick how it moves, from <b>Linear</b> to <b>Bounce</b>, or to delete it. Right-click a layer to add keys at the playhead.</p>
+            <p><b>Put in a video</b> sends the animation straight to a Video project.</p>
+          </section>
+
+          <section class="card" id="record">
+            <h2>The screen recorder</h2>
+            <p>On the <b>Record</b> tab, press <b>+</b> to add a display, a window or the webcam. Make a scene for each view you want to switch between.</p>
+            <p><kbd>F9</kbd> starts and stops, and <kbd>F10</kbd> pauses. The recording can then become a new Video project.</p>
           </section>
 
           <section class="card" id="pdf">
@@ -244,10 +257,8 @@
 
           <section class="card" id="next">
             <h2><svg class="ic" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg>Coming next</h2>
-            <p>These are being made. Aether Studio updates itself, so you get them without doing anything.</p>
+            <p>This is being made. Aether Studio updates itself, so you get it without doing anything.</p>
             <ul>
-              <li><b>A screen recorder</b> with scenes, your webcam and your microphone.</li>
-              <li><b>Green screen, masks and layouts</b> in Video Studio.</li>
               <li><b>Moving, turning and joining</b> several picture layers at once.</li>
             </ul>
           </section>

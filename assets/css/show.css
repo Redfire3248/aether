@@ -259,3 +259,6 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.005em; line-height: .98; }
 .know-i.card { background: none; border: 0; border-top: 1px solid var(--line-2); border-radius: 0; padding: 20px 0; }
 .know-i.card::after { content: none; } .know-i .ic { display: none; }
 .know-i b { font: 600 24px/1.1 var(--font-d); }
+/* the Explorer of Game Maker, tall and narrow */
+@media (min-width: 1001px) { .beside.tree { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 34px clamp(40px, 8vw, 130px); } }
+.beside.tree .shot img { max-width: 400px; }
