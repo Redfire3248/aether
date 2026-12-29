@@ -273,3 +273,18 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.005em; line-height: .98; }
   .slices span:nth-child(4n + 1) { margin-left: -6%; } .slices span:nth-child(4n) { margin-right: -6%; }
 }
 @media (max-width: 620px) { .cut-s img[src$='game-art.webp'] { margin-left: -84%; border-radius: 0; } }
+/* Aether Lab: a model without a box around it, and where its pictures start on a phone */
+.cutout { display: grid; place-items: center; }
+.cutout img { width: min(381px, 78%); height: auto; filter: drop-shadow(0 26px 26px rgb(0 0 0 / .45)); }
+.lite .cutout img { filter: none; }
+@media (max-width: 620px) {
+  .cut-s img[src*='lab-level'] { margin-left: -33%; border-radius: 0; }
+  .cut-s img[src*='lab-lasso'] { margin-left: -62%; border-radius: 0; }
+  .cut-s img[src*='lab-brush'] { margin-left: -9%; border-radius: 0; }
+  .cut-s img[src*='lab-pc'], .cut-s img[src*='lab-review'] { width: 165%; }
+}
+.lab-table { margin: 0; } .lab-table figcaption { margin-top: 22px; color: var(--muted); font-size: 16px; line-height: 1.45; } .lab-table b { color: var(--text); font-weight: 600; }
+.beside.slim div .shot img { max-width: none; }
+.one-window img { border-radius: 0; border-inline: 0; }
+@media (max-width: 620px) { .one-window.cut-s img { margin-left: -50%; } }
+@media (max-width: 1000px) { .cut-s.off-r figcaption { padding-right: var(--gut); } }

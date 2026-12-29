@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css?v=13">
-  <link rel="stylesheet" href="assets/css/show.css?v=2">
+  <link rel="stylesheet" href="assets/css/show.css?v=3">
   <script>try{var t=localStorage.getItem('aether-site-theme');if(t&&/Paper/.test(t))document.documentElement.dataset.mode='light'}catch(e){}</script>
   <script>(function(){var h=location.hash,m={'#versions':'download.html#new','#get':'download.html','#download':'download.html','#aether-script':'script.html#aether-script','#story':'aether.html#tour','#live':'aether.html#tools'};if(m[h])location.replace(m[h])})()</script>
 </head>
@@ -54,7 +54,7 @@
     <a class="on" href="aether.html" tabindex="-1"><img src="img/code-window.webp" srcset="img/code-window-s.webp 760w, img/code-window.webp 1600w" sizes="(max-width: 620px) 175vw, 1320px" width="1600" height="900" alt="Aether Code with a Python program that paints the moon in the terminal" fetchpriority="high"></a>
     <a href="game-maker.html" tabindex="-1"><img src="img/game-window.webp" srcset="img/game-window-s.webp 760w, img/game-window.webp 1600w" sizes="(max-width: 620px) 175vw, 1320px" width="1600" height="900" alt="The Lamp Hill street open in Aether Game Maker" loading="lazy" decoding="async"></a>
     <a href="studio.html" tabindex="-1"><img src="img/studio-window.webp" srcset="img/studio-window-s.webp 760w, img/studio-window.webp 1600w" sizes="(max-width: 620px) 175vw, 1320px" width="1600" height="900" alt="A trailer on the timeline in Aether Studio" loading="lazy" decoding="async"></a>
-    <a href="lab.html" tabindex="-1"><img src="img/lab-window.webp" srcset="img/lab-window-s.webp 760w, img/lab-window.webp 1600w" sizes="(max-width: 620px) 175vw, 1320px" width="1600" height="900" alt="A task board in Aether Lab" loading="lazy" decoding="async"></a>
+    <a href="lab.html" tabindex="-1"><img src="img/lab-window.webp" srcset="img/lab-window-s.webp 760w, img/lab-window.webp 1762w" sizes="(max-width: 620px) 175vw, 1320px" width="1762" height="991" alt="The plan of a game level in Aether Lab, drawn with lamps, a boat and a lighthouse" loading="lazy" decoding="async"></a>
     </div>
     </div>
     </div>
@@ -110,20 +110,21 @@
     </div>
     </section>
 
-    <section class="sec" aria-labelledby="lab-h" style="padding-top:0">
-    <div class="wrap beside big-l">
-    <div class="off-l"><figure class="shot cut-s" data-r><img src="img/lab-board.webp" srcset="img/lab-board-s.webp 760w, img/lab-board.webp 1022w" sizes="(max-width: 620px) 200vw, (max-width: 1000px) 100vw, 1000px" width="1022" height="775" alt="A task board in Aether Lab with the columns Backlog, Ready and In Progress" loading="lazy" decoding="async"></figure></div>
-    <div>
-    <img class="mark" src="assets/lab-logo-192.png" alt="" width="60" height="60" style="margin-bottom:14px">
-    <h2 class="h2" id="lab-h">Aether Lab</h2>
-    <p class="lead">Plan the project as tasks and drawings. Then give a task to an AI agent, and look at what it changed before you keep it.</p>
-    <a class="go" href="lab.html">More about Lab</a>
+    <section class="sec night" aria-labelledby="lab-h">
+    <div class="wrap">
+    <div class="head-row"><div><img class="mark" src="assets/lab-logo-192.png" alt="" width="60" height="60"><h2 class="h2" id="lab-h">Aether Lab</h2></div>
+    <div><p class="lead">Draw the plan, turn it into tasks, and give one to an AI. It can be a small model on your own PC. You look at what it changed before you keep it.</p><a class="go" href="lab.html">More about Lab</a></div></div>
+    <div class="pins">
+    <figure class="shot s12 cut-s" data-r><img src="img/lab-level.webp" srcset="img/lab-level-s.webp 760w, img/lab-level.webp 1460w" sizes="(max-width: 620px) 200vw, 1320px" width="1460" height="595" alt="The plan of a street by the harbour, drawn in Aether Lab: lamps on the steps, a boat and a lighthouse, with notes and a to-do list" loading="lazy" decoding="async"><figcaption><b>The plan.</b> The next street of Lamp Hill, with the notes, the to-do list and the scripts beside it.</figcaption></figure>
+    <figure class="shot s4 small-pic" data-r><img src="img/lab-tasks.webp" width="574" height="508" alt="Tasks from this plan: three proposals, one of them added to the board as LAMP-12" loading="lazy" decoding="async"><figcaption><b>Tasks.</b> A model on the PC read the plan and proposed these. You pick.</figcaption></figure>
+    <figure class="shot s5 small-pic" data-r><img src="img/lab-review.webp" width="888" height="588" alt="A change in review: a red line that is not ticked, and a green line that is" loading="lazy" decoding="async"><figcaption><b>Review.</b> Keep the green line, leave the red one out.</figcaption></figure>
+    <figure class="s3 lab-table dn" data-r><div class="cutout"><img src="img/lab-red-table.webp" width="381" height="447" alt="A small red table" loading="lazy" decoding="async"></div><figcaption><b>Blender.</b> We asked for a small red table.</figcaption></figure>
     </div>
     </div>
     </section>
     </div>
 
-    <section class="sec" aria-labelledby="as-h" style="padding-top:0">
+    <section class="sec" aria-labelledby="as-h">
     <div class="wrap beside even">
     <div>
     <img class="mark" src="img/aether-script.png" alt="" width="60" height="60" style="margin-bottom:14px">
@@ -150,7 +151,7 @@
     <li><a href="aether.html"><img src="assets/logo-192.png" alt="" width="62" height="62" loading="lazy"><b>Aether Code</b><span>Write, run and debug. Opens in a tenth of a second.</span><i>Coming soon</i></a></li>
     <li><a href="game-maker.html"><img src="assets/game-maker-logo-192.png" alt="" width="62" height="62" loading="lazy"><b>Aether Game Maker</b><span>Games for Windows, Android and the web.</span><i>Coming soon</i></a></li>
     <li><a href="studio.html"><img src="assets/studio-logo-192.png" alt="" width="62" height="62" loading="lazy"><b>Aether Studio</b><span>Video, pictures, sound, titles and PDFs.</span><i>Coming soon</i></a></li>
-    <li><a href="lab.html"><img src="assets/lab-logo-192.png" alt="" width="62" height="62" loading="lazy"><b>Aether Lab</b><span>Plans, diagrams and AI agents. An early version.</span><i>Coming soon</i></a></li>
+    <li><a href="lab.html"><img src="assets/lab-logo-192.png" alt="" width="62" height="62" loading="lazy"><b>Aether Lab</b><span>Draw the plan, and let an AI do some of it.</span><i>Coming soon</i></a></li>
     </ul>
     <p class="lead" style="margin-top:26px">For Windows 10 and 11. You can install them without admin rights.</p>
     </div>

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css?v=13">
-  <link rel="stylesheet" href="assets/css/show.css?v=2">
+  <link rel="stylesheet" href="assets/css/show.css?v=3">
   <script>try{var t=localStorage.getItem('aether-site-theme');if(t&&/Paper/.test(t))document.documentElement.dataset.mode='light'}catch(e){}</script>
 
 </head>
@@ -47,42 +47,75 @@
     <div class="wrap">
     <div class="top">
     <div><img class="top-logo rise" src="assets/lab-logo-192.png" alt="" width="84" height="84"><h1 class="display rise" style="--d:1" id="hero-h">Plan it, then hand it to an agent</h1></div>
-    <div class="top-side rise" style="--d:2"><p class="lead">A place to plan a project and build it with AI: a board of tasks, a canvas to draw how it fits together, and agents that work with any model. You see every change first.</p><div class="cta"><span class="btn big dl-lab off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Lab-Setup.exe" aria-disabled="true"><span class="dl-label">Coming soon</span></span><a class="btn big ghost" href="#how">See how it works</a></div><p class="meta"><span>Version 0.1 is an early one, so expect changes. Windows 10 and 11, no admin rights</span></p></div>
+    <div class="top-side rise" style="--d:2"><p class="lead">Draw the project, turn the drawing into tasks, and let an AI do some of them. It can be a small model on your own PC. You see every change before it is kept.</p><div class="cta"><span class="btn big dl-lab off" data-href="https://github.com/Redfire3248/aether/releases/latest/download/Aether-Lab-Setup.exe" aria-disabled="true"><span class="dl-label">Coming soon</span></span><a class="btn big ghost" href="#how">See how it works</a></div><p class="meta"><span>Free, no account, no admin rights. Windows 10 and 11</span></p></div>
     </div>
-    <div class="top-shot off-r rise" style="--d:3"><div class="shot lift"><img src="img/lab-draw.webp" srcset="img/lab-draw-s.webp 760w, img/lab-draw.webp 1600w" sizes="(max-width: 620px) 175vw, 95vw" width="1600" height="900" alt="Aether Lab with a drawing of how Lamp Hill works, the plan on the left and the AI on the right" fetchpriority="high"></div></div>
+    <div class="top-shot off-r rise" style="--d:3"><div class="shot lift"><img src="img/lab-draw.webp" srcset="img/lab-draw-s.webp 760w, img/lab-draw.webp 1920w" sizes="(max-width: 620px) 175vw, 95vw" width="1920" height="991" alt="Aether Lab with the plan of a game level: a hill with steps, street lamps, a boat and a lighthouse, with notes and a to-do list beside it" fetchpriority="high"></div></div>
     </div>
     </section>
-    <section class="sec" id="how" aria-labelledby="board-h"><div class="wrap beside even">
-    <div class="off-l"><figure class="shot cut-s" data-r><img src="img/lab-board.webp" srcset="img/lab-board-s.webp 760w, img/lab-board.webp 1022w" sizes="(max-width: 620px) 200vw, (max-width: 1000px) 100vw, 760px" width="1022" height="775" alt="The board, close up: Backlog, Ready and In Progress, with tasks like Harbour steps and Moths drift round the light" loading="lazy" decoding="async"></figure></div>
-    <div><h2 class="h2" id="board-h">The plan for Lamp Hill</h2><p class="lead">Three milestones and eleven tasks. Drag a card when its turn comes. "Clock tower finale" waits for the bridge, and the card says so.</p>
-    <ul class="facts"><li><b>The same tasks</b> as a board, a list, a timeline, or a graph of what waits for what.</li><li><b>Overview</b> shows what is in progress, stuck or in review.</li><li><b>Tasks cannot wait for each other in a circle,</b> and the usual steps are kept unless you say "move anyway".</li><li><b>Turn the plan into</b> a document, a prompt or Markdown.</li></ul></div>
+    <section class="sec night" id="how" aria-labelledby="draw-h"><div class="wrap">
+    <div class="head-row"><h2 class="h2" id="draw-h">Draw the level right in the plan</h2><p class="lead">This is Harbour steps, a street from our small game Lamp Hill. The way down is the red line. A wave puts one lamp out, and a boat brings the flame back.</p></div>
+    <figure class="shot cut-s" data-r><img src="img/lab-brush.webp" srcset="img/lab-brush-s.webp 760w, img/lab-brush.webp 1896w" sizes="(max-width: 620px) 200vw, 1320px" width="1896" height="837" alt="The drawing close up, with the brush and its colours: houses and lamps on a hill, a boat, a lighthouse and a big moon" loading="lazy" decoding="async"></figure>
+    <dl class="also" data-r style="margin-top:40px"><div><dt>Draw</dt><dd>A brush, a marker, nine shapes, fill, words and an eraser, in any colour. On the plan itself, or on a sheet of paper you can move.</dd></div><div><dt>Drop things in</dt><dd>Pictures, files and web links become cards. Right-click a drawing to link a file to it.</dd></div><div><dt>Take it with you</dt><dd>Save the plan as a picture, as SVG or as JSON.</dd></div></dl>
     </div></section>
 
-    <section class="sec" aria-labelledby="canvas-h" style="padding-top:0"><div class="wrap beside even pic-last">
-    <div><h2 class="h2" id="canvas-h">Draw how it works</h2><p class="lead">The moths fly to the lamp, the cat follows the lamplighter, and the night clock puts the lamps out. Each box can belong to a task and to files, and shows how far that task is.</p>
-    <ul class="facts"><li><b>18 kinds of box, 10 kinds of link,</b> with groups, frames and a button that tidies it all up.</li><li><b>Right-click a box</b> to make a task from it, or send it to an agent.</li><li><b>Save the drawing</b> as SVG or JSON.</li></ul></div>
-    <figure class="shot " data-r><img src="img/lab-nodes.webp" width="690" height="720" alt="The drawing, close up: moths, the cat and the night clock lead to the lamplighter, the lamp, the score and the save file" loading="lazy" decoding="async"></figure>
+    <section class="sec" aria-labelledby="obj-h"><div class="wrap beside slim">
+    <figure class="shot small-pic" data-r><img src="img/lab-objects.webp" width="304" height="688" alt="The Objects panel: screen, phone, button, person, checklist, table, and sticky notes in six colours" loading="lazy" decoding="async"></figure>
+    <div><h2 class="h2" id="obj-h">Phones, tables, sticky notes</h2><p class="lead">Open Objects and drag one in. A checklist you can tick, a table you can fill, a phone to try a screen on, and icons for the rest.</p>
+    <div style="height:34px"></div>
+    <figure class="shot cut-s off-r" data-r><img src="img/lab-lasso.webp" srcset="img/lab-lasso-s.webp 760w, img/lab-lasso.webp 870w" sizes="(max-width: 620px) 200vw, (max-width: 1000px) 100vw, 900px" width="870" height="420" alt="The moon in the drawing with a dashed line around it, and buttons to change, copy or delete it" loading="lazy" decoding="async"><figcaption>Changed your mind about the moon? Draw around it, then move it, copy it or delete it.</figcaption></figure></div>
     </div></section>
 
-    <section class="sec" aria-labelledby="rev-h" style="padding-top:0"><div class="wrap beside even pic-last">
-    <div><h2 class="h2" id="rev-h">The agent asks, you decide</h2><p class="lead">When there is more than one way to go on, it stops and gives you a choice. It works in a copy of your project, and you accept its changes file by file or part by part.</p>
-    <ul class="facts"><li><b>Four ways to work:</b> Ask, Plan, Agent and Review. Type @ to add a file or a task, and see what is sent before you send it.</li><li><b>If you changed the file too,</b> both changes are kept when they are on different lines. If not, it stops and shows you.</li><li><b>Comment and send it back,</b> or say no. Every review is written down, and waiting changes are still there after a restart.</li></ul></div>
-    <div class="off-r"><figure class="shot " data-r><img src="img/lab-ask.webp" srcset="img/lab-ask-s.webp 760w, img/lab-ask.webp 1274w" sizes="(max-width: 1000px) 100vw, 760px" width="1274" height="407" alt="The agent asks: What should I do next? with three answers and a box to type another" loading="lazy" decoding="async"></figure>
-    <div class="mini" style="background:#110709;border-color:rgb(255 90 60 / .25);margin:28px var(--gut) 0 0;width:auto"><div class="mini-h" style="color:#c9a9ae"><b>Review changes</b><span class="sp">src/auth/mod.rs</span></div><div data-diff aria-hidden="true"><div class="diff">
-                <div class="dl"><u> </u>use std::time::Duration;</div>
-                <div class="dl"><u> </u></div>
-                <div class="dl del"><u>-</u>const SESSION: u64 = 3600;</div>
-                <div class="dl add"><u>+</u>const SESSION: u64 = 24 * 3600;</div>
-                <div class="dl add"><u>+</u></div>
-                <div class="dl add"><u>+</u>pub fn expired(issued_at: u64, now: u64) -&gt; bool {</div>
-                <div class="dl add"><u>+</u>    now.saturating_sub(issued_at) &gt;= SESSION</div>
-                <div class="dl add"><u>+</u>}</div>
-              </div>
-              <div class="diff-foot"><span class="acc">Accept</span><span>Reject</span><span>Comment</span><span class="state">Written to the project</span></div></div></div></div>
+    <section class="sec" aria-labelledby="task-h" style="padding-top:0"><div class="wrap beside even pic-last">
+    <div><h2 class="h2" id="task-h">Then ask for the tasks</h2><p class="lead">Qwen3 4B, a small model on the PC, read this plan and proposed these. You take the ones you want. "Add wave effect" went on the board as LAMP-12.</p>
+    <ul class="facts"><li><b>It reads your words, boxes and links.</b> It cannot see the drawing itself, so write a note next to it.</li><li><b>Or turn the plan into</b> a document, a prompt for a coding agent, or Markdown.</li><li><b>One box is enough too:</b> right-click it to make a task from it, or send it to an agent.</li></ul></div>
+    <figure class="shot " data-r><img src="img/lab-tasks.webp" srcset="img/lab-tasks-s.webp 574w, img/lab-tasks.webp 574w" sizes="(max-width: 1000px) 100vw, 600px" width="574" height="508" alt="Tasks from this plan: Draw harbour steps scene, Add wave effect, already added as LAMP-12, and Add boat with flame" loading="lazy" decoding="async"></figure>
     </div></section>
+
+    <section class="sec" aria-labelledby="board-h" style="padding-top:0"><div class="wrap">
+    <div class="head-row"><h2 class="h2" id="board-h">The plan for Lamp Hill</h2><p class="lead">Three milestones and thirteen tasks. Drag a card when its turn comes. "Clock tower finale" waits for another task, and the card says so.</p></div></div>
+    <div class="wrap"><div class="off-r"><figure class="shot cut-s" data-r><img src="img/lab-board.webp" srcset="img/lab-board-s.webp 760w, img/lab-board.webp 1892w" sizes="(max-width: 620px) 200vw, 1600px" width="1892" height="744" alt="The board: Backlog, Ready, In Progress, Blocked, In Review and Done, with the tasks of Lamp Hill" loading="lazy" decoding="async"></figure></div></div>
+    <div class="wrap beside" style="margin-top:clamp(50px,6vw,90px)">
+    <figure class="shot small-pic" data-r><img src="img/lab-nodes.webp" width="680" height="700" alt="Boxes and arrows: moths, the cat and the night clock lead to the lamplighter, the lamp, the score and the save file" loading="lazy" decoding="async"></figure>
+    <div><p class="says">The moths fly to the lamp, the cat follows the lamplighter, and the night clock puts the lamps out.</p>
+    <ul class="facts" style="margin-top:30px"><li><b>Boxes and arrows</b> show how it works. There are 18 kinds of box and 10 kinds of link, with groups and frames, and a button that tidies it all up.</li><li><b>The same tasks</b> as a board, a list, a timeline, or a graph of what waits for what. The Overview shows what is in progress, stuck or in review.</li><li><b>Tasks cannot wait for each other in a circle,</b> and the usual steps are kept unless you say "move anyway".</li><li><b>A box can belong</b> to a task and to files, and shows how far that task is.</li></ul></div>
+    </div></section>
+
+    <section class="sec night" aria-labelledby="ask-h"><div class="wrap">
+    <div class="head-row"><h2 class="h2" id="ask-h">It asks before it runs a command</h2><p class="lead">We asked it to check the street. It looked around, found the script, and stopped here until we said yes.</p></div>
+    <div class="beside big-l pic-last">
+    <figure class="shot " data-r><img src="img/lab-ask.webp" srcset="img/lab-ask-s.webp 701w, img/lab-ask.webp 701w" sizes="(max-width: 1000px) 100vw, 860px" width="701" height="345" alt="Run this command? python tools/check_level.py hill-street.scene, with the buttons Run, Always in this thread, and Do not run" loading="lazy" decoding="async"></figure>
+    <ul class="facts"><li><b>Four ways to work:</b> Ask, Plan, Agent and Review. Type @ to add a file or a task, and see what is sent before you send it.</li><li><b>More than one way to go on?</b> It gives you a choice, or you type your own answer.</li><li><b>Full auto</b> runs commands without asking. It is off until you pick it.</li></ul>
+    </div>
+    <div style="height:44px"></div>
+    <figure class="shot cut-s" data-r><img src="img/lab-done.webp" srcset="img/lab-done-s.webp 760w, img/lab-done.webp 1255w" sizes="(max-width: 620px) 200vw, 1320px" width="1255" height="560" alt="The answer in the chat: 27 things, 5 lamps, every picture is there, and a green box that says Done" loading="lazy" decoding="async"><figcaption>The answer. It counted right: 27 things, 5 lamps, and every picture is there.</figcaption></figure>
+    </div></section>
+
+    <section class="sec" aria-labelledby="rev-h"><div class="wrap beside even">
+    <div class="off-l"><figure class="shot cut-s" data-r><img src="img/lab-review.webp" srcset="img/lab-review-s.webp 760w, img/lab-review.webp 888w" sizes="(max-width: 620px) 200vw, (max-width: 1000px) 100vw, 900px" width="888" height="588" alt="The review of tools/streets.py: a red line that would be removed, not ticked, and a green line with the Clock tower, ticked" loading="lazy" decoding="async"></figure></div>
+    <div><h2 class="h2" id="rev-h">Take one part, leave the other</h2><p class="lead">The model added the Clock tower, as we asked. It also removed the first line of the file, which nobody asked for. So we unticked that part and kept the rest.</p>
+    <ul class="facts"><li><b>It works in a copy.</b> Your project stays as it is until you accept, file by file or part by part.</li><li><b>If you changed the file too,</b> both changes are kept when they are on different lines. If not, it stops and shows you.</li><li><b>Comment and send it back,</b> or say no. Every review is written down, and waiting changes are still there after a restart.</li></ul></div>
+    </div></section>
+
+    <section class="sec" aria-labelledby="pc-h" style="padding-top:0"><div class="wrap">
+    <div class="beside big-l pic-last">
+    <figure class="shot cut-s" data-r><img src="img/lab-pc.webp" srcset="img/lab-pc-s.webp 760w, img/lab-pc.webp 960w" sizes="(max-width: 620px) 165vw, (max-width: 1000px) 100vw, 860px" width="960" height="840" alt="The page This PC: the graphics card, the memory, and for each model if it fits on the card" loading="lazy" decoding="async"></figure>
+    <div><h2 class="h2" id="pc-h">It knows what fits on your PC</h2><p class="lead">Lab looks at the graphics card and tells you which models fit, and which will be slow. Then it sets each one up for your PC.</p>
+    <ul class="facts"><li><b>No key and no bill.</b> It works with Ollama and LM Studio, and the model runs on your PC.</li><li><b>On our laptop</b> with a 4 GB card, Qwen3 4B wrote 6 tokens a second before, and 53 after Lab set it up. Yours will be different.</li><li><b>Small models make mistakes.</b> So Lab gives them the files, asks only for the change, checks it, and has them correct it.</li></ul></div>
+    </div>
+    <div style="height:44px"></div>
+    <figure class="shot cut-s" data-r><img src="img/lab-box.webp" srcset="img/lab-box-s.webp 760w, img/lab-box.webp 1268w" sizes="(max-width: 620px) 200vw, 1320px" width="1268" height="228" alt="The message box: Ask, Plan, Agent, Review, the model Qwen3 4B, and the effort from Low to High" loading="lazy" decoding="async"><figcaption>Pick how hard a local model should try. On High it makes a plan first and looks at its answer once more.</figcaption></figure>
+    </div></section>
+
+    <section class="sec" aria-labelledby="bl-h" style="padding-top:0"><div class="wrap beside even">
+    <div class="cutout" data-r><img src="img/lab-red-table.webp" width="381" height="447" alt="A small red table with four round legs" loading="lazy" decoding="async"></div>
+    <div><h2 class="h2" id="bl-h">A small red table, from a chat</h2><p class="lead">We asked for a table with four legs. The same small model wrote a script, Lab ran it in Blender, and this came out after 35 seconds.</p>
+    <ul class="facts"><li><b>You get a file:</b> table.glb, ready for a game. Say what to change, and it starts from there.</li><li><b>It asks first,</b> and Blender's window stays closed.</li><li><b>You need Blender</b> on your PC. Simple shapes work best, and not every try goes this well.</li></ul></div>
+    </div>
+    <div class="wrap" style="margin-top:clamp(34px,4vw,60px)"><figure class="shot cut-s" data-r><img src="img/lab-table.webp" srcset="img/lab-table-s.webp 760w, img/lab-table.webp 1267w" sizes="(max-width: 620px) 200vw, 1320px" width="1267" height="552" alt="The chat in a pixel theme: Blender made table.glb, Done in 35 seconds, with a picture of the red table" loading="lazy" decoding="async"><figcaption>The chat it came from.</figcaption></figure></div>
+    </section>
 
     <section class="sec" aria-labelledby="conn-h" style="padding-top:0"><div class="wrap">
-    <div class="head-row"><h2 class="h2" id="conn-h">Bring any AI</h2><p class="lead">You always see which model a run uses, and which files and permissions it has. It never switches by itself. Your keys stay on your PC, encrypted.</p></div>
+    <div class="head-row"><h2 class="h2" id="conn-h">Or bring any other AI</h2><p class="lead">You always see which model a run uses, and which files and permissions it has. It never switches by itself. Your keys stay on your PC, encrypted.</p></div>
     <div data-r><p class="conn-line"><b>On your PC</b><span>Ollama, LM Studio, any OpenAI-style server</span></p><p class="conn-line"><b>Cloud, with your keys</b><span>Claude, OpenAI, Gemini, OpenRouter, Groq, Mistral, DeepSeek, xAI</span></p><p class="conn-line"><b>Agent tools</b><span>Claude Code, Codex, Gemini CLI</span></p><p class="conn-line"><b>Editors</b><span>Aether Code, VS Code, Cursor, Antigravity</span></p></div>
     </div></section>
 
@@ -102,14 +135,14 @@
     <ul class="facts"><li><b>Files are swapped in, never half written,</b> and the version before is kept.</li><li><b>Files that look like secrets</b> are never sent to a model.</li><li><b>Chats, runs and keys</b> stay in Aether Lab's own folder, outside the project.</li></ul></div>
     </div></section>
 
-    <section class="sec" aria-labelledby="th-h" style="padding-top:0"><div class="wrap"><div class="head-row"><h2 class="h2" id="th-h">Four themes of its own</h2><p class="lead">The themes from the other Aether apps work here too.</p></div>
-    <div class="themes-row">
-              <div class="theme-sw" data-r><div class="sw" style="background:#0b0406;box-shadow:inset 0 0 40px rgb(255 59 59 / .35)"><i style="top:24px;right:40%;background:#ff3b3b"></i><i style="top:42px;right:55%;background:#ffb020"></i><i style="top:60px;right:30%;background:#7a1f2b"></i></div><p class="lab-word" style="font-size:20px">Pixel Ember</p></div>
-              <div class="theme-sw" data-r style="--i:1"><div class="sw" style="background:#3a0a14"><i style="top:24px;right:40%;background:#f5e6d0"></i><i style="top:42px;right:55%;background:#ffcf4a"></i><i style="top:60px;right:30%;background:#ff9aa5"></i></div><p class="lab-word" style="font-size:20px">Crimson Pixel</p></div>
-              <div class="theme-sw" data-r style="--i:2"><div class="sw" style="background:linear-gradient(135deg,#120c0e,#070506)"><i style="top:24px;right:40%;background:#ff3a2f"></i><i style="top:42px;right:55%;background:#ff8a3d"></i><i style="top:60px;right:30%;background:#2a1d20"></i></div><p>Ember Glass</p></div>
-              <div class="theme-sw" data-r style="--i:3"><div class="sw" style="background:#ebe6dc;background-image:linear-gradient(rgb(28 26 24 / .08) 1px,transparent 1px),linear-gradient(90deg,rgb(28 26 24 / .08) 1px,transparent 1px);background-size:14px 14px"><i style="top:24px;right:40%;background:#e01f1f"></i><i style="top:42px;right:55%;background:#1c1a18"></i><i style="top:60px;right:30%;background:#6e675e"></i></div><p>Red Blueprint</p></div>
-            </div>
-          </div></section>
+    <section class="sec" aria-labelledby="th-h" style="padding-top:0"><div class="wrap"><div class="head-row"><h2 class="h2" id="th-h">One harbour, eight themes</h2><p class="lead">Lab has four themes of its own: Pixel Ember, Crimson Pixel, Ember Glass and Red Blueprint. The ones from the other Aether apps work here too, and so do the themes you make in their Theme Maker.</p></div></div>
+    <figure class="shot one-window cut-s"><img src="img/lab-themes.webp" srcset="img/lab-themes-s.webp 760w, img/lab-themes.webp 1920w" sizes="(max-width: 620px) 200vw, 100vw" width="1920" height="991" alt="One window of Aether Lab cut into eight themes: Red Blueprint, Pixel Ember, Sakura, Ember Glass, Sketchbook, Crimson Pixel, CRT Amber and Pixel 2.0 Berry" loading="lazy" decoding="async"></figure>
+    </section>
+
+    <section class="sec" aria-labelledby="more-h" style="padding-top:0"><div class="wrap">
+    <h2 class="h2" id="more-h" style="margin-bottom:34px">And there is more in it</h2>
+    <dl class="also" data-r><div><dt>Skills</dt><dd>Short guides the agent reads when they fit the job. It finds the ones you already have, and you can switch each one off.</dd></div><div><dt>Old chats</dt><dd>Bring in your talks from ChatGPT or Claude, or a Markdown file, and go on from there.</dd></div><div><dt>Usage</dt><dd>See what each model used today. Limit savers send less to the cloud ones.</dd></div><div><dt>Terminal and web</dt><dd>Both are tabs in the same window, next to your plan.</dd></div><div><dt>Undo</dt><dd>When Claude Code worked in your project, one button puts its files back as they were.</dd></div><div><dt>Pets</dt><dd>A cat, a chick or a slime walks along the bottom while the agent works. You can send it home.</dd></div></dl>
+    </div></section>
     <section class="end" aria-labelledby="go-h"><div class="wrap"><h2 class="display" id="go-h">Coming soon</h2><p class="lead" style="margin-top:20px">Aether Lab can be downloaded here when it is ready. Until then, the AI in Aether Code works with the same models.</p><div class="cta"><a class="btn big" href="aether.html">See Aether Code</a><a class="btn big ghost" href="index.html#family">All four apps</a></div></div></section>
   </main>
 
